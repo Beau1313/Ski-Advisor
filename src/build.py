@@ -908,11 +908,11 @@ def home(full):
 
 TOOL_FRAG = open(os.path.join(SRC, "tool-fragment.html")).read()
 
-from snow_reports import SNOW_REPORTS   # direct snow report links for bigger mountains
+from snow_reports import SNOW_REPORTS, WEBSITE_FIXES   # direct snow report links for bigger mountains
 
 def resort_site(x):
     """The resort's own website from OpenStreetMap, or None when it's missing or isn't a web address."""
-    w = (x.get("website") or "").strip()
+    w = (WEBSITE_FIXES.get(x["id"]) or x.get("website") or "").strip()
     if not w or " " in w: return None
     if not re.match(r"^https?://", w): w = "https://" + w
     return w
@@ -923,7 +923,8 @@ def resort_report(x):
     direct = SNOW_REPORTS.get(x["id"])
     w = direct or resort_site(x)
     if not w: return ""
-    host = re.sub(r"^https?://(www\.)?", "", w).split("/")[0]
+    host = re.sub(r"^https?://", "", w).split("/")[0]
+    host = ".".join(host.split(".")[-2:])
     label = f"Snow report on {esc(host)}" if direct else f"Check {esc(host)}"
     return f"""<div class="card report-card">
         <div class="label">Snow report from the resort</div>
