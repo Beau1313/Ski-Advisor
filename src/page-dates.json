@@ -1,8 +1,8 @@
 {
 "404.html": {
-"hash": "b723ba582ade3281",
+"hash": "336a7a40ba368d96",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "about.html": {
 "hash": "70ce4bb1d8c25da7",
@@ -20,54 +20,54 @@
 "modified": "2026-11-29"
 },
 "guides/best-race-wax.html": {
-"hash": "4bbaafeba47c68b6",
+"hash": "602cd7b53fea1d18",
 "published": "2026-11-20",
-"modified": "2026-11-26"
+"modified": "2026-11-29"
 },
 "guides/best-ski-wax-iron.html": {
-"hash": "323047b96edccad3",
+"hash": "7e7e74018d234524",
 "published": "2026-11-20",
-"modified": "2026-11-26"
+"modified": "2026-11-29"
 },
 "guides/burgers-and-brews.html": {
-"hash": "f76c9c3bbcac62a8",
+"hash": "2be35280f32010de",
 "published": "2026-11-29",
 "modified": "2026-11-29"
 },
 "guides/cross-country-ski-wax.html": {
-"hash": "642cd94efc4754e1",
+"hash": "b58d24ae79fdecb1",
 "published": "2026-11-27",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/how-often-to-wax-skis.html": {
-"hash": "8ad95af48c39d72e",
+"hash": "30fe8d1437d28002",
 "published": "2026-11-19",
-"modified": "2026-11-26"
+"modified": "2026-11-29"
 },
 "guides/how-to-sharpen-ski-edges.html": {
-"hash": "5e6a72f7219591d7",
+"hash": "55af959256258f7b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/how-to-use-a-p-tex-candle.html": {
-"hash": "3eb42187a6d5a06d",
+"hash": "57b49a99ce7ce763",
 "published": "2026-11-29",
 "modified": "2026-11-29"
 },
 "guides/how-to-wax-a-snowboard.html": {
-"hash": "edba2d4fbb0ea6f1",
+"hash": "23ee2e4105c8f593",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/how-to-wax-skis.html": {
-"hash": "1c871bb9e959eab3",
+"hash": "9e313b0a68771176",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "guides/icy-and-man-made-snow.html": {
-"hash": "4a4a3a514c079b1b",
+"hash": "445a2e4d9aea9df0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/index.html": {
 "hash": "1a73eb1de9132c1a",
@@ -75,44 +75,44 @@
 "modified": "2026-11-29"
 },
 "guides/race-wax-vs-training-wax.html": {
-"hash": "aa8ccc90dd81d66b",
+"hash": "3e28d1971673a839",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/ski-edge-angles.html": {
-"hash": "c759e75dfc3857e0",
+"hash": "735ec093af3ac69d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/ski-tuning-gear.html": {
-"hash": "941f50425a7d6bf4",
+"hash": "30ad2c892ed95135",
 "published": "2026-11-29",
 "modified": "2026-11-29"
 },
 "guides/ski-tuning-kit-under-100.html": {
-"hash": "e19ade284fb1e480",
+"hash": "7543aeeb6ebca2a2",
 "published": "2026-11-20",
-"modified": "2026-11-26"
+"modified": "2026-11-29"
 },
 "guides/ski-tuning-kit.html": {
-"hash": "f2b476fe1a2dbba2",
+"hash": "fc993eae22b7d30a",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "guides/ski-wax-temperature-chart.html": {
-"hash": "070d967117702bcb",
+"hash": "51e01b0960a62ac1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/stone-grind-and-base-structure.html": {
-"hash": "72ab107ca4c930a8",
+"hash": "6d2bae7849faff7f",
 "published": "2026-11-27",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/waxing-for-spring-snow.html": {
-"hash": "232ef71309e50e81",
+"hash": "3a42251cd9e51504",
 "published": "2026-11-19",
-"modified": "2026-11-26"
+"modified": "2026-11-29"
 },
 "index.html": {
 "hash": "b63b413dc5a92d5b",
@@ -390,1374 +390,1374 @@
 "modified": "2026-11-26"
 },
 "resorts/49-north.html": {
-"hash": "6e1f39c13ac0e40c",
+"hash": "388a140d64abe706",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/abenaki.html": {
-"hash": "ccc248abed540117",
+"hash": "150b58c3fd7878eb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/adanac-ca-on.html": {
-"hash": "9e5b7a6debb5be6f",
+"hash": "5f15455239d7d924",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/adanac.html": {
-"hash": "021bdc0c3339faa6",
+"hash": "7478f6fd32f04181",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/adventure-mountain.html": {
-"hash": "ec3efbeb4d8640c7",
+"hash": "25ed9bfa9ed9bc40",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/afton-alps.html": {
-"hash": "c86cd668d07e7f98",
+"hash": "6f068542ed0cfa3b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alpental.html": {
-"hash": "8437c351b660ef4b",
+"hash": "11d3a57a9720ead7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alpine-valley-us-mi.html": {
-"hash": "64d5063fa734530d",
+"hash": "b3ee0842496b3a34",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alpine-valley-us-wi.html": {
-"hash": "a4646aa66e0ea68d",
+"hash": "cb5f814b279f1835",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alpine-valley.html": {
-"hash": "ea4adeb0c2a3d886",
+"hash": "a1bfba4d4b1c7165",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alpine.html": {
-"hash": "ceae86452b504f46",
+"hash": "3bfed43e71163be9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alta-sierra.html": {
-"hash": "49dc85d04fc0fda4",
+"hash": "0f5c8e0bd056880f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alta.html": {
-"hash": "461524b3e56bd1cd",
+"hash": "a3b89cee97f00068",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/alyeska.html": {
-"hash": "2b5618ce7df9ab6e",
+"hash": "87d4860a8c556c74",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/andes-tower-hills.html": {
-"hash": "70ea7594bf9afd5e",
+"hash": "16aa3793cde124ba",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/angel-fire.html": {
-"hash": "535c4d8a1d2799ed",
+"hash": "442ccc996de81d7f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/antelope-butte.html": {
-"hash": "279c1fbcfc160bda",
+"hash": "90cbcb44d70830e3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/anthony-lakes.html": {
-"hash": "c5c1c5f1abbf2496",
+"hash": "6d68e8c31c7bad24",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/antoine-mountain.html": {
-"hash": "e1dede7e645e94fb",
+"hash": "9cc26570ef4dce84",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/apex.html": {
-"hash": "b9ab84fbab1660db",
+"hash": "4146dedb7f48fea8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/appalachian-mountain.html": {
-"hash": "271cbc79309462ac",
+"hash": "06a9c7820c8be439",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/arapahoe-basin.html": {
-"hash": "c601ce9ea160f7dd",
+"hash": "9b05a3795bdb7415",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/arctic-valley.html": {
-"hash": "d49b39450d19e29a",
+"hash": "f41fa1f2679c0f8f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/arizona-snowbowl.html": {
-"hash": "b6a427d45aeeb819",
+"hash": "a2a4414f1e643bfe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/arrowhead-recreation-area.html": {
-"hash": "ed74a68acfd72b67",
+"hash": "0f272be7d4e11308",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ascutney-outdoors.html": {
-"hash": "3aae8c20a9203747",
+"hash": "e5d3569248fd79fa",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/asessippi-ski-area.html": {
-"hash": "5d5cbd14c0cc8ca1",
+"hash": "5cefea353f4ec132",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/aspen-highlands.html": {
-"hash": "174d1da9567a80a1",
+"hash": "0346117a700d82da",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/aspen-mountain.html": {
-"hash": "05fae363f5a6f958",
+"hash": "4342c64cdc6bcd7a",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/aspen.html": {
-"hash": "c7730a18d1880731",
+"hash": "87f29ee4240c3def",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/attitash.html": {
-"hash": "d366367ba0341809",
+"hash": "038e030bdfd3618f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ausblick.html": {
-"hash": "318fad0770f0aa3c",
+"hash": "9d0f2af8fc2c0f3f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/badger-mountain.html": {
-"hash": "06b449ef019c501a",
+"hash": "b3e4835aeea3451b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/badger-pass.html": {
-"hash": "8cf4fee9e99d281a",
+"hash": "cebc49e118e04ed9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/baie-des-sables.html": {
-"hash": "8918c85a5d8bf085",
+"hash": "88c604250f5ed2ad",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/baker-mountain.html": {
-"hash": "6cc6d6fe3f648af0",
+"hash": "7ee95a2002222769",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bald-mountain.html": {
-"hash": "0221f884c3000367",
+"hash": "eb6bc2e540efec8e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/banff-sunshine-village.html": {
-"hash": "0ceabf156e9fa60a",
+"hash": "f669c8a46410725b",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/bear-canyon.html": {
-"hash": "ae0145ee3c4ba967",
+"hash": "7abf1eb80e8aea29",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bear-creek-mountain-resort-ski-slopes.html": {
-"hash": "91b0a3aebd0e5bf8",
+"hash": "05cc3a6dfafcf5a1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bear-mountain-ca-bc.html": {
-"hash": "7df52492382ccca3",
+"hash": "c2df40679e7d1bc4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bear-mountain.html": {
-"hash": "31aa85e8f00c87e1",
+"hash": "89d9c48289355f6c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bear-paw-ski-bowl.html": {
-"hash": "93b4403d0f707b0d",
+"hash": "c8c708d8cae7f639",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bear-valley.html": {
-"hash": "6441234e59234715",
+"hash": "03be02ebb022d6c8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beartooth-basin-summer.html": {
-"hash": "7473c4ed83d7e2ad",
+"hash": "0c6500ccce1ad008",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beartown.html": {
-"hash": "ad1b6c0fe60f9dbb",
+"hash": "189b9cd274951ce1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beaver-creek-resort-arrowhead-mountain.html": {
-"hash": "3b2b0d12b9cfba80",
+"hash": "00ad70bd24fca512",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beaver-mountain.html": {
-"hash": "37dc0e643f0f1284",
+"hash": "7930c6d126fc5e46",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beaver-valley.html": {
-"hash": "5dacc7b19fc11942",
+"hash": "800715b5a4bc97ae",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/beech.html": {
-"hash": "af1da2f25844a63d",
+"hash": "d134bf6c993a2fc8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/belle-neige.html": {
-"hash": "223b93e1bb74c67e",
+"hash": "f0f0e07e06a0c997",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/belleayre-mountain.html": {
-"hash": "f4d5e5539494f4e0",
+"hash": "a9f50b40d055e588",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bellows-falls-ski-tow.html": {
-"hash": "3a6df86f84d13844",
+"hash": "31d0a2380e7239a9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ben-eoin.html": {
-"hash": "4a9202c97a17e027",
+"hash": "cca951fb2ab34d99",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/berkshire-east.html": {
-"hash": "976674c01d6deb2c",
+"hash": "f7031f5b6dd8d412",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-bam.html": {
-"hash": "617b8f158b97d913",
+"hash": "d1cd8abd5a5a3c1d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-bear.html": {
-"hash": "28d47240ff80b1c0",
+"hash": "1266efb3f5d968c2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-boulder-ski-resort-area.html": {
-"hash": "697bf84bb9e53661",
+"hash": "86118d29f26eeb54",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-creek.html": {
-"hash": "3dfff484e67e97ac",
+"hash": "059cd6bedbf1ad1c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-moose-mountain.html": {
-"hash": "4cc0c522c5472df5",
+"hash": "b022d46588af98d3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-powderhorn.html": {
-"hash": "7c3be1a4cc7d155b",
+"hash": "24d8fccc04448ed4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-rock-mountain.html": {
-"hash": "fe389d8a6cde0fd7",
+"hash": "6dad9d5b6907186c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-snow-american-dream.html": {
-"hash": "7d845ae3f0516762",
+"hash": "af753b1926c0cee8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-valley.html": {
-"hash": "acd2a7f7289b6101",
+"hash": "f8e8c221619bcf7a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/big-white.html": {
-"hash": "6ba9669887bc8fd7",
+"hash": "e29b20345d78369d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bigsky.html": {
-"hash": "9e82426bcd6bbe8d",
+"hash": "7aaf628420638b8f",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/birch-hill-ski-and-snowboard-area.html": {
-"hash": "5eee16f27aa6b1c8",
+"hash": "764bc081414754a6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bittersweet.html": {
-"hash": "0260caa33f00d3f5",
+"hash": "4cba33d5d181b80d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/black-mountain-of-maine.html": {
-"hash": "6a7c75fea59a9bdb",
+"hash": "1daf6f490bf92183",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/black-mountain.html": {
-"hash": "7811f4e4b2ff3f43",
+"hash": "d428791dcc82b5e3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/black-river-basin.html": {
-"hash": "ead2d546e9b0efca",
+"hash": "7239a8bfc9957b7b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blackhawk.html": {
-"hash": "23fde9aff98ddb4d",
+"hash": "5f70302330dbee77",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blacktail-mountain.html": {
-"hash": "d635cd50c15b49bf",
+"hash": "e8811a19d4ac610d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blizzard-mountain.html": {
-"hash": "0204282761f98a67",
+"hash": "fa432ecad1744399",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blue-hills.html": {
-"hash": "1280b3d929f737a0",
+"hash": "f0f64f7a896a06fb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blue-knob.html": {
-"hash": "002387736bfa780b",
+"hash": "26a1671986870bdf",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blue-mountain.html": {
-"hash": "c7a5451c9b6dcfab",
+"hash": "939c66282cd5a65b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/blue.html": {
-"hash": "d9e17b8a1af37d4c",
+"hash": "87764d123ec25a5f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bluewood.html": {
-"hash": "76ad755ecce14424",
+"hash": "85ee0985dfbdf120",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bogus.html": {
-"hash": "b0c2073e8083a3f6",
+"hash": "1908acca11fdd1dc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boler-mountain-london-ski-club.html": {
-"hash": "4d436286907e5e59",
+"hash": "54addba63f7ba876",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bolton-valley.html": {
-"hash": "00fc747b0de00620",
+"hash": "b960eeb4c8765e90",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boogie-mountain.html": {
-"hash": "b912862ea978d6c0",
+"hash": "43358ba27a0b7a43",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boreal.html": {
-"hash": "01eace5980474dea",
+"hash": "2949ecb0acfcdebf",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bosques-de-monterreal.html": {
-"hash": "eca2d70e0870b22f",
+"hash": "1681d18b98d38278",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boston-mills.html": {
-"hash": "282ab0f1d277b850",
+"hash": "62eac2159f2e1088",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bottineau-winter-park.html": {
-"hash": "0e5d43f34a2a88db",
+"hash": "cddc38eae094d97d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bousquet-mountain.html": {
-"hash": "fbaf0cb6695376e6",
+"hash": "1e566748a247b320",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boyce-park.html": {
-"hash": "9458263432599187",
+"hash": "1fd920c03edc02e2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boyne-highlands.html": {
-"hash": "dd2979cf71ce5d30",
+"hash": "2e76a5e3f9111b77",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/boyne-mountain.html": {
-"hash": "a20136afd9cea66c",
+"hash": "cac5b44f770a6092",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brandywine.html": {
-"hash": "adde2366a3ccc220",
+"hash": "f65067c70056f852",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brantling-ski-slopes.html": {
-"hash": "3749c75fce3f1d86",
+"hash": "9d5ce4c8819907a4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brattleboro.html": {
-"hash": "7481bd130aaae6e3",
+"hash": "7b8be0b941e42e3e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/breckenridge.html": {
-"hash": "e8b4b9d058b82d5a",
+"hash": "13c7399acfb00912",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/bretton-woods.html": {
-"hash": "73998666e12f7b4b",
+"hash": "063460c8b5a5af3a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brian-head.html": {
-"hash": "50b336489fb1e25c",
+"hash": "2d40135dc14b43d2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bridger-bowl.html": {
-"hash": "e931fa984759fa11",
+"hash": "d82e198362927f88",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brighton.html": {
-"hash": "48057282e4b55667",
+"hash": "29e5512e1205b4a1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brimacombe.html": {
-"hash": "07fd75bfcd3d281d",
+"hash": "ffe766fe8f35be70",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bristol-mountain.html": {
-"hash": "0c137c4ba8a7bad1",
+"hash": "9b5bdd691a92d120",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bristol-pit.html": {
-"hash": "d4cf6291b417802d",
+"hash": "38268cc2eddd732a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bromley-mountain-ski-resort-bromley-mountain.html": {
-"hash": "f3d4f145c6225b87",
+"hash": "70a867b2db06910e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bromont-montagne-d-experience.html": {
-"hash": "d39330e02b672a68",
+"hash": "5c628e2c94139c40",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bruce-mound-winter-sports-area.html": {
-"hash": "5bff330c838e89b7",
+"hash": "ad599bfc11021a57",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/brundage-mountain.html": {
-"hash": "72701aca09d56456",
+"hash": "d20d0c94e9b946a1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/bryce.html": {
-"hash": "069d381621ee1666",
+"hash": "7a47df90bfb6fba7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/buck-hill.html": {
-"hash": "1b876be9a77ba5fa",
+"hash": "a92317e05832d03e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/buckskin-hills-ski-tubing-hill.html": {
-"hash": "1d52b24ef7a4b49f",
+"hash": "a564318c3f556b6b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/buena-vista.html": {
-"hash": "45d6028463815ff6",
+"hash": "05ccf1d1a6f42e08",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/buffalo.html": {
-"hash": "a45a6f85d7f5401d",
+"hash": "c5defae1e23ae394",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/burke.html": {
-"hash": "3c87bfd35682b45d",
+"hash": "7a9198544138c8ca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/buttermilk.html": {
-"hash": "61af1f08c20c549e",
+"hash": "62efa1ffbfcb1a82",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/caberfae-peaks.html": {
-"hash": "694715fcd8d64dae",
+"hash": "08c8af9b70615a7d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/calabogie-peaks.html": {
-"hash": "3da31bc9e6e11cdb",
+"hash": "e05bed34363aedb6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/caledon.html": {
-"hash": "c4e8c89757ee3150",
+"hash": "622fe2d472feebc1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camden-snow-bowl.html": {
-"hash": "681f1ad8e5404951",
+"hash": "148b89021cf67111",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camelback.html": {
-"hash": "741faae3a47a3b50",
+"hash": "fe21d45d95031246",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camillus.html": {
-"hash": "8ab24082f87028d9",
+"hash": "520a692227f4d076",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camp-10.html": {
-"hash": "38d0b489d6454146",
+"hash": "42a915e6a8037ef1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camp-ethan-allen.html": {
-"hash": "3ecaa314c5704169",
+"hash": "4304b638f4134436",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/camp-fortune.html": {
-"hash": "7d1d868764bb6172",
+"hash": "8d13af49c3d5beef",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/campgaw-mountain.html": {
-"hash": "1410e30d53b1af09",
+"hash": "2e6af5013f204ddd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/campton-mountain.html": {
-"hash": "af7dc570adb450f5",
+"hash": "6ecc3bac912766c3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/canaan-valley-us-wv.html": {
-"hash": "1bcfd78a783aae55",
+"hash": "73e034c239654658",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/canaan-valley.html": {
-"hash": "59b6fc574e1929c7",
+"hash": "f0a59c5ac1bf07a8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/candy-mountain.html": {
-"hash": "5d4a1692529788c4",
+"hash": "6adc239d1be69dd3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cannon-mountain.html": {
-"hash": "dd2cd3376f35c562",
+"hash": "63f0ed4bd8bba3bd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cannonsburg.html": {
-"hash": "44df7b6b01b8aa74",
+"hash": "e267e1b854a11571",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/canyon-ski-resort-ski-red-deer.html": {
-"hash": "4688531618a3f134",
+"hash": "0b13f8b2f9d10ecb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cascade-mountain.html": {
-"hash": "26ec0035dff237f2",
+"hash": "ecc14342145c6f19",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/castle.html": {
-"hash": "487b291ec4eecac2",
+"hash": "700fb2a80562b36d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cataloochee.html": {
-"hash": "f4ca281bbc0e9460",
+"hash": "2f587eff6b94eacb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/catamount.html": {
-"hash": "8e1fb55fee13d6fc",
+"hash": "e2abfb0a95dfdb8b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cazenovia.html": {
-"hash": "edd0526a23d34d27",
+"hash": "78f3dc33c19e946b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cedar-pass.html": {
-"hash": "fa7af69507c37452",
+"hash": "e8e550cbfebd437c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-de-plein-air-de-levis.html": {
-"hash": "bdf72b3fa9e7b8e5",
+"hash": "9be24ce1579497c2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-de-plein-air-familiale-richelieu.html": {
-"hash": "33334b1ac584ee7c",
+"hash": "9f05721f4fbf9b94",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-de-ski-le-relais.html": {
-"hash": "98a6341b6c3bab71",
+"hash": "7960c46f559157d4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-de-ski-mont-bechervaise.html": {
-"hash": "4845a7d5e42fbcfb",
+"hash": "53becf2d4d04d8b9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-de-ski-saint-georges.html": {
-"hash": "2bdd0e46d2865db0",
+"hash": "b6d1b793e0dd2815",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-dexcellence-acrobatique-de-val-saint-come.html": {
-"hash": "e6838a6009d47e0e",
+"hash": "9ec181983911f26c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/centre-vorlage.html": {
-"hash": "2aecd95c497c52e0",
+"hash": "c7b9aced7dbfa66e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chapman-hill-recreation-area.html": {
-"hash": "ba0b634572339673",
+"hash": "f7e64c2d1dfcce82",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cherry-peak.html": {
-"hash": "325b2e34fa652073",
+"hash": "7d6ffe15d5249e58",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chester-bowl.html": {
-"hash": "3ec49a33e35f07b4",
+"hash": "8c9b10331417c254",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chestnut-ridge.html": {
-"hash": "1c18d27024287792",
+"hash": "0983b26120e4754f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chestnut.html": {
-"hash": "66f2d536034fce19",
+"hash": "648bb126aaae3f63",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chicopee.html": {
-"hash": "eef8ffea4e4cd710",
+"hash": "165e1d98ee94e6e0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/china-peak.html": {
-"hash": "a9229ab1b85658dc",
+"hash": "43baa51ef7a8ccdb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/chipmunk.html": {
-"hash": "f22ef180a5733e10",
+"hash": "5e1aaab1f5e6dc6d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/christie-mountain.html": {
-"hash": "b29cd55bc51570a3",
+"hash": "ac445655894e5ed8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/christmas-mountain.html": {
-"hash": "1153569a823ab11b",
+"hash": "76d06dbc616f5517",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/clearwater.html": {
-"hash": "fd2cbff0c034bfd3",
+"hash": "ccaa3d8be4c6ee93",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cloudmont.html": {
-"hash": "e88a0b0e9a953ea7",
+"hash": "c67523e27fe93370",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/club-ski-beauce.html": {
-"hash": "288d8ac57c18c050",
+"hash": "ed3e2feb52e2bf33",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cochran-s.html": {
-"hash": "c0657d2c0210415f",
+"hash": "281c2894cf891d72",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cockaigne.html": {
-"hash": "cfd47d0fbc6fe5c8",
+"hash": "c2d977e283082df1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/coffee-mill.html": {
-"hash": "ddb34ec7c0b164fc",
+"hash": "af5baf0a53f956af",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/colorado-adventure-park.html": {
-"hash": "b6ace1ab16ceedc8",
+"hash": "a002fdde4d1c5cde",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cooper-spur.html": {
-"hash": "f814b160cc6e58b6",
+"hash": "5d8ed3de1031d782",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/copper-mountain.html": {
-"hash": "2fc95cefca7213eb",
+"hash": "6d10156ae27480a2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/coppervale.html": {
-"hash": "6ce086e81fcb715d",
+"hash": "eb46b62e862fc48f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cortina-valley.html": {
-"hash": "36a226a16269118f",
+"hash": "86cf09b407881de9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cosmic-hill.html": {
-"hash": "81201f062ba69340",
+"hash": "460d348b5f2fe9f8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cottonwood-butte.html": {
-"hash": "8c95566be33a4bd4",
+"hash": "7f9732d7e52b5bd4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/covington.html": {
-"hash": "a3ff8ef18369a2fa",
+"hash": "5b8164c19207ced6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cpa-haute-gaspesie.html": {
-"hash": "6f4e1ab28e70c6b6",
+"hash": "5e108034efb19b15",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crabbe-mountain.html": {
-"hash": "43a5aa621fb326a4",
+"hash": "4bf0b8da21cdd693",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/craigleith.html": {
-"hash": "bbc6de4b3a2af519",
+"hash": "37b600b6b4276d13",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cranmore.html": {
-"hash": "cbe10e1ad7e9fa62",
+"hash": "dc215470b6366f45",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/cranor-hill-municipal.html": {
-"hash": "9a2bf08ecfb1c4e2",
+"hash": "5b6be9f17f2d2110",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crescent-hill.html": {
-"hash": "91d557d5df88595f",
+"hash": "e3863fc31b61b04a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crested-butte.html": {
-"hash": "2dc00d1ee1770005",
+"hash": "f26ffe8761b4608f",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/crotched-mountain-ski-ride.html": {
-"hash": "5359969f78141643",
+"hash": "4d1f741dc39783cc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crystal-mountain-us-wa.html": {
-"hash": "da9a49b2de9d9cdc",
+"hash": "a4103d7964ecfb61",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crystal-mountain.html": {
-"hash": "2ece7bcc22b99ec7",
+"hash": "db90d69198ba6ea7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crystal-ridge-rock-snowpark.html": {
-"hash": "ee8df0f5bbd75d61",
+"hash": "6723454aec37cc36",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/crystella.html": {
-"hash": "23ee8edba7a3a6de",
+"hash": "036a05d467f0f3a4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cuchara.html": {
-"hash": "76fc61ecb328a111",
+"hash": "0ae9d1502455fd33",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/cypress-mountain.html": {
-"hash": "74cbca894300e33a",
+"hash": "8595055e8dcf48f1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dagmar.html": {
-"hash": "0cdbbe2034931164",
+"hash": "913df20771b5f4ef",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dartmouth-skiway.html": {
-"hash": "1d7478148bbec069",
+"hash": "6d2ea4b8c5c60907",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/deer-mountain-village.html": {
-"hash": "b6079e8bbbac8eb8",
+"hash": "b9a2e9ba3e88a98e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/deer-valley.html": {
-"hash": "03921458553df445",
+"hash": "4d7b89a22d28a5a3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/detroit-mountain.html": {
-"hash": "b8e047181171fa94",
+"hash": "1f7c0558f483579f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/devil-s-glen-country-club.html": {
-"hash": "e2b20e91433aaa0c",
+"hash": "0539e1efed289b0a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/devil-s-head.html": {
-"hash": "0f3695350ba87a72",
+"hash": "cb225d5d4e0b66c8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/diamond-peak.html": {
-"hash": "5be7563220434406",
+"hash": "475fcee33baddf84",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/discovery.html": {
-"hash": "1f222a738c11cd30",
+"hash": "216b0f0d349ec783",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dixie-summit.html": {
-"hash": "f447e4798341cf07",
+"hash": "8dd26422e741a573",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/do-mi-ski.html": {
-"hash": "e8ca3702b8a7866c",
+"hash": "24db023851ab1035",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dodge-ridge.html": {
-"hash": "861587b96b0fcb2d",
+"hash": "8e18aaf798bc7f49",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/donner-ski-ranch.html": {
-"hash": "f1f22829caeff73d",
+"hash": "93a631a6b265d051",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/double-h-ranch-hidden-valley.html": {
-"hash": "368acd6306d9b8c6",
+"hash": "e43ff534e526ee0d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dry-hill.html": {
-"hash": "4975752fb8ba37e3",
+"hash": "1479cec9c97ead72",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dryden.html": {
-"hash": "a2159786a6fc7632",
+"hash": "30b90131f98e1ba2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dutch-henry.html": {
-"hash": "a330dc6a3ed3e800",
+"hash": "2c281171b789b703",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/dynamite-hill.html": {
-"hash": "96908a9409d276a2",
+"hash": "0e3b20ee5a70833c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/eagle-point.html": {
-"hash": "83a3c2257d13d4e8",
+"hash": "f3f40038f8feaf47",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/eagle-rock.html": {
-"hash": "51a2c2156e2e229d",
+"hash": "bd808e898eeacfb5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/eaglecrest.html": {
-"hash": "9f7fb86c31fc28d2",
+"hash": "b6b319001c1c7c30",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/earl-bales-park-ski-and-snowboard-centre.html": {
-"hash": "8c88845928a0e8b9",
+"hash": "5b27546adca448a2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/eastlink-park.html": {
-"hash": "513347c48b3c1bc9",
+"hash": "85eab9e1276dbb21",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/easton.html": {
-"hash": "ebb4f2a04f91657a",
+"hash": "af827d6dab2c155a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/echo-mountain.html": {
-"hash": "582d7785e55abf28",
+"hash": "f4e5ec9f275beec4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/echo-valley.html": {
-"hash": "9df56d4766703d9f",
+"hash": "628274a4f9731831",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/edmonton.html": {
-"hash": "5ee47eaa86ad6368",
+"hash": "d7446d523fa13dfc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/eldora.html": {
-"hash": "dee7aaf91a2f8927",
+"hash": "9019b18b408906c9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/elk-mountain.html": {
-"hash": "e0b556b48b8eb24f",
+"hash": "f1c48f528fa36076",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/emery-park.html": {
-"hash": "dbaeb09f902f09a2",
+"hash": "103f8a5a4a1a34c2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/fairmont-hot-springs.html": {
-"hash": "b4951a948f688b96",
+"hash": "232f40fb56632b61",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/fairview.html": {
-"hash": "942949b958b4a5bb",
+"hash": "26f0e65244afee81",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/falcon-ridge.html": {
-"hash": "7201eb419f51898b",
+"hash": "cb7a4b06a7aa8cb0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ferguson-ridge.html": {
-"hash": "c9944a74dfd07f42",
+"hash": "4e0d8cc5cacb6d07",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/fernie-alpine.html": {
-"hash": "55691d2ffeff0e20",
+"hash": "9df405caaac69885",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/fiddlehead-mountain.html": {
-"hash": "12c3f3b6e12024e5",
+"hash": "b43a60d74aad9845",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/forest-springs.html": {
-"hash": "e80a9f5eb5b4669e",
+"hash": "7d097ffe514deb12",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/four-lakes-village.html": {
-"hash": "2fdd45c3560256dd",
+"hash": "f848a46085b81c83",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/fox-hill.html": {
-"hash": "bc90d5b6cf4b1289",
+"hash": "02c17032043d8c45",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/frost-fire-park.html": {
-"hash": "6f4a9f2bf2e67d21",
+"hash": "25def4345468f60a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/gallix.html": {
-"hash": "dcb656eb2d044cde",
+"hash": "3bf4f396529b6ca6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/georgian-peaks-club.html": {
-"hash": "664118a684bce045",
+"hash": "bcb90886cd37b2df",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/giants-ridge.html": {
-"hash": "51d67fc329b969c1",
+"hash": "52daf59a84ce1064",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/gladstone.html": {
-"hash": "2bdfa09736acd8c2",
+"hash": "2b17b1a9a5fd6ec0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/glen-eden.html": {
-"hash": "45244f9d119480db",
+"hash": "5684c19966ff95d6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/gore-mountain.html": {
-"hash": "4e7bd044df84939d",
+"hash": "7f2eba5dadf967e2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/granby-ranch.html": {
-"hash": "41b1c06a4f3cdf22",
+"hash": "d37bd496dcdc726f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/grand-targhee.html": {
-"hash": "c1fcde12fc697241",
+"hash": "112c9125a0bee881",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/granite-gorge.html": {
-"hash": "f99e370bdcb4062e",
+"hash": "f803615ffd909c0a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/granite-peak.html": {
-"hash": "1bd3df60c405b9f5",
+"hash": "581904e3580d3d09",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/granlibakken.html": {
-"hash": "3f6113f77ff21ea7",
+"hash": "507e984701d023cf",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/great-bear-recreation-park.html": {
-"hash": "b663a1f7c4c6efd8",
+"hash": "08f1964eea9bf069",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/great-divide.html": {
-"hash": "5fabb5dfefa23c60",
+"hash": "7e7739e282439853",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/greek-peak.html": {
-"hash": "69c39e368e4608fd",
+"hash": "ae0505761d979540",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/grill-hill.html": {
-"hash": "7d767aa23d27b413",
+"hash": "525eca865ab442ee",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/groupe-plein-air-terrebonne.html": {
-"hash": "b9345ac59a9a0abd",
+"hash": "aecfe61c89f6b587",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/grouse-mountain.html": {
-"hash": "3dc4282b93061f6f",
+"hash": "b9ee188cf0735bfb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/gunstock-recreation-area.html": {
-"hash": "06c54967630741a1",
+"hash": "f388e8efb759cee2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/gwynne-valley.html": {
-"hash": "16a8abbc66b404e4",
+"hash": "e9ba9a7b36e08d69",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hard-ack.html": {
-"hash": "7ba182c2581c40eb",
+"hash": "6f9a167604b753dc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/harper-mountain.html": {
-"hash": "323f300b3545f6a8",
+"hash": "ad6110fab2901e78",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/harrington-hill.html": {
-"hash": "64f1d6bc0263a34f",
+"hash": "ec49ce26c2bfe50c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hart-highlands.html": {
-"hash": "c565192d1f551f42",
+"hash": "a4abb0b82b297290",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hatley-pointe.html": {
-"hash": "71ecec377da8cf07",
+"hash": "09d48ffe9933b7fc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hawksnest-snow-tubing.html": {
-"hash": "84871c6ed2f4e636",
+"hash": "7d571cb9906026c5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/heavenly.html": {
-"hash": "3f8cf2225ef267dd",
+"hash": "5e6077b753d657ad",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/heiliger-huegel.html": {
-"hash": "cbbbd8bb8946032e",
+"hash": "35f4c82d11d23abe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hermon-mountain.html": {
-"hash": "4e37149a483e582b",
+"hash": "5f2fc7d063be9d4f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hesperus.html": {
-"hash": "4469c459e7c8a9d4",
+"hash": "c0fa7df0a2af4acd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hickory-hills.html": {
-"hash": "dcdb29d9204c326b",
+"hash": "09edf202aeae44e5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hickory.html": {
-"hash": "e26586b196571a16",
+"hash": "d69e9d1712ac4fb5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hidden-valley-ca-ab.html": {
-"hash": "8e90a0bd45f45d6b",
+"hash": "da32483bb1cea978",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hidden-valley-highlands.html": {
-"hash": "fbb6b8c188c1e65c",
+"hash": "050d0f9b943a8204",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hidden-valley-us-pa.html": {
-"hash": "ed4de5506e1f5fc6",
+"hash": "306bf23261fe0b88",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hidden-valley.html": {
-"hash": "b526d31e3bf5e5c0",
+"hash": "d9a6b364a2391cfc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hillberg.html": {
-"hash": "02572cdc19288988",
+"hash": "c45fca0f5c0fa658",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hilltop.html": {
-"hash": "cff2bafa0fc1b1d6",
+"hash": "84beb4f6aca5d0fe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hockley-valley.html": {
-"hash": "fd77bf59e22a970b",
+"hash": "41ac454a552418fa",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hogadon-basin.html": {
-"hash": "55023bd7ebe871c2",
+"hash": "c0e39aba8fb86bf5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/holiday-mountain-us-ny.html": {
-"hash": "1f1dee7806555328",
+"hash": "e442fae2fc461466",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/holiday-mountain.html": {
-"hash": "761f98e4e755a5d6",
+"hash": "caea51e9f4703f83",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/holiday-valley.html": {
-"hash": "8041474c097b6216",
+"hash": "7a844d9c73dbac5b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/holimont.html": {
-"hash": "277a25555fde9342",
+"hash": "bee8f4ba9ef9308b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/homewood.html": {
-"hash": "d632aeb24955e88a",
+"hash": "37530393955bb82a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hoodoo.html": {
-"hash": "9648cc12464f410a",
+"hash": "a358e9a5bc4eee0d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/horseshoe-valley.html": {
-"hash": "0f10d044e7832236",
+"hash": "f59227fa4d513998",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/howelson-hill.html": {
-"hash": "81618fc5578e18fa",
+"hash": "88508990af55fc46",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hudson-bay-mountain.html": {
-"hash": "2532986fab0b7a3a",
+"hash": "cf941fcd81d926a9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/huff-hills.html": {
-"hash": "21cafa9351bfe3f3",
+"hash": "9a532825bb2d5eeb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hunt-hollow.html": {
-"hash": "90ae19b61fb9e218",
+"hash": "82c2617d0bd6a456",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hunter-mountain.html": {
-"hash": "80e8547e61bb2c56",
+"hash": "5369996c1e103406",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hurricane-ridge.html": {
-"hash": "a0ce51ffd1a0a364",
+"hash": "580ff55320941660",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/hyland-hills.html": {
-"hash": "d1a0a9740f1abf93",
+"hash": "7da9ee808b29467b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/index.html": {
 "hash": "3354aebc8c760ae9",
@@ -1765,2358 +1765,2358 @@
 "modified": "2026-11-27"
 },
 "resorts/innisfail.html": {
-"hash": "f340aed51bb80234",
+"hash": "8dd52a57494bc573",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/jack-frost.html": {
-"hash": "5dae836fc7ab31e5",
+"hash": "59384fdfb18af7fe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/jackson-creek-summit.html": {
-"hash": "d4b4be8b6285f743",
+"hash": "b339ca8c5978f15a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/jackson.html": {
-"hash": "f9e4331e1470b397",
+"hash": "3b24dc3505ef8238",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/jay-peak.html": {
-"hash": "51b601e456d348f9",
+"hash": "76054ff5a1484f07",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/jiminy-peak.html": {
-"hash": "e626cebd302cce12",
+"hash": "2666d4d048c23891",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/june-mountain.html": {
-"hash": "ca83f1862a755dfc",
+"hash": "2d9f1661e5035673",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kamiskotia.html": {
-"hash": "44f3bac1b13112c2",
+"hash": "598d5365a0cb077f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kanc-recreation-area.html": {
-"hash": "bd77320e1e065fa8",
+"hash": "6a9085cfefe123a3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kelly-canyon.html": {
-"hash": "cbd6955e0dc38168",
+"hash": "31ae08eab7981f79",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kendall-mountain-recreation-area.html": {
-"hash": "e7a55c55b3eea909",
+"hash": "20a3ef7593d5b5ae",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kettlebowl.html": {
-"hash": "b7ec8a00d0dbd6f3",
+"hash": "346e5428e678ccaa",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kewaunee-county-winter-park.html": {
-"hash": "f65a9f4b3a2570ca",
+"hash": "62d06890219d8c2c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/keyes-peak.html": {
-"hash": "caf64e8df8ba7b92",
+"hash": "a0de514168c00414",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/keystone.html": {
-"hash": "bbb30f6ae8b4659c",
+"hash": "2994e34ff3e46f3e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kicking-horse.html": {
-"hash": "5a4c58135922b9c4",
+"hash": "f6847bad736b6147",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/killington.html": {
-"hash": "9da43f903b1d2560",
+"hash": "548cdd839a0c8efb",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/kimberley-alpine.html": {
-"hash": "8543bb5e4168b8e6",
+"hash": "6f03dd1ee7e40846",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/king-pine.html": {
-"hash": "69380398c7fca124",
+"hash": "6a8b5e42e593d24c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kinosoo-ridge.html": {
-"hash": "d8400c8c32b4926c",
+"hash": "d0ba380e84005204",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kirkwood.html": {
-"hash": "91ce8dc9b988408b",
+"hash": "1229e9d4bb5a35c8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kissing-bridge.html": {
-"hash": "49202f7817b907b4",
+"hash": "6a93dbf2f6ae51fd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/kiwissa.html": {
-"hash": "4d7b271725253749",
+"hash": "42430309db2295ca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/labrador-mountain.html": {
-"hash": "db2af031662ec83f",
+"hash": "d1674ffbbbbc9a89",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lake-city.html": {
-"hash": "cab80f99bace856c",
+"hash": "c78b9b524efdf398",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lake-louise.html": {
-"hash": "21add60a2cccdaf1",
+"hash": "e66c4114436431a6",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/lakeridge.html": {
-"hash": "490c9f7192b07c1c",
+"hash": "a02fa371eba8471b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/laurel-mountain.html": {
-"hash": "d84637935d194ca8",
+"hash": "9e230daca1bb0136",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/laurentian.html": {
-"hash": "c498684d982a8422",
+"hash": "ce9c4f62fb8328db",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/le-massif.html": {
-"hash": "d8c9a4ad3af3011f",
+"hash": "95148405b541bc63",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/le-valinouet.html": {
-"hash": "4c965552a40370c3",
+"hash": "71d52d331bd49ff5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/leavenworth.html": {
-"hash": "dee3fc3ef4605057",
+"hash": "96745ded86278d92",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lee-canyon.html": {
-"hash": "d50511dd7a02aee5",
+"hash": "2a1d13acc3001b53",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lee-s.html": {
-"hash": "e6dd5ea1a67ad17c",
+"hash": "b40a7e4ff77cce8c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/liberty.html": {
-"hash": "3f29d482a06cf999",
+"hash": "0c462e9dbe26f066",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/little-mac.html": {
-"hash": "a254416c038017aa",
+"hash": "5e041392da5d3bfe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/little-smoky.html": {
-"hash": "c211751cfaf71bb5",
+"hash": "bbb7803fd38fbe50",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/little-switzerland.html": {
-"hash": "df6a220d403df472",
+"hash": "ba00c6536d45080f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/little.html": {
-"hash": "fab515fe21954e9c",
+"hash": "b761325dc3e1bd6a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lively.html": {
-"hash": "ff99ca19757178c1",
+"hash": "b90d7586ae694261",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/loch-lomond.html": {
-"hash": "3c4cb5eb8ee5eea5",
+"hash": "3feb560250b07127",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/locust-lake-village.html": {
-"hash": "9853c3f519dce20e",
+"hash": "605387f25345943c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lonesome-pine-trails.html": {
-"hash": "ebe43f65d837190a",
+"hash": "969d9ff9456c3ae2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/long-lake.html": {
-"hash": "66a94ecdf1552517",
+"hash": "5b8fd18fd493000b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lookout-pass.html": {
-"hash": "5c042f51c547135b",
+"hash": "c28400489ca6624a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/loon.html": {
-"hash": "db12c80531abb547",
+"hash": "a1f75f4eb547de6a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lost-trail.html": {
-"hash": "2a19e3e80bad7624",
+"hash": "4d8629a79156722c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lost-valley.html": {
-"hash": "ad0b00bd83562e64",
+"hash": "9ab438bb96ff7a77",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/loup-loup-ski-bowl.html": {
-"hash": "c7a389f1f4e23f8e",
+"hash": "043ab67a011eb7aa",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/loveland-basin.html": {
-"hash": "326720167d19f31c",
+"hash": "9251bdc563c4c1a6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/loveland-valley.html": {
-"hash": "2c5088484090a8a3",
+"hash": "053115d47f9a411b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lutsen-mountains.html": {
-"hash": "2d0b346d2c9af7be",
+"hash": "c01eccc0501d840e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/lyndon-outing-club.html": {
-"hash": "68471532dd1fa6d4",
+"hash": "cd07e68148c03347",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mad-river-glen.html": {
-"hash": "359c2bc03a5d9e1a",
+"hash": "a8e3d26c8c59e7ad",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mad-river-mountain.html": {
-"hash": "41ef71b019390c8a",
+"hash": "cc3d2bebaa196156",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/madawaska-mountain.html": {
-"hash": "06c66497f4f9cbd9",
+"hash": "bac9d4b6bf2e2acf",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/magic-mountain.html": {
-"hash": "ec2dcfaa39706084",
+"hash": "347d9b9cccdfa9ae",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/magic.html": {
-"hash": "e75fd8574f16ff64",
+"hash": "59267c0ddd86e805",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mammoth.html": {
-"hash": "2ec79b885425fc08",
+"hash": "168ad5bc0357efb8",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/manning-park.html": {
-"hash": "9ff9f32b670ce96a",
+"hash": "9829955d6fdab05a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/manning.html": {
-"hash": "b3e877416629c77f",
+"hash": "a270b5e8c27eb881",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mansfield.html": {
-"hash": "bbc1fb3a8f0c9ae7",
+"hash": "d27eae1bd6aefdd6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/maple-ski-ridge.html": {
-"hash": "565f1fed5faeed47",
+"hash": "5293f5beb35d4b94",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/marble-mountain.html": {
-"hash": "36d461d7ef663bd6",
+"hash": "6c9cb2aa795840d8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mark-arendz-provincial-ski-park-at-brookvale.html": {
-"hash": "2c92ed28b1c87463",
+"hash": "985af22c10e587e7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/marmot-basin.html": {
-"hash": "3f8e096d976d494b",
+"hash": "813afd81efe60e52",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/marquette-mountain.html": {
-"hash": "652c9b00262a6fe0",
+"hash": "e9c686f1a07d3e9f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/massanutten.html": {
-"hash": "55b8515326723e7d",
+"hash": "185bbfd53f8d3166",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/maverick-mountain.html": {
-"hash": "afa81bf4d0ec2355",
+"hash": "d8f8999fd092cc2c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/maximise-formerly-mont-castor-ste-agathe.html": {
-"hash": "768662ef747a5b9e",
+"hash": "bf0defd4328375a8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mccauley-mountain.html": {
-"hash": "acdd62747366fd99",
+"hash": "0a31a1852c7fe99c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mcintyre.html": {
-"hash": "7437d96a241a0de4",
+"hash": "4feca272662c10f5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/meadowlark.html": {
-"hash": "6a77c3c2c786b918",
+"hash": "a8e8aacf106b9b2b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/meany-lodge.html": {
-"hash": "af9d63f9e074bb1d",
+"hash": "c0a3cc3540a7c708",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/medicine-lodge.html": {
-"hash": "70ce5b44bb21d7b2",
+"hash": "028824d6c5960621",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/middlebury-college-snow-bowl.html": {
-"hash": "2f95cef2f38a4362",
+"hash": "0a8b21cc58c9a1a0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/minnedosa-ski-valley.html": {
-"hash": "631b943c5a8c5346",
+"hash": "456b027b0e356a5c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/misery-mountain.html": {
-"hash": "c945c33ec0d4b1a4",
+"hash": "0786048fcf1395ee",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/missaukee-mountain.html": {
-"hash": "514e64ce803b9470",
+"hash": "db0abe6fbfd4947e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mission-ridge-us-wa.html": {
-"hash": "8c88ae4c7c20cd8d",
+"hash": "9f0ad8fb2f83442f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mission-ridge.html": {
-"hash": "7f9fe3865d09c3d0",
+"hash": "df4ee192fad8f7d3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/misty-ridge.html": {
-"hash": "49e47e0e330a91b3",
+"hash": "14be0f7c5a60b6c1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mohawk-mountain.html": {
-"hash": "8f9d598bf17ce790",
+"hash": "6c4f313af8750e6a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/monarch-mountain.html": {
-"hash": "ab424ed90f35aa6f",
+"hash": "10f1d27e744814b6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-adstock.html": {
-"hash": "73bea752bf52c8f1",
+"hash": "e39aabea2ce0d1fd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-apic.html": {
-"hash": "45b5d02bd2e8f877",
+"hash": "413555385321b45e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-bellevue-sherbrooke.html": {
-"hash": "b3c75eed41da3dfb",
+"hash": "7b1a8549e1571d94",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-belu.html": {
-"hash": "f59beaaac2df2f5c",
+"hash": "ba1a6320c9bc6ade",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-biencourt.html": {
-"hash": "5cd1490964adc086",
+"hash": "3fd73e78174c306e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-cascades-ski.html": {
-"hash": "e56250df875b8c15",
+"hash": "cc1ed5a5dcf14eca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-castor.html": {
-"hash": "0e10d16487458b69",
+"hash": "bb708b00f68d8f04",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-chalco.html": {
-"hash": "3acdff13358a3256",
+"hash": "f7442438b1105785",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-chilly.html": {
-"hash": "c28b62d53e2eb898",
+"hash": "6707c9f0ac0907b0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-du-lac.html": {
-"hash": "10e7fc1dd19b2e47",
+"hash": "1ea2fa36f516205e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-edouard.html": {
-"hash": "ddd410bb20c6e539",
+"hash": "4e9ecfb02fb50b6a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-farlagne.html": {
-"hash": "5f864285836c3f74",
+"hash": "f9be4c3113069336",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-fortin.html": {
-"hash": "78743f25bbb57b8f",
+"hash": "1b1a95490693366f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-gleason.html": {
-"hash": "53e128ffa2d03832",
+"hash": "43b8f2345b7c85b4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-grand-fonds.html": {
-"hash": "61202512712b41f5",
+"hash": "3fcc6d092e522d66",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-habitant.html": {
-"hash": "8c12ca208c3fc6f9",
+"hash": "15df5e0ccd679c60",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-kanasuta.html": {
-"hash": "38b2a0b19109338c",
+"hash": "26d3cbe408ddca25",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-lac-vert.html": {
-"hash": "70bc7649247eed39",
+"hash": "a7587008b9ca6a57",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-orford.html": {
-"hash": "60ec9477ddea5ebe",
+"hash": "9f3b49ccfedbd979",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-orignal.html": {
-"hash": "a3962740e346dc64",
+"hash": "f84f9f7cd1b3523e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-rigaud.html": {
-"hash": "020caff594c0af03",
+"hash": "6ca231c165fb936d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-ripley.html": {
-"hash": "a683d789e238a202",
+"hash": "d62edfbd1eb099c2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-saint-mathieu.html": {
-"hash": "af655857327e329b",
+"hash": "9fda5c242ef58e77",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-sainte-anne.html": {
-"hash": "565471724b94fda6",
+"hash": "666153c3bae9b127",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-sauvage.html": {
-"hash": "880e38eafbab9f7a",
+"hash": "c313eebbf88d4bb5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-ste-marie.html": {
-"hash": "cb17eeeb6cfa3b03",
+"hash": "5fe1de62160f8e53",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-sutton.html": {
-"hash": "c57839379ae7ab18",
+"hash": "0fe9029a4d036840",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-ti-basse.html": {
-"hash": "8914d87634afc96f",
+"hash": "ea75cd5c112660b6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-tremblant-resort-station-mont-tremblant.html": {
-"hash": "cb5d23d023f65d30",
+"hash": "c34c9ff3396fb420",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/mont-video.html": {
-"hash": "536825051674f2c3",
+"hash": "3979fb86e486bea8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mont-villa-saguenay.html": {
-"hash": "7b43a577e6c8a1a0",
+"hash": "de9f04484d8d10d5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/montage-mountain.html": {
-"hash": "4a26d06bddf04be0",
+"hash": "428afd9abf76b493",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/montana-snowbowl.html": {
-"hash": "ae3e56827c80567b",
+"hash": "971834c72e292680",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/moose-mountain.html": {
-"hash": "b0fd4050b6c34059",
+"hash": "48b1176bc190a95a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-abram.html": {
-"hash": "69a0e2ed99f0aa52",
+"hash": "bf11aef7b58ffd21",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-ashland.html": {
-"hash": "1ba5b7cee7bb83f5",
+"hash": "35423edb3fc9b6de",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-baldy.html": {
-"hash": "66f40e439f7747c9",
+"hash": "4bb1d0e27504a4bf",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-bohemia.html": {
-"hash": "5c9ea6cffbba416d",
+"hash": "e6e0bacbca57b98f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-cain-alpine-park.html": {
-"hash": "ade22ea27c35a9a1",
+"hash": "f453bc737a73f32c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-dufour.html": {
-"hash": "6897360d3a6ccb72",
+"hash": "cd42589f1e0569af",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-evergreen.html": {
-"hash": "b9c20c012273941f",
+"hash": "f3094b57191e1424",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-eyak.html": {
-"hash": "5b66418d29b69339",
+"hash": "3a9bbe02fb96e4ea",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-fairweather.html": {
-"hash": "885df73de1493e7f",
+"hash": "9163dd14f1985189",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-greylock.html": {
-"hash": "1f82c1b08bf0d184",
+"hash": "b32c4b37d649737f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-itasca.html": {
-"hash": "cbb741f8a4a2f492",
+"hash": "95907e2ac6cd3a29",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-jefferson.html": {
-"hash": "618da5dc06d84a71",
+"hash": "ea2d18e056b908de",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-joy.html": {
-"hash": "950c35f5fcafe094",
+"hash": "207aca7b50648d5d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-kato.html": {
-"hash": "fec9f62a31798741",
+"hash": "240b8efbf1a95b5c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-lemmon-ski-valley.html": {
-"hash": "2b250bc1258f93ac",
+"hash": "42e06f439b764036",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-maichen-watson-lake.html": {
-"hash": "a9100fd3dfc4f0a9",
+"hash": "ecca00d8d6a3e0d7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-martin.html": {
-"hash": "8da90fbc16ba20aa",
+"hash": "2bba1e8a86bd8bdb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-pakenham.html": {
-"hash": "dfffbe0b989c4f04",
+"hash": "d37952560434a765",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-peter.html": {
-"hash": "62495b80ab9e7c8e",
+"hash": "ae193c68986eda37",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-pisgah.html": {
-"hash": "a2a43b8890d4b638",
+"hash": "865ae64b08084683",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-pleasant-of-edinboro.html": {
-"hash": "0f22c3c37fdaa80e",
+"hash": "b31530666ca2fab1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-prospect-ski-tow.html": {
-"hash": "6d09851387483852",
+"hash": "42acfa63a4846fff",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-rose-ski-tahoe.html": {
-"hash": "0fd493d8cf20059a",
+"hash": "17aa551f941d709f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-sima.html": {
-"hash": "006f5b9fe7461fa2",
+"hash": "47b610e61d1d2443",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-ski-gull.html": {
-"hash": "7e59226d93271f4c",
+"hash": "ff8c256f4239b61e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-snow.html": {
-"hash": "342486792eb90e7e",
+"hash": "35f95818c2141760",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-southington.html": {
-"hash": "e0deeed0635e2d2e",
+"hash": "5d7e45d27c3e88de",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-st-louis-moonstone.html": {
-"hash": "c4f2f3c02039ce4f",
+"hash": "e8a53094fc4d6850",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-sunapee.html": {
-"hash": "f1f76b38768eef86",
+"hash": "804c27cbd4ae694e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-timothy.html": {
-"hash": "cb88eafc5cf54793",
+"hash": "2f5ce1b137387ee6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-washington-alpine.html": {
-"hash": "9e7b6c97bd94c407",
+"hash": "51c8664b68415400",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mount-zion.html": {
-"hash": "fda979028311a206",
+"hash": "2a7c85dfca0bc023",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mountain-creek.html": {
-"hash": "32028916e2760a8b",
+"hash": "6c1e5c82ca43976e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mountain-green.html": {
-"hash": "fcfb688992581ae0",
+"hash": "5672935d2932fc3f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mountain-high.html": {
-"hash": "3f2c6e87132a6e40",
+"hash": "7a53be0e531ebe7d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-bachelor.html": {
-"hash": "799e59ab8ed034b2",
+"hash": "e476328927129faa",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/mt-baker.html": {
-"hash": "459f6b040a28cd8d",
+"hash": "eae2525deca75540",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-baldy-family.html": {
-"hash": "7a6d249522678b78",
+"hash": "02eeea37f7129254",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-baldy.html": {
-"hash": "3a212ebf869f4de2",
+"hash": "0664246339f3cafc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-brighton.html": {
-"hash": "fb48cd55ff51f5a3",
+"hash": "6971262bc7601db4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-chinguacousy-ski-and-snowboard-hill.html": {
-"hash": "494dee3c154d56c0",
+"hash": "fd7cf68ceaa3f8e0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-eustis.html": {
-"hash": "c235e1d980782424",
+"hash": "489da1729d010038",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-holiday.html": {
-"hash": "f2eac3ec6ea07cb7",
+"hash": "d7fdd84ea925cd3d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-holly-ski-snowboard.html": {
-"hash": "9a80f8981c36351c",
+"hash": "810364f047540d73",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-hood-meadows.html": {
-"hash": "ed71dc8408a4cd43",
+"hash": "74eb1f9eb9d0b8e0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-hood-skibowl.html": {
-"hash": "fa259de6106a91e1",
+"hash": "2305eaa9e819490f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-la-crosse.html": {
-"hash": "7740c14604e03736",
+"hash": "b9d7b0f9b4465eb1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-mcsauba.html": {
-"hash": "348dadef666f17b7",
+"hash": "7750f7811dfea7a2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-norquay.html": {
-"hash": "6e9dd52e61e16ad9",
+"hash": "5a1087ff2d04afd6",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/mt-seymour.html": {
-"hash": "75749059ea7e17d3",
+"hash": "8a885925e3b9a37d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-shasta-ski-park.html": {
-"hash": "281e16ac87b7f065",
+"hash": "5982743423af91ca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mt-spokane.html": {
-"hash": "ee5fdb905485431a",
+"hash": "3f0f32cd7bf243a6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mulligan-s-hollow.html": {
-"hash": "c10d3bfeccbc78ff",
+"hash": "c96e0a244dbf4319",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/murray-ridge.html": {
-"hash": "3e36ebd262beac3e",
+"hash": "2434f5c942c17ff6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mystery-mountain.html": {
-"hash": "f112a703bcc9f8d3",
+"hash": "82ee7c1c5f7a274c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/mystic-mountain.html": {
-"hash": "e2368b6716ce348c",
+"hash": "840c5add8ccb9c0b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nakiska.html": {
-"hash": "1ebff176fb3c4565",
+"hash": "db62bbe1daeb20e9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nashoba-valley.html": {
-"hash": "2c899e72dcd15a2b",
+"hash": "42affc2f64288fd3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/national-winter-activity-center.html": {
-"hash": "1539463a5e6b4ce2",
+"hash": "9acbdaf5b74e5670",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/newcomb-ski-slope.html": {
-"hash": "d9bee1f4cfadd0b5",
+"hash": "34fe5f2b2d691894",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nitehawk.html": {
-"hash": "1f41c193893fd291",
+"hash": "e378252f1b4c828b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nordic-mountain.html": {
-"hash": "40af306e6f8346a5",
+"hash": "4f78971de9314108",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nordic-valley-resort-wolf-mountain.html": {
-"hash": "209500d4e507ad30",
+"hash": "034784197bb10f9a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/northampton-park.html": {
-"hash": "7fdc1b458f93938e",
+"hash": "d95017693d4ee870",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/northeast-slopes.html": {
-"hash": "5feac996051f3673",
+"hash": "a4e54ce4126c69f4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/northern-lights.html": {
-"hash": "347f96dc3c0bf858",
+"hash": "ba06a3f0a614f3e4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/northstar-at-tahoe.html": {
-"hash": "102a269cb7a56583",
+"hash": "a4718c8a1bcae347",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/norway-mountain.html": {
-"hash": "88947545cd23a35c",
+"hash": "1e747749d1beb20e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nub-s-nob.html": {
-"hash": "a0b20d5f018fa9f8",
+"hash": "f43930b0a9092dcc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/nutt-hill.html": {
-"hash": "ccd306a85a455c98",
+"hash": "2a3fb5be8215b09a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/oak-mountain.html": {
-"hash": "eed36c6d94aeb843",
+"hash": "763f60ccf836b963",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ober-mountain.html": {
-"hash": "5e437a4aa2c3197d",
+"hash": "4a848eb0cf4c6779",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/oglebay-ski-and-snowboard-area.html": {
-"hash": "caa50dae9da5bd59",
+"hash": "4b8a30e80fb689f9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/okemo-mountain.html": {
-"hash": "9543daf8a56cac46",
+"hash": "a59468082f028d6e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/optimist-hill.html": {
-"hash": "130505443ab8815e",
+"hash": "f8d47f57e96ad262",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/osler-bluff.html": {
-"hash": "83c4fc2e6e7a5dcb",
+"hash": "34b43ebf74d9cd09",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/otis-ridge.html": {
-"hash": "1a52a856353ec557",
+"hash": "0ad69ee0e1657b01",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/otsego-club.html": {
-"hash": "0b94bee6320ef6b7",
+"hash": "543549c8453079bd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/owl-s-head.html": {
-"hash": "74e142649adb4233",
+"hash": "dd5e6b77f6d1a166",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pajarito-mountain.html": {
-"hash": "612c03705d034479",
+"hash": "ccac62b11d6b3aad",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/palisades-tahoe-alpine-meadows.html": {
-"hash": "fdb082db83a392a7",
+"hash": "72f9c276f0afa61c",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/palisades-tahoe-olympic-valley.html": {
-"hash": "82e0e29b1d86d20f",
+"hash": "99ef697ec8aa317f",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/panorama.html": {
-"hash": "b7470bc6a482fefb",
+"hash": "116926f486ca1ebd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/paoli-peaks.html": {
-"hash": "2eb8c9508b06fa2a",
+"hash": "72b11a4049df024e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/parc-du-mont-comi.html": {
-"hash": "490bc08511303a18",
+"hash": "ea9ca6d68ffb5c56",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/parkcity.html": {
-"hash": "1ddfbf2cbba05c1f",
+"hash": "32d8d55254b951dd",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/pass-powderkeg-ski.html": {
-"hash": "e6e4325da74ea25b",
+"hash": "2b2c41a9271750b9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pats-peak.html": {
-"hash": "444c8e8825123c40",
+"hash": "ca3795bcab0d3fe9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/paul-bunyan.html": {
-"hash": "94a8e14881efe16b",
+"hash": "1481058fc895f2b0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pebble-creek.html": {
-"hash": "ce3af570c1fc411a",
+"hash": "dfdd0437c44f230f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/peek-n-peak.html": {
-"hash": "7e7d50dfd61124e3",
+"hash": "7d8d067f6d6e7f16",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/perfect-north-slopes.html": {
-"hash": "c8f8517140e8786e",
+"hash": "eb9e2caea5b5b0fc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/petit-chamonix.html": {
-"hash": "40d19623b2349fbf",
+"hash": "7183d97beff810a4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/petoskey-winter-sports-park.html": {
-"hash": "3b1f0e18b953cbc9",
+"hash": "8d16096dc6105934",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/phoenix-mountain.html": {
-"hash": "a491566d40cacdd8",
+"hash": "171a77b716322cbb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pico.html": {
-"hash": "048f9c5a9aed0258",
+"hash": "7e9787b8da2f8d92",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pin-rouge.html": {
-"hash": "e306f614b05c3793",
+"hash": "7157caf3cddf5996",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pine-creek.html": {
-"hash": "0ad9cf6d8f00c949",
+"hash": "96dd6d46d6625ccb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pine-knob-ski-snowboard.html": {
-"hash": "4d77785af2883e50",
+"hash": "c3f485cdcbf88fdc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pine-mountain.html": {
-"hash": "2f08c8affe494589",
+"hash": "5febfd252195a5b0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pinnacle.html": {
-"hash": "5e029d1222169e7a",
+"hash": "0c7a7519826978b1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/plattekill-mountain.html": {
-"hash": "92e060e0e795681a",
+"hash": "bb3c9cb5a15a3ca5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pleasant-mountain.html": {
-"hash": "395101d8bca890ba",
+"hash": "0aa2e5cd75e5a285",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/plumtree.html": {
-"hash": "c55853a7af963b89",
+"hash": "79b268ff164b9e70",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/plymouth-notch.html": {
-"hash": "28b54221c5893bd4",
+"hash": "1ed4af38a27f01be",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pocono-ranch-lands-ski-mountain.html": {
-"hash": "bfe68ea9b5217bc9",
+"hash": "802b30582eee8b33",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/poley-mountain.html": {
-"hash": "4fac77e6feef199c",
+"hash": "3dd72b5cdd20e453",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/pomerelle.html": {
-"hash": "8cafdc69d5453519",
+"hash": "ca86697b83e0083e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/porcupine-mountains-winter-sports-complex.html": {
-"hash": "f475d8077d5a6ca4",
+"hash": "7b26b7a3004344ce",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/portage-mountain.html": {
-"hash": "400cf001ea62f082",
+"hash": "cb07a1763cee3036",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powder-king.html": {
-"hash": "41138bd8e5003801",
+"hash": "22e3350ecccb1552",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powder-mountain.html": {
-"hash": "a75ccb87b0c8c4cb",
+"hash": "bf2714397e725457",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powder-ridge-us-ct.html": {
-"hash": "2ce986c13a286ff6",
+"hash": "39f0ea59abfb2f3d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powder-ridge.html": {
-"hash": "06845aca9fc8a082",
+"hash": "cd026e10bb024a3e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powderhorn.html": {
-"hash": "5b55eb60b43b0655",
+"hash": "4bd976ad257a0a81",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powderhouse-hill.html": {
-"hash": "08ea1791203f4c33",
+"hash": "27b2954017721c26",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/powers-bluff.html": {
-"hash": "3112a79cb98d1565",
+"hash": "fe01dc5e832342ce",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/proctor.html": {
-"hash": "397b74d8fd34e3c8",
+"hash": "1920c4d00cc5a5fe",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/purden-ski-village.html": {
-"hash": "15ad11b402eaa444",
+"hash": "c49ab76706639983",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/purgatory.html": {
-"hash": "2215492929526135",
+"hash": "41d9895f7dbb81d8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/quarry-road-trails.html": {
-"hash": "594864d8156f8008",
+"hash": "e7bb6dc23b29ca5c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/quoggy-jo.html": {
-"hash": "adc6cadbdd6c637d",
+"hash": "1caff37526f6ffdd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/rabbit-hill-snow.html": {
-"hash": "9c8a5d7c39bdf39b",
+"hash": "35cf5bb7618023c2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ragged.html": {
-"hash": "d48c2f9bd0c78196",
+"hash": "30785f4f6e99f9eb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/red-hill-outing-club.html": {
-"hash": "31e212280f74a1db",
+"hash": "bb128f6e331f371a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/red-lodge-mountain.html": {
-"hash": "1b68ce5ac6c0c3de",
+"hash": "077c39bfc775faf5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/red-river.html": {
-"hash": "9cfe726ed33fc99d",
+"hash": "05f4613b8671074d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/red.html": {
-"hash": "68cbd52ad2a1bce0",
+"hash": "139c3d82e7d982b9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/remi.html": {
-"hash": "7c5552d5a3782804",
+"hash": "37ec7e66a78038a9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/revelstoke.html": {
-"hash": "faf414a479b21cfd",
+"hash": "f3e8790a970f898a",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/ridin-hy.html": {
-"hash": "93587f284259ef5e",
+"hash": "ce13c6d46c4b6260",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/roc.html": {
-"hash": "7ba6cf6e9e1c3ee9",
+"hash": "41f5ed35f21043eb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/rocking-horse-ranch.html": {
-"hash": "6c3dc01cfd445a8b",
+"hash": "1b05e397b8d2c576",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/rotarun.html": {
-"hash": "4d8bd60b22d14fb1",
+"hash": "62cac223b088d68e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/roundtop.html": {
-"hash": "e4cc2ee00d177ffb",
+"hash": "41479835100aca15",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/royal-mountain.html": {
-"hash": "568706d5abd8670a",
+"hash": "dc1b1e6052e66640",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/saddleback-mountain.html": {
-"hash": "4747b8e4141fe5d1",
+"hash": "965c56298fdb0663",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sahalie.html": {
-"hash": "bc546887ae01630c",
+"hash": "e3af3f21aa97316a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/salmo.html": {
-"hash": "6c098d166561f0aa",
+"hash": "eea2faff00c2aa09",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sandia-peak.html": {
-"hash": "ffb05a8a6f1f624b",
+"hash": "7017c1b35ad15e29",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sapphire-valley.html": {
-"hash": "280bb8f270791f6b",
+"hash": "ab920949cd32a270",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/saskadena-six.html": {
-"hash": "f7b523dce6cc2e27",
+"hash": "a1144841491f69e6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sasquatch.html": {
-"hash": "a40bd93a2c438c98",
+"hash": "d74ce38bbc97268b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sault-seal.html": {
-"hash": "15897591dce46e7f",
+"hash": "4224f0d93718768a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/saw-creek-estates.html": {
-"hash": "507c00d69c1aff0d",
+"hash": "c82b41b9fe76f965",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/schuss-mountain.html": {
-"hash": "c5ee5a57a5a6d479",
+"hash": "9c58fe3ec3967f0d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/schweitzer.html": {
-"hash": "5ff80e67a4fcd66e",
+"hash": "a8f128472cb8c38a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/seacoast-snowpark.html": {
-"hash": "7dee1b379484b4db",
+"hash": "d1b0fad7ead55430",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/seven-oaks.html": {
-"hash": "d1cd6a9f9b3be426",
+"hash": "787b78279d083cad",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/seven-springs.html": {
-"hash": "ef1ef1b72ed81522",
+"hash": "5b0a63c357965239",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/shames-mountain.html": {
-"hash": "74d1a0c8deb341c8",
+"hash": "e4e7e7b0f28c9e45",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/shawnee-mountain.html": {
-"hash": "1b664be96637f8b0",
+"hash": "3f0acbca07dcf0fd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/showdown.html": {
-"hash": "810a57895f55f547",
+"hash": "ea17d99154435ada",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sierra-at-tahoe.html": {
-"hash": "b1b1bf78a772bd58",
+"hash": "420e52b21f654d24",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/silver-mountain.html": {
-"hash": "c47ceba69553a5cd",
+"hash": "4604b8028c1f07bb",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/silver-star.html": {
-"hash": "3657d5b458ca4b8e",
+"hash": "91329e08fe9d1284",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/silver-summit.html": {
-"hash": "1b8a91244659339c",
+"hash": "5dca1c017467826b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/silver.html": {
-"hash": "e606b1aab533030e",
+"hash": "c6edbf7a88906d25",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/silverton-mountain.html": {
-"hash": "986655001570e842",
+"hash": "1a33d9f23a223601",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sipapu-ski-and-summer.html": {
-"hash": "0df6d3ac92a8f649",
+"hash": "95634684c743619c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sir-sam-s.html": {
-"hash": "908849dd15435248",
+"hash": "adc8078be8ec7f16",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sitzmark.html": {
-"hash": "3258a2e5ab0aa696",
+"hash": "433b8ed267aa4755",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/skaneateles.html": {
-"hash": "a6eb26b7bd97df7a",
+"hash": "f951a233aeddedb0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/skeetawk.html": {
-"hash": "16d77f4eb01a94a5",
+"hash": "efea681b36eaa276",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-apache.html": {
-"hash": "feb33ad09fc4e06d",
+"hash": "ea41ca3f93ee55aa",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-bradford.html": {
-"hash": "e2647be1655a76ff",
+"hash": "354ee6e97982d5d5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-brule.html": {
-"hash": "a187ff6e501a72f5",
+"hash": "1b064e975b66d5ec",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-butternut.html": {
-"hash": "de5965ee9d0b8f9f",
+"hash": "19b5d50b7882c466",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-callaghan.html": {
-"hash": "ad7d572f32dbcc92",
+"hash": "8cf9bc4f5d2405c1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-cape-smokey.html": {
-"hash": "10b9745f3bb56dcd",
+"hash": "b566933747a91a6f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-chantecler.html": {
-"hash": "e5a8880fc9fadaa2",
+"hash": "a3d264fe18be2a57",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-cloudcroft.html": {
-"hash": "ea7058e6cf514354",
+"hash": "28d93b252c2112d6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-cooper.html": {
-"hash": "bba9cf992b0da8a9",
+"hash": "35984aec0f664c0c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-de-fond-mont-tremblant.html": {
-"hash": "f7d36c33f67d91b6",
+"hash": "6ab1c9b031614fc4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-garceau.html": {
-"hash": "5558b98aa2d35549",
+"hash": "64ffa7db21fb6908",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-la-reserve.html": {
-"hash": "ca830cfa8dff63fd",
+"hash": "2c96ed99b0c8d956",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-la-tuque.html": {
-"hash": "922bdf08bcec2eec",
+"hash": "e3dc64a4d4606469",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-lakeridge-resort-limited.html": {
-"hash": "a55e6d35b705f1c5",
+"hash": "100e30032d9e6ed9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-land-mt-aurora.html": {
-"hash": "f35975efb5487e89",
+"hash": "89c12cdb0c319e69",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-martock.html": {
-"hash": "ab30ad0c341e4cfe",
+"hash": "5219a2cfdd6b6ace",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-mont-avalanche.html": {
-"hash": "77a9e702fa912ceb",
+"hash": "a83734ab9bf9523b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-mont-blanc.html": {
-"hash": "96ce34d45c1114bb",
+"hash": "847e7add32430ee8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-mont-gabriel.html": {
-"hash": "963beabe0c17eeab",
+"hash": "546f62af440c3273",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-montcalm.html": {
-"hash": "c2761d1642321843",
+"hash": "e4a4c93a53eef7f0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-morin-heights.html": {
-"hash": "0bc20c1a8e858bd1",
+"hash": "61a4b76c1374e490",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-quechee.html": {
-"hash": "28d4a6016082d16a",
+"hash": "1f3a03d2855705c7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-saint-bruno.html": {
-"hash": "b2732c9dd0d67f0e",
+"hash": "c198cd6a9d253b3d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-santa-fe-santa-fe-q38555.html": {
-"hash": "18880c310da7ab87",
+"hash": "3dfe1aa5fcace69b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-sawmill-family.html": {
-"hash": "d2cb12a7c444db01",
+"hash": "2935fb933e872406",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-sundown.html": {
-"hash": "f3e8c7e1cd569b4f",
+"hash": "fe8856f52fc4d189",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-timber-ridge.html": {
-"hash": "7d990c5a6452ebc1",
+"hash": "cea0be87b2800192",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-ward.html": {
-"hash": "23037ced82e318bf",
+"hash": "f8aa3a6417e23dca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/ski-wentworth.html": {
-"hash": "37916a85eced850d",
+"hash": "ce3a2b8458164af0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/skytops.html": {
-"hash": "f9055ed929faafab",
+"hash": "5a836d82fa1df99b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sleeping-giant-winter-sports-area.html": {
-"hash": "05c987f7050b2238",
+"hash": "0d9a9146debbff98",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sleepy-hollow-sports-park.html": {
-"hash": "ebe96e4c5a2a9c87",
+"hash": "f0df4dec95968ac1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/smokey-mountain.html": {
-"hash": "d1785e1bfba691da",
+"hash": "fc767ab76bed29e8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/smugglers-notch.html": {
-"hash": "8341439e0d57ea37",
+"hash": "d9e25e36ceb38201",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snobowl-bike.html": {
-"hash": "a7fd8368e0dc0db1",
+"hash": "2827a1a05c88d624",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-creek.html": {
-"hash": "ab1b9331cb7786be",
+"hash": "3f0580cef675573b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-king-mountain.html": {
-"hash": "ada02818cc68a331",
+"hash": "d30a458e3de8619b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-park-at-alpine-hills.html": {
-"hash": "67bbdf28223dd60f",
+"hash": "56e7a16b1fee3769",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-ridge.html": {
-"hash": "f8e76588e5055c9f",
+"hash": "6b878813c5e6167b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-snake.html": {
-"hash": "099de6aa26ea1bb4",
+"hash": "8d7264495a626c13",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-summit.html": {
-"hash": "43b41b380e7bc477",
+"hash": "8b66659bb84387b6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-trails.html": {
-"hash": "2fcd683c1aeacddd",
+"hash": "d08e47092bed8721",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-valley-ca-ab.html": {
-"hash": "7f2ec1c00ee8bf58",
+"hash": "54b2841400c99ba0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-valley-ca-on.html": {
-"hash": "17791761b92fee34",
+"hash": "7eede1eb20a90429",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snow-valley.html": {
-"hash": "2dcd6a0d9c68f4fa",
+"hash": "d74da134849af215",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snowbasin.html": {
-"hash": "800f85ad8e6a57b2",
+"hash": "d65f942de69409ed",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snowbird.html": {
-"hash": "72d4a98db9417057",
+"hash": "8c83f70ae0309c97",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/snowflex.html": {
-"hash": "172f6258aaefd168",
+"hash": "a22fb93c21b994d3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snowhaven.html": {
-"hash": "449b68a9f6b28af0",
+"hash": "40a8daf88dc90b59",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snowshoe-mountain.html": {
-"hash": "3e83bf804dd5be69",
+"hash": "e8e5dbf8d9b71469",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/snowy-range.html": {
-"hash": "4eb0949901f35773",
+"hash": "ffef2ee9037ca8ba",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/soda-springs.html": {
-"hash": "17c8ae5478a30be8",
+"hash": "d91fda6836672380",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/soldier-mountain.html": {
-"hash": "7dfc50976fa7a041",
+"hash": "f5345c8a0bb6bd6f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/solitude.html": {
-"hash": "ac882d9c716aa55f",
+"hash": "525fddbcae249717",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sommet-edelweiss.html": {
-"hash": "b379c6139ec6b6f1",
+"hash": "b1ed915f2645703c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sommet-olympia.html": {
-"hash": "c1a49e865e10d3f6",
+"hash": "4fb798be4195732f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sommet-saint-sauveur.html": {
-"hash": "da09b4323769ba62",
+"hash": "a3cd1f73066632fc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/song.html": {
-"hash": "8b327e33d21dd172",
+"hash": "3d338ab3a77eb29c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/spirit-mountain.html": {
-"hash": "17dc3e09f6b40cbf",
+"hash": "055f0fd1cf4d7844",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/spring-lake.html": {
-"hash": "fd4808a18c8f332c",
+"hash": "c0c47a0a54a7e0cd",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/spring-mountain.html": {
-"hash": "c1c474fe795fbb39",
+"hash": "29cfe065bc0987b5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/springhill.html": {
-"hash": "af15542faa86453d",
+"hash": "c66e7c19f20e9699",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/spruce-mountain-ski-slope.html": {
-"hash": "e094a426560ac3c8",
+"hash": "85ac6fef210e7fb3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/st-raymond.html": {
-"hash": "e0571b5941e4b277",
+"hash": "f59f4c1a39e05e1a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/station-de-ski-mont-miller.html": {
-"hash": "845d9ad4e873f269",
+"hash": "6d08cef96b6a16e0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/station-petit-chic-chocs.html": {
-"hash": "d7eaeb9aa57394f6",
+"hash": "3044d265661e5d8c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/station-touristique-du-massif-du-sud.html": {
-"hash": "0f164beae05ee4df",
+"hash": "4b3e4d36d18fbda0",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/station-touristique-stoneham.html": {
-"hash": "523cec11b07c9af4",
+"hash": "78eec9f4cf5483ca",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/station-touristique-val-saint-come.html": {
-"hash": "9f7e06607c7e721e",
+"hash": "4057d77ae063126a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/steamboat.html": {
-"hash": "78fbc68b6b096c6f",
+"hash": "8318f5b8bcb40b41",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/steeplechase-ski-snowboard.html": {
-"hash": "cf7addc1278b844b",
+"hash": "d3636cdbe3ada961",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/stevens-pass.html": {
-"hash": "bbaea1239143537d",
+"hash": "cc2575fec33cd3ac",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/stony-mountain.html": {
-"hash": "f786d4dc483f2d66",
+"hash": "f03c9aa912be2017",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/storrs-hill.html": {
-"hash": "6eca12cd9258989d",
+"hash": "2bb2521889785813",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/stowe.html": {
-"hash": "4799e1dd0161f3f1",
+"hash": "1ce41e828aff6c53",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/stratton.html": {
-"hash": "6cad1bfd6a01ede4",
+"hash": "1c63573b8e8a15d2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sugar-bowl.html": {
-"hash": "ac19a0cd9319fa26",
+"hash": "0f894d05b02c2fed",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sugar.html": {
-"hash": "1938a1b1152b42e9",
+"hash": "083fc13eed7fdd6b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sugarbush.html": {
-"hash": "0c56525dea7b1607",
+"hash": "7c22c8c405c9dc69",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sugarloaf-provincial-park.html": {
-"hash": "c2eddb507cf35a6e",
+"hash": "d96c1479cc402507",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sugarloaf.html": {
-"hash": "0a087f2526f07201",
+"hash": "6d52def0ef391fb2",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/summit-lake-ski-snowboard-area.html": {
-"hash": "f8410c3f9dc0d97a",
+"hash": "fb40ced6eb618ca8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/summit-mountain.html": {
-"hash": "05142989d5ad5517",
+"hash": "70e92b4b4e7bb75d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/summit-west.html": {
-"hash": "14a07ab9601208c9",
+"hash": "191864f52cf919dc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sun-peaks.html": {
-"hash": "c73979ef43237506",
+"hash": "fba612125508e201",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sun-valley-bald-mountain.html": {
-"hash": "6c89bfd8c0e95938",
+"hash": "10de71fcd0834121",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/sun-valley-dollar-mountain.html": {
-"hash": "b2dd2bb48c5c93be",
+"hash": "927ccd085d7b21f5",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/sunburst.html": {
-"hash": "8d2c8a306fdca53d",
+"hash": "6486004de61a5694",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sundance.html": {
-"hash": "5706baa7017fb2a8",
+"hash": "f308d9ef9c686abc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sunday-river.html": {
-"hash": "9516be62d7dcfb63",
+"hash": "24d79e30aa7bcd3b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sundown.html": {
-"hash": "a2bfbde7520940cf",
+"hash": "12494659aabdf456",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sunlight.html": {
-"hash": "04bf6553fbfd7c0f",
+"hash": "3e0a263344c95eb7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sunridge.html": {
-"hash": "b5cae1369ddb19bf",
+"hash": "3ed829f2f58ccc7c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/sunrise-park.html": {
-"hash": "239d97b19f4b76b2",
+"hash": "42c4f5dc02b1852a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/swain-ski-snowboard.html": {
-"hash": "e67820e6629525e1",
+"hash": "d9d38b2852539876",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/swiss-valley-ski-lodge.html": {
-"hash": "7cc195a5bc971e05",
+"hash": "9f7bc1a41b3d568a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/table-mountain-regional-park.html": {
-"hash": "9d99ada5e8894acb",
+"hash": "9e7c97b51373207b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tabor-mountain.html": {
-"hash": "9a846fc3d8c7d779",
+"hash": "13f7df308506fd50",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tahoe-donner-downhill.html": {
-"hash": "fc9a35d1fdfe1976",
+"hash": "3625d83298f6dd3b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tamarack.html": {
-"hash": "741b3e2468f2a930",
+"hash": "501331a66d2567d3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/taos-ski-valley.html": {
-"hash": "275a147bb724d8b8",
+"hash": "c2b0aad5a618a95b",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/tawaitnaw-cross-country-ski-trails.html": {
-"hash": "f9d66c46333fa20a",
+"hash": "f020d303c47156c1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/telluride.html": {
-"hash": "b3b3922f4614a96f",
+"hash": "54ca9b485df5ba0a",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/tenney.html": {
-"hash": "0f0231d3cef32623",
+"hash": "6a263e49ba5a9000",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/terrain-park.html": {
-"hash": "a1f20d167ac7903b",
+"hash": "424572e7b816b798",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/terry-peak.html": {
-"hash": "c88f49c8ed3c3a55",
+"hash": "691d045e7543e7a1",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/teton-pass.html": {
-"hash": "5eda23d0ea7a00a7",
+"hash": "88babb100fc7e427",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-duck.html": {
-"hash": "d223cf7119ffe245",
+"hash": "c1d54e52db32b19a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-heights-ski-country-club.html": {
-"hash": "da61d684671998c3",
+"hash": "63d2ef7238cf5135",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-hermitage-club-at-haystack-mountain.html": {
-"hash": "1f31bc4880b63f5e",
+"hash": "598507dbbf7b404d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-hideout.html": {
-"hash": "d27c2f848233a3e5",
+"hash": "a41776c1f5867862",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-homestead-us-va.html": {
-"hash": "3a177cfa4131e0a8",
+"hash": "ecf818bf09e64f69",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-homestead.html": {
-"hash": "1a734271ce859b96",
+"hash": "5e8d25039a68fabc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-mountain-top-at-grand-geneva-resort-spa.html": {
-"hash": "4a495f28d221dc23",
+"hash": "c1d1a73e99413079",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/the-vermont-tech-rope-tow.html": {
-"hash": "54e55a32931f8f91",
+"hash": "4d28f9f045fa422c",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/three-summits.html": {
-"hash": "c19fed88cf592887",
+"hash": "fd7689f424855aab",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/thrill-hills.html": {
-"hash": "cf31b8e388d8db31",
+"hash": "6439d115ee9fb751",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/thunder-ridge.html": {
-"hash": "3619ba0b300ae96d",
+"hash": "f0001b0ac2169fab",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/thunderhill.html": {
-"hash": "da74d8f60105cd92",
+"hash": "f8f6c96eeb244586",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/timber-ridge.html": {
-"hash": "6c15db24dc803836",
+"hash": "a71843b3602f9ff8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/timberline-lodge.html": {
-"hash": "e2ee608b55607b8a",
+"hash": "77d8bddb6cd6ddec",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/timberline-mountain.html": {
-"hash": "0ad3fb4f1cb4166a",
+"hash": "951b947d26ff7045",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/titcomb-mountain.html": {
-"hash": "d59111b0b906a454",
+"hash": "072b03332bcca569",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/titus-mountain.html": {
-"hash": "3df2a47655d8a4ec",
+"hash": "cbf74aa5cc7fd8a8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/toboski.html": {
-"hash": "7b782dbb53639575",
+"hash": "d6b8ce620c4cbc42",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/treetops-sylvan.html": {
-"hash": "1d4770e276436314",
+"hash": "8433af79932192dc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/trestle-ridge.html": {
-"hash": "9000db3037a8e349",
+"hash": "d17302f9211fff15",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tri-town-ski-and-snowboard-village.html": {
-"hash": "559e3825d0d05cf4",
+"hash": "2e5b5831089a19d7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/triangle-sports-area.html": {
-"hash": "afcf90f6feecc64f",
+"hash": "adadf8704244573b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/troll.html": {
-"hash": "9e775c7340e9b6dc",
+"hash": "91caa7d1f7f032d6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/trollhaugen.html": {
-"hash": "dc1891ee573c87cb",
+"hash": "2769d2292ae0d632",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tubing-hill.html": {
-"hash": "d81ebd2caa3b886a",
+"hash": "791e5f58cc6267d9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/turner-mountain.html": {
-"hash": "2e7bc1aee60fe358",
+"hash": "117904df8e9b6d0d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tussey-mountain.html": {
-"hash": "45caf8190db6c89a",
+"hash": "063498702c71e954",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tweedsmuir.html": {
-"hash": "0686c15f0b88149c",
+"hash": "330712887a0e994f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/tyrol-basin-ski-and-snowboard-area.html": {
-"hash": "973c7494733d76c9",
+"hash": "85ce14378b32b153",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/uplands.html": {
-"hash": "be40f2077df733a5",
+"hash": "08691a16b465d2c4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/utah-olympic-park.html": {
-"hash": "d7e32e91ff9719d8",
+"hash": "17143869c59e88a2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/vail.html": {
-"hash": "ae930d62d1b29687",
+"hash": "5334b3898cdf0dd0",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/val-bialas.html": {
-"hash": "a7ebf4b0a035a1dc",
+"hash": "998f3cbb3223560b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/val-d-irene.html": {
-"hash": "e6fe6a8fcc57b06e",
+"hash": "f8c94fe3524916b8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/val-d-or.html": {
-"hash": "842c5af8b56e34e7",
+"hash": "9a039190d54f317e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/val-mauricie.html": {
-"hash": "1a65e512747ddc90",
+"hash": "635aa896aa1d84f9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/val-neigette.html": {
-"hash": "5ab053a0d8262db2",
+"hash": "e06d24d884951246",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/vallee-bleue.html": {
-"hash": "28972c614cd212b3",
+"hash": "b5c370a92654ab69",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/vallee-du-parc.html": {
-"hash": "3325a0b4f0bdf078",
+"hash": "1aa9e46e5960c2f9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/valley.html": {
-"hash": "8c44e2fff197644a",
+"hash": "577128e8fac75627",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/veterans-memorial.html": {
-"hash": "6a8579cebc1e99a2",
+"hash": "fd81d75d0d3186cc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/victor-constant.html": {
-"hash": "19a36f37cf1c0016",
+"hash": "6e5bcc97fed2184f",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/villa-olivia.html": {
-"hash": "2d7de5d83b348532",
+"hash": "2cc6b2bf4c4bccd2",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/villa-roma.html": {
-"hash": "48d309cdaf52dcc7",
+"hash": "b302e4ff15f18259",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/vista-ridge.html": {
-"hash": "db4d722437198973",
+"hash": "ddad89deea6b6ec5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wachusett-mountain.html": {
-"hash": "f3ee98eccb021731",
+"hash": "234c3edea67be527",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wapiti-valley.html": {
-"hash": "dfd6652de8ff85f0",
+"hash": "00e9ed90d779dc09",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wapiti.html": {
-"hash": "59c6376664cd4682",
+"hash": "cdb03754bc367e2e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/warner-canyon.html": {
-"hash": "cc84f9fb576dd88d",
+"hash": "60fc5cb6433df884",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wasatch-peaks-ranch.html": {
-"hash": "a643f6cf227b59ea",
+"hash": "7d35c05eea46b439",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/waterville-valley.html": {
-"hash": "36842f10710029f5",
+"hash": "d84ca41a39ba91d9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/welch-village.html": {
-"hash": "c5d4152db94ff871",
+"hash": "3d7155bbfc83ddc3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/west-mountain.html": {
-"hash": "cbbc71f2dfbc922d",
+"hash": "5d457fd5520408a8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whaleback-mountain.html": {
-"hash": "d9f29598c1ab5c53",
+"hash": "58f631b8cf219570",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whispering-pines.html": {
-"hash": "8c441c2c0d907843",
+"hash": "9f7809f95e7da93e",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whistler.html": {
-"hash": "bd7e8ebf709fd466",
+"hash": "6ff4fb77febc3601",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/white-hills.html": {
-"hash": "7dc4ccdd14e8204a",
+"hash": "ddaa428e19955d8a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/white-pass.html": {
-"hash": "24a4f1ddd09e53b2",
+"hash": "2a2d83aa6a278b08",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/white-pine.html": {
-"hash": "1f4106726a43f092",
+"hash": "8b40278ec15be5be",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whitecap-mountain.html": {
-"hash": "acd29d4965c3867d",
+"hash": "3669b9ab1a7191f8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whiteface-mountain.html": {
-"hash": "14c211fa55592fab",
+"hash": "2581b48a7fae9292",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
 "resorts/whitefish.html": {
-"hash": "8d0149ec73fb0174",
+"hash": "6a84e7e6d85c3726",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whitetail.html": {
-"hash": "bdd0210a09798052",
+"hash": "20b422277ae68519",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/whitewater.html": {
-"hash": "f07da630c8cfb9ec",
+"hash": "04d40fc7cde92b60",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wild-chutes-snow-tubing.html": {
-"hash": "9d39f93b6bb39d41",
+"hash": "fb76333cd9e59435",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wild-mountain.html": {
-"hash": "e4cfcf81547dab16",
+"hash": "7379fe152d1fc943",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wildcat-mountain.html": {
-"hash": "56687e5ac9efaebf",
+"hash": "7b855e12f8758570",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/willamette-pass.html": {
-"hash": "67fe1ed08cc216cb",
+"hash": "fe39518ddffc5df9",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/willard-mountain.html": {
-"hash": "f0a457161316b560",
+"hash": "4a7ddbbd6ccf0cd4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wilmot-mountain.html": {
-"hash": "047b26636971812e",
+"hash": "3348b1a3287951b7",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/windham-mountain-club.html": {
-"hash": "326913069fdb20b6",
+"hash": "e0d4d50acfb4a4d5",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/winsport-canada-olympic-park.html": {
-"hash": "84f6affca0caf1cf",
+"hash": "f33055d6ea4f6dc4",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/winter-park.html": {
-"hash": "fbc01285eb22f42e",
+"hash": "fa54c2b5a99722fc",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wintergreen.html": {
-"hash": "b1d8a47fc7f216eb",
+"hash": "ba0ed3672b15627d",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/winterplace.html": {
-"hash": "180c94e3800b90c7",
+"hash": "6e8a7d2e8abcd2d8",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wisp.html": {
-"hash": "4ac7d53723dbcab8",
+"hash": "a4c665aa6db7dc6b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wissahickon.html": {
-"hash": "8db12b5603d09439",
+"hash": "43d51b82eef97e14",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/wolf-creek.html": {
-"hash": "bbefdc7eb4d31290",
+"hash": "33938236a7defe2a",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/woods-valley.html": {
-"hash": "b466a4279afbc1f8",
+"hash": "7fd7f917c9880219",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/woodward.html": {
-"hash": "535640902bb11710",
+"hash": "818d3935612270f6",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/yawgoo-valley.html": {
-"hash": "62c2c731ff08d6db",
+"hash": "0782deb237cc88a3",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "resorts/yellowstone-club.html": {
-"hash": "4a72440aee849c90",
+"hash": "72abae92c236b566",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 }
 }

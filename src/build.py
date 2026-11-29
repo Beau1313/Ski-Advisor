@@ -704,6 +704,7 @@ def report_box(depth, x=None):
     who = f"{esc(x['name'])} and the mountains you save" if x else "the mountains you save"
     return f"""<section class="report" aria-labelledby="reportH">
     <div class="report-copy">
+      <img class="report-logo" src="{r}assets/logo-white.webp" alt="The Ski Advisor" width="150" height="81" loading="lazy">
       <h2 id="reportH">The Weekend Wax Report</h2>
       <p>A free email, launching this season. Every Thursday in ski season: this weekend's wax and iron temperature for {who}, in time to wax before you leave. Sign up now and you'll get the first one.</p>
     </div>
@@ -840,6 +841,7 @@ def home(full):
 <section class="t-hero t-hero-mtn" aria-labelledby="heroH">
   {HERO_MTNS}
   <div class="t-hero-in">
+    <img class="hero-logo" src="assets/logo-white.webp" alt="The Ski Advisor" width="280" height="150">
     <p class="t-tag">{ICON_SNOW}<span class="t-serif">Free wax &amp; tune advice for <span class="t-blue">{len(ALL)} ski areas</span></span></p>
     <h1 id="heroH">Snow forecast and ski wax for your mountain</h1>
     <p class="t-lead">Weather you can depend on, plus wax and ski tuning info for <b>your mountain</b>, <b>your snow</b> and <b>your skis</b>.</p>
@@ -1191,7 +1193,8 @@ def privacy_page():
                         "Privacy policy", "What happens to information when you use The Ski Advisor.", body, current="", crumb="Privacy")
 
 def not_found_page():
-    body = f"""<p>That page doesn't exist, or it has moved. Search for your resort instead:</p>
+    body = f"""<p><img class="nf-logo" src="assets/logo-navy.webp" alt="The Ski Advisor" width="150" height="81"></p>
+<p>That page doesn't exist, or it has moved. Search for your resort instead:</p>
 {search_box(0, "resorts/", "nfSearch")}
 <p>Or <a href="resorts/index.html">browse all {len(ALL)} resorts</a>, read the <a href="guides/index.html">tuning guides</a>, or go to the <a href="index.html">home page</a>.</p>"""
     html_text = content_page("404.html", "Page not found | The Ski Advisor", "Page not found.", "Page not found", "We couldn't find that page.", body, noindex=True, crumb="Not found")
@@ -1213,7 +1216,7 @@ def guide_page(g):
 <main class="wrap">
   {crumbs(1, [("Guides","index.html"),(g["title"],None)])}
   <article class="article">
-    <span class="byline">{"Buying guide" if g.get("kind") == "buy" else "Tuning guide"} · {mins} min read</span>
+    <span class="byline"><img class="byline-logo" src="../assets/logo-navy.webp" alt="The Ski Advisor" width="52" height="28">{ {"buy": "Buying guide", "xc": "Cross-country guide", "apres": "Après guide"}.get(g.get("kind"), "Tuning guide") } · {mins} min read</span>
     <h1>{g['title']}</h1>
     <p class="dek">{g['dek']}</p>
     {gb}
@@ -1344,10 +1347,10 @@ def main():
     write("report-thanks.html", report_thanks_page())
     for k in PASS_INFO: write(f"passes/{k}.html", pass_page(k))
     write("404.html", not_found_page())
-    for f in ("favicon.svg", "favicon-48.png", "apple-touch-icon.png", "og-image.jpg", "logo-header.webp", "logo-navy.webp"):
+    for f in ("favicon.svg", "favicon-48.png", "apple-touch-icon.png", "og-image.jpg", "logo-header.webp", "logo-navy.webp", "logo-white.webp"):
         src_f = os.path.join(SRC, "brand", f)
         if os.path.exists(src_f):
-            dst = os.path.join(OUT, "assets" if f in ("og-image.jpg", "logo-header.webp", "logo-navy.webp") else "", f); os.makedirs(os.path.dirname(dst), exist_ok=True)
+            dst = os.path.join(OUT, "assets" if f in ("og-image.jpg", "logo-header.webp", "logo-navy.webp", "logo-white.webp") else "", f); os.makedirs(os.path.dirname(dst), exist_ok=True)
             with open(src_f, "rb") as a, open(dst, "wb") as b: b.write(a.read())
     urls = ([""] + ["resorts/index.html"] + [f"regions/{c.lower()}.html" for c in sorted(REGIONS)] + [f"resorts/{x['id']}.html" for x in ALL] +
             ["passes/epic.html", "passes/ikon.html"] + ["guides/index.html"] + [f"guides/{g['slug']}.html" for g in GUIDES] + ["about.html", "contact.html", "privacy.html"])

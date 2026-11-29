@@ -912,6 +912,23 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 .apres-suggest{margin-top:28px;padding:22px;border-radius:16px;background:#F5F8FE;border:1px solid #DCE8F8;scroll-margin-top:calc(var(--navh) + 24px)}
 .apres-suggest h2{margin-top:0}
 .apres-suggest .btn{text-decoration:none}
+
+/* The logo in more places, so visitors get to know it. */
+.hero-logo{width:min(260px,58vw);height:auto;margin-bottom:4px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.25))}
+.slab-logo{margin-left:auto;display:inline-flex}
+.slab-logo img{width:84px;height:auto}
+.wax-card .slab-logo .on-light{display:none}
+.wax-card[data-tone="dark"] .slab-logo .on-dark{display:none}
+.wax-card[data-tone="dark"] .slab-logo .on-light{display:block}
+.byline{display:inline-flex;align-items:center;gap:10px}
+.byline-logo{width:52px;height:auto}
+.report-logo{width:150px;height:auto;margin:0 auto 6px;display:block}
+.nf-logo{width:150px;height:auto}
+@media (max-width:560px){.slab-top{align-items:flex-start}.slab-top #heroEyebrow{flex:1 1 0;min-width:0}.slab-top .seg{flex-basis:100%;order:3}.slab-logo img{width:60px}}
+/* Training day / Race day switch inside the colored wax box: no white background, or the unselected
+   option's white text disappears. */
+.wax-slab .seg{background:transparent}
+.slab-top .seg button{flex:1;white-space:nowrap}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7effe80b68fa4bdd9944534b8a820936"}'></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theskiadvisor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resorts", "item": "https://theskiadvisor.com/resorts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Idaho", "item": "https://theskiadvisor.com/regions/us-id.html"}, {"@type": "ListItem", "position": 4, "name": "Brundage Mountain", "item": "https://theskiadvisor.com/resorts/brundage-mountain.html"}]}, {"@context": "https://schema.org", "@type": "SkiResort", "name": "Brundage Mountain", "mainEntityOfPage": "https://theskiadvisor.com/resorts/brundage-mountain.html", "geo": {"@type": "GeoCoordinates", "latitude": 44.9998, "longitude": -116.1426, "elevation": 2318}, "address": {"@type": "PostalAddress", "addressRegion": "Idaho", "addressCountry": "US"}, "sameAs": ["https://brundage.com/"]}]</script>
@@ -960,6 +977,7 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
         <div class="wax-slab">
           <div class="slab-top">
             <span id="heroEyebrow">Today at mid-mountain</span>
+            <span class="slab-logo" aria-hidden="true"><img class="on-dark" src="../assets/logo-white.webp" alt="" width="84" height="45"><img class="on-light" src="../assets/logo-navy.webp" alt="" width="84" height="45"></span>
             <div class="seg" role="group" aria-label="Training or race day" id="raceSeg" hidden>
               <button type="button" id="modeTraining" aria-pressed="false">Training day</button>
               <button type="button" id="modeRace" aria-pressed="true">Race day</button>
@@ -1101,6 +1119,7 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 
   <section class="report" aria-labelledby="reportH">
     <div class="report-copy">
+      <img class="report-logo" src="../assets/logo-white.webp" alt="The Ski Advisor" width="150" height="81" loading="lazy">
       <h2 id="reportH">The Weekend Wax Report</h2>
       <p>A free email, launching this season. Every Thursday in ski season: this weekend's wax and iron temperature for Brundage Mountain and the mountains you save, in time to wax before you leave. Sign up now and you'll get the first one.</p>
     </div>
