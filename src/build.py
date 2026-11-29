@@ -908,6 +908,8 @@ def home(full):
 
 TOOL_FRAG = open(os.path.join(SRC, "tool-fragment.html")).read()
 
+from snow_reports import SNOW_REPORTS   # direct snow report links for bigger mountains
+
 def resort_site(x):
     """The resort's own website from OpenStreetMap, or None when it's missing or isn't a web address."""
     w = (x.get("website") or "").strip()
@@ -918,13 +920,15 @@ def resort_site(x):
 def resort_report(x):
     """Resort pages: a link to the resort's own site for what's happening on the mountain now (open or closed,
     lifts and runs open, measured new snow), next to our forecast of what's coming."""
-    w = resort_site(x)
+    direct = SNOW_REPORTS.get(x["id"])
+    w = direct or resort_site(x)
     if not w: return ""
     host = re.sub(r"^https?://(www\.)?", "", w).split("/")[0]
+    label = f"Snow report on {esc(host)}" if direct else f"Check {esc(host)}"
     return f"""<div class="card report-card">
         <div class="label">Snow report from the resort</div>
         <p>Lifts open, new snow and today's temps, straight from the resort.</p>
-        <a class="btn btn-red report-btn" href="{esc(w)}" target="_blank" rel="noopener">Check {esc(host)}<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-red report-btn" href="{esc(w)}" target="_blank" rel="noopener">{label}<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>"""
 
 def apres_line(x):

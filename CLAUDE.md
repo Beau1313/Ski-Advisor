@@ -44,6 +44,8 @@ python3 src/preview.py                                # http://localhost:8000
   updates it, so commit it with `site/`.
   Burgers and Brews (25 après picks, `guides/burgers-and-brews.html`, and the Après line on matching resort pages)
   lives in `src/apres.py`. Restaurants close and change hands: re-check each spot and its website every fall.
+  The "Snow report from the resort" box links to the resort's OpenStreetMap website, or for bigger mountains to
+  its snow report page listed in `src/snow_reports.py`. Re-check those addresses every fall too.
 - `src/tool.js`: everything in the browser: wax and edge picks, weekend Saturday/Sunday toggle, search and
   Near me, Epic/Ikon filter, My mountains, share image, wax log, Weekend Wax Report signup, mobile menu.
   The wax bands (`BANDS`) must match `BANDS` in build.py.
