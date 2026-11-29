@@ -1044,7 +1044,7 @@ def resorts_index():
                           "resorts/index.html", 1, bc_ld([("Home",""),("Resorts","resorts/index.html")])), body)
 
 
-EFFECTIVE = "November 20, 2026"
+EFFECTIVE = "November 29, 2026"
 AMZ_NOTE = "As an Amazon Associate, The Ski Advisor earns from qualifying purchases."
 
 def content_page(path, title, desc, h1, dek, body, current="", noindex=False, crumb=None):
@@ -1094,6 +1094,7 @@ def contact_page():
   <div class="field"><label for="cTopic">Topic</label>
     <select id="cTopic" name="topic">
       <option>Question about wax or tuning</option>
+      <option value="Suggest a Burgers and Brews spot">Suggest a Burgers and Brews spot</option>
       <option>Correction to a resort's details</option>
       <option>Partnership or advertising</option>
       <option>Something else</option>
@@ -1163,7 +1164,7 @@ def privacy_page():
 <p class="byline">Effective {EFFECTIVE}</p>
 <p>The Ski Advisor (theskiadvisor.com) is a free website. You don't need an account, and we don't sell personal information. This policy explains what information is involved when you use the site.</p>
 <h2>Information you give us</h2>
-<p>If you use the <a href="contact.html">contact form</a>, we receive your email address, your message, the topic you chose and, if you give it, your name. We use it only to reply to you. The form is handled by our host, Netlify, which stores submissions for us. We delete messages when we no longer need them, or sooner if you ask.</p>
+<p>If you use the <a href="contact.html">contact form</a>, we receive your email address, your message, the topic you chose and, if you give it, your name. We use it only to reply to you. The form is handled by our host, Netlify, which stores submissions for us. We delete messages when we no longer need them, or sooner if you ask. If you suggest a Burgers and Brews spot, we may add the spot to that list; we never publish your name or email address.</p>
 <p>If you sign up for the <b>Weekend Wax Report</b>, we receive your email address, the resort page you signed up on, and the mountains saved in your browser's My mountains list, so the report can cover them. We use them only to send you the report. Netlify stores signups for us; when the report launches, we'll use an email service to send it and will name it here first. Every email has a one-click unsubscribe link, and you can ask us to delete your address at any time.</p>
 <h2>Information stored in your browser</h2>
 <p>The site remembers a few choices in your own browser's local storage: your temperature units, how you ski or ride, training or race-day mode, the mountains you save to My mountains, your season-pass filter, your wax log (when you last waxed and how many ski days since), and which tuning steps you've checked off. This stays on your device; it isn't sent to us. Clear your browser's site data to remove it.</p>

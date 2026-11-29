@@ -79,7 +79,7 @@ def apres_body(resort_href):
     html.append('<p>Twenty-five burger-and-beer spots at or near major ski areas, the kind of places skiers head after the last chair. '
                 'We picked them from what local tourism sites, ski magazines and travel guides recommend most, not from a taste test of our own, '
                 'and we haven\'t eaten at every one. Hours change with the seasons and some close in spring and fall, so check their website before you go. '
-                'Know a better spot? <a href="../contact.html">Tell us</a>.</p>')
+                'Got a favorite we missed? <a href="#suggest">Tell us about it</a>.</p>')
     for region, spots in APRES:
         html.append(f'<h2>{region}</h2>')
         for spot, area, rids, url, about in spots:
@@ -88,4 +88,8 @@ def apres_body(resort_href):
                         f'<p class="apres-area">{area}</p><p>{about}</p>'
                         f'<p class="apres-links"><a href="{url}" target="_blank" rel="noopener">Website</a>'
                         f'<a href="{resort_href(rids[0])}">Today\'s wax and forecast</a></p></div>')
+    html.append('<div class="apres-suggest" id="suggest"><h2>Tell us your favorite spot</h2>'
+                '<p>Know a burger-and-beer spot skiers love near your mountain? Send us its name, the town or ski area, and what makes it great. '
+                'We read every suggestion, and yours might make the list.</p>'
+                '<p><a class="btn btn-red" href="../contact.html?topic=apres">Suggest a spot</a></p></div>')
     return "\n".join(html)

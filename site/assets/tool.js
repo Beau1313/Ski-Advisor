@@ -1007,6 +1007,14 @@ function initReport(){
   });
 }
 
+/* ---------- Contact page: "Suggest a spot" links arrive with ?topic=apres ---------- */
+function initContactTopic(){
+  const sel = $("cTopic"), msg = $("cMsg");
+  if(!sel || !/[?&]topic=apres\b/.test(location.search)) return;
+  sel.value = "Suggest a Burgers and Brews spot";
+  if(msg) msg.placeholder = "The spot's name, the town or ski area, and what makes it great";
+}
+
 /* ---------- Mobile menu ---------- */
 function initMenu(){
   const btn = document.querySelector(".t-burger"), menu = $("tMenu");
@@ -1023,6 +1031,7 @@ initSearch();
 initNearMe();
 initPassFilter();
 initMenu();
+initContactTopic();
 initReport();
 document.querySelectorAll("[data-edge-diagram]").forEach(el=>{ el.innerHTML = edgeSVG(Number(el.dataset.base), Number(el.dataset.side)); });
 if(PAGE==="resort"){
