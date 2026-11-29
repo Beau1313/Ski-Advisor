@@ -899,6 +899,16 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 /* A row of labeled shop buttons (Benches, Iron holders, Ski racks). */
 .shop-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
 .shop-row>span{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;font-weight:600;font-size:14px}
+
+/* Burgers and Brews page and the Après line on resort pages. */
+.apres-spot{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;scroll-margin-top:calc(var(--navh) + 24px)}
+.apres-spot h3{display:flex;align-items:center;gap:10px;margin:0 0 2px;font-size:19px}
+.apres-n{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand-red);color:#FFFFFF;font-size:14px;font-weight:700}
+.apres-area{margin:0 0 6px 40px;font-size:14px;font-weight:600;color:var(--muted)}
+.apres-spot p{margin-left:40px}
+.apres-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:15px;margin-bottom:0}
+.apres-line{margin-top:14px;padding:12px 14px;border-radius:12px;background:#F5F8FE}
+@media (max-width:560px){.apres-spot p,.apres-area{margin-left:0}}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7effe80b68fa4bdd9944534b8a820936"}'></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theskiadvisor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resorts", "item": "https://theskiadvisor.com/resorts/index.html"}, {"@type": "ListItem", "position": 3, "name": "New Hampshire", "item": "https://theskiadvisor.com/regions/us-nh.html"}, {"@type": "ListItem", "position": 4, "name": "Ragged Mountain Resort", "item": "https://theskiadvisor.com/resorts/ragged.html"}]}, {"@context": "https://schema.org", "@type": "SkiResort", "name": "Ragged Mountain Resort", "mainEntityOfPage": "https://theskiadvisor.com/resorts/ragged.html", "geo": {"@type": "GeoCoordinates", "latitude": 43.4808, "longitude": -71.844, "elevation": 673}, "address": {"@type": "PostalAddress", "addressRegion": "New Hampshire", "addressCountry": "US"}, "sameAs": ["https://www.raggedmountainresort.com/"]}]</script>

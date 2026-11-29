@@ -559,6 +559,14 @@ GUIDES.insert(1, SNOWBOARD_GUIDE)
 GUIDES.insert(2, XC_GUIDE)
 GUIDES.insert(GUIDES.index(next(g for g in GUIDES if g["slug"] == "how-to-sharpen-ski-edges")) + 1, GRIND_GUIDE)
 GUIDES.insert(GUIDES.index(GRIND_GUIDE) + 1, PTEX_GUIDE)
+from apres import apres_body, apres_by_resort   # Burgers and Brews (après picks)
+APRES_BY = apres_by_resort()
+GUIDES.append(dict(kind="apres", slug="burgers-and-brews", title="Burgers and Brews: 25 Ski-Town Favorites",
+  desc="Twenty-five burger-and-beer spots at or near major ski areas in the US and Canada, from Jackson Hole and Park City to Stowe, Whistler and Tremblant, with links to each one.",
+  card="Twenty-five après burger-and-beer spots at major ski areas, with links.",
+  dek="Where skiers go for a burger and a beer after the last chair, at 25 major ski areas across the US and Canada.",
+  related=["ski-wax-temperature-chart", "how-to-wax-skis", "ski-tuning-gear"],
+  body=apres_body(lambda rid: f"../resorts/{rid}.html")))
 from guides_buy import BUY_GUIDES   # buying guides (iron, $100 kit, race wax)
 GUIDES.extend(BUY_GUIDES)
 G_BY = {g["slug"]: g for g in GUIDES}
@@ -892,6 +900,13 @@ def home(full):
 
 TOOL_FRAG = open(os.path.join(SRC, "tool-fragment.html")).read()
 
+def apres_line(x):
+    """On resort pages with a Burgers and Brews pick: one line pointing to it."""
+    if x["id"] not in APRES_BY: return ""
+    n, (spot, area, *_rest) = APRES_BY[x["id"]]
+    return (f'<p class="apres-line"><b>Après:</b> for a burger and a beer nearby, try <a href="../guides/burgers-and-brews.html#spot-{n}">{esc(spot)}</a>, '
+            f'one of our <a href="../guides/burgers-and-brews.html">25 Burgers and Brews</a> picks.</p>')
+
 def resort_page(x):
     firm = climate(x) in ("east", "midwest", "rockies")
     others = ["ski-wax-temperature-chart", "ski-edge-angles", "how-to-wax-skis", "icy-and-man-made-snow" if firm else "waxing-for-spring-snow", "race-wax-vs-training-wax"]
@@ -953,7 +968,7 @@ def resort_page(x):
   {report_box(1, x)}
   <section class="block" aria-labelledby="aboutH">
     <div class="about">
-      <div class="prose"><h2 id="aboutH">Skiing {name}'s snow</h2>{about}</div>
+      <div class="prose"><h2 id="aboutH">Skiing {name}'s snow</h2>{about}{apres_line(x)}</div>
       <div class="card"><h3>Tuning tips for {name}</h3><ul class="tips">{tips}</ul></div>
     </div>
   </section>
@@ -1182,7 +1197,7 @@ def not_found_page():
     # served at any missing path, so every link must start from the site root
     return re.sub(r'((?:href|src|data-index|data-prefix)=")(?!https?:|/|#|mailto:)', r'\1/', html_text)
 
-def guide_kind(g): return {"buy": "Buying guide · ", "xc": "Cross-country · "}.get(g.get("kind"), "")
+def guide_kind(g): return {"buy": "Buying guide · ", "xc": "Cross-country · ", "apres": "Après · "}.get(g.get("kind"), "")
 
 def guide_page(g):
     gb = guide_body(g)
@@ -1218,7 +1233,8 @@ def guide_page(g):
 
 def guides_index():
     card = lambda g: f'<a class="guide-card" href="{g["slug"]}.html"><small>{read_minutes(guide_body(g))} min read</small><b>{g["title"]}</b><span>{g["card"]}</span></a>'
-    cards = "".join(card(g) for g in GUIDES if g.get("kind") not in ("buy", "xc"))
+    cards = "".join(card(g) for g in GUIDES if g.get("kind") not in ("buy", "xc", "apres"))
+    apres = "".join(card(g) for g in GUIDES if g.get("kind") == "apres")
     xc = "".join(card(g) for g in GUIDES if g.get("kind") == "xc")
     buy = "".join(card(g) for g in GUIDES if g.get("kind") == "buy")
     body = f"""{page_info("guides")}
@@ -1233,6 +1249,10 @@ def guides_index():
   <section class="home-sec" aria-labelledby="xcH">
     <div class="section-head"><h2 id="xcH">Cross-country</h2><p class="muted">Grip wax, klister and glide wax for classic and skate skis.</p></div>
     <div class="guide-grid">{xc}</div>
+  </section>
+  <section class="home-sec" aria-labelledby="apresH">
+    <div class="section-head"><h2 id="apresH">Burgers and Brews</h2><p class="muted">Where skiers go for a burger and a beer after the last chair.</p></div>
+    <div class="guide-grid">{apres}</div>
   </section>
   <section class="home-sec" aria-labelledby="buyH">
     <div class="section-head"><h2 id="buyH">Buying guides</h2><p class="muted">What to buy, what to skip, and where to spend.</p></div>
