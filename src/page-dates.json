@@ -60,9 +60,9 @@
 "modified": "2026-11-27"
 },
 "guides/index.html": {
-"hash": "0de3a9cdfac011b5",
+"hash": "cd05e14dc579f51b",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "guides/race-wax-vs-training-wax.html": {
 "hash": "aa8ccc90dd81d66b",
@@ -73,6 +73,11 @@
 "hash": "c759e75dfc3857e0",
 "published": "2026-11-19",
 "modified": "2026-11-27"
+},
+"guides/ski-tuning-gear.html": {
+"hash": "ff0d2ba23a760454",
+"published": "2026-11-29",
+"modified": "2026-11-29"
 },
 "guides/ski-tuning-kit-under-100.html": {
 "hash": "e19ade284fb1e480",
@@ -100,9 +105,9 @@
 "modified": "2026-11-26"
 },
 "index.html": {
-"hash": "c3ef61c49428f83a",
+"hash": "408af86770780c81",
 "published": "2026-11-19",
-"modified": "2026-11-27"
+"modified": "2026-11-29"
 },
 "passes/epic.html": {
 "hash": "9625f6dd423200a2",

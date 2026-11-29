@@ -5,7 +5,85 @@ HOW_PICKED = ('<p class="disclose"><b>How we picked:</b> we haven\'t lab-tested 
               "manufacturer specs and what ski shops and race programs commonly use, and we update the page when models change. "
               "As an Amazon Associate, The Ski Advisor earns from qualifying purchases; commissions don't change the picks.</p>")
 
-BUY_GUIDES = [
+GEAR_GUIDE = dict(slug="ski-tuning-gear", kind="buy", title="Ski Tuning Gear: Wax, Irons, Files, Stones and More",
+  desc="Every tool for tuning skis and snowboards at home: wax, waxing irons, scrapers, brushes, files, diamond stones, gummy stones, edge guides and vises, with what to look for and where to buy.",
+  card="Every home tuning tool in one place: what it does, what to look for, where to buy.",
+  dek="Every tool for waxing and sharpening skis and snowboards at home: what each one does, what to look for, and how hot to run your iron.",
+  related=["ski-tuning-kit", "best-ski-wax-iron", "ski-tuning-kit-under-100"],
+  body=HOW_PICKED + """
+<p>New to tuning? Start with the five tools in <a href="ski-tuning-kit.html">what to buy first</a>, or a <a href="ski-tuning-kit-under-100.html">starter kit under $100</a>. This page covers every tool, in the order you'll use them.</p>
+<h2 id="wax">Ski wax</h2>
+<p>Hot wax comes in blocks for a temperature range, or as a universal all-temperature wax. A universal wax is fine if you wax a few times a season; temperature waxes glide better when they match the snow. Pick yours with the <a href="ski-wax-temperature-chart.html">wax temperature chart</a>, or let your mountain's page pick it from the forecast.</p>
+<ul>
+<li><b>Look for:</b> fluoro-free wax (fluorinated waxes are banned in FIS racing), and the snow temperature printed on the package. The label wins over any color chart.</li>
+<li><b>How much:</b> a 60 g block does a pair of skis several times; a snowboard takes two to three times as much.</li>
+</ul>
+<p>[[SHOP:fluoro free ski wax]]</p>
+<h2 id="iron">Waxing iron</h2>
+<p>A ski iron melts the wax into the base. Use a dedicated waxing iron, not a clothes iron: it has a thick, flat plate that holds a steady temperature, and no steam holes to leave grooves of cold wax.</p>
+<ul>
+<li><b>Look for:</b> a thick plate, a thermostat marked in degrees, and a steady temperature. See <a href="best-ski-wax-iron.html">how to choose a ski wax iron</a>.</li>
+</ul>
+<h3>How hot should my iron be?</h3>
+<p>Set it to <b>the temperature printed on the wax</b>. Most hot waxes ask for about <b>120 to 150°C (250 to 300°F)</b>: warm, soft waxes at the low end, cold, hard waxes at the high end. When you drip the wax, it should melt and drip steadily. Spread it in one slow pass that leaves a thin, wet-looking film. If the wax smokes, the iron is too hot; turn it down. If the iron drags or the wax won't spread, turn it up a little. Keep the iron moving, and never leave it resting on the base.</p>
+<p>[[SHOP:ski waxing iron]]</p>
+<h2 id="scrapers">Scrapers</h2>
+<p>A plexi scraper takes the excess wax off once it has cooled. It won't hurt the base the way a metal scraper can.</p>
+<ul>
+<li><b>Look for:</b> 4 to 5 mm thick plexi, wide enough for your skis or board. Keep its edge sharp with a scraper sharpener or a file; a dull scraper smears wax instead of cutting it.</li>
+<li><b>Tip:</b> clear wax off the edges and sidewalls with the corner or notch of the scraper.</li>
+</ul>
+<p>[[SHOP:ski wax plexi scraper]]</p>
+<h2 id="brushes">Brushes</h2>
+<p>Brushing after scraping clears wax out of the base structure, which is what makes a waxed base fast. Brush tip to tail.</p>
+<ul>
+<li><b>Nylon:</b> the one to start with. Use it after every scrape.</li>
+<li><b>Brass or bronze:</b> cleans the base before waxing and opens the structure; also good after cold, hard waxes.</li>
+<li><b>Horsehair:</b> a soft finishing brush that leaves the base shiny.</li>
+<li><b>Look for:</b> brushes the width of your skis; a combination brush covers two in one.</li>
+</ul>
+<p>[[SHOP:ski wax brush nylon horsehair]]</p>
+<h2 id="files">Files</h2>
+<p>A file removes steel fast. Use it only to set a new side bevel or repair real edge damage, because every pass shortens the life of the edge. Day-to-day sharpening is done with stones.</p>
+<ul>
+<li><b>Look for:</b> a medium-cut chrome file about 8 to 10 inches (20 to 25 cm) long that fits your edge guide, and a file brush to keep it clean.</li>
+</ul>
+<p>[[SHOP:ski edge file chrome]]</p>
+<h2 id="stones">Diamond stones</h2>
+<p>Diamond stones do most home sharpening: they remove burrs and small nicks, then polish the edge. Use them in your side edge guide, wet with water or alcohol so they cut cleanly and don't clog.</p>
+<ul>
+<li><b>Coarse, 100 to 200 grit:</b> burrs, rock damage and dull edges.</li>
+<li><b>Medium, 400 grit:</b> everyday sharpening.</li>
+<li><b>Fine, 600 grit and up:</b> polishing for firm and icy snow.</li>
+<li><b>Look for:</b> a set of two or three grits that fits your guide. See <a href="how-to-sharpen-ski-edges.html">how to sharpen ski edges</a>.</li>
+</ul>
+<p>[[SHOP:diamond stone ski edge set]]</p>
+<h2 id="gummy">Gummy stones</h2>
+<p>A gummy stone is a soft rubber-abrasive block. Use it to knock off the tiny burr after sharpening, to lightly detune tips and tails, and to take off light rust.</p>
+<ul>
+<li><b>Look for:</b> a medium gummy stone; they last for years.</li>
+</ul>
+<p>[[SHOP:gummy stone ski]]</p>
+<h2 id="guides">Edge guides</h2>
+<p>An edge guide holds the file or stone at a fixed angle, so you sharpen at the same angle every time.</p>
+<ul>
+<li><b>Side edge guide:</b> the one you'll use all winter. Buy it at the same side bevel the shop set, usually 2°. Labels vary: an 88° guide and a 92° guide cut the same 2° edge. See <a href="ski-edge-angles.html">edge angles explained</a>.</li>
+<li><b>Base edge guide:</b> 0.5° or 1°, for a light deburr only. The base bevel itself is set by a shop's <a href="stone-grind-and-base-structure.html">stone grind</a>.</li>
+<li><b>Look for:</b> a guide with a clamp that holds the file or stone firmly.</li>
+</ul>
+<p>[[SHOP:side edge guide ski]]</p>
+<h2 id="vise">Vises and brake retainers</h2>
+<p>A ski vise holds the ski steady, base up for waxing and on its side for edges. Brake retainers, or a thick rubber band, hold the brakes up out of the way.</p>
+<ul>
+<li><b>Look for:</b> a vise that clamps to your bench and fits the width of your skis; a snowboard needs wider supports.</li>
+</ul>
+<p>[[SHOP:ski tuning vise]]</p>
+<h2 id="kits">Tuning kits</h2>
+<p>A kit bundles the basics: usually an iron, wax, a scraper, a brush and sometimes an edge tool. It's the easy way to start, then add better pieces as you go. See <a href="ski-tuning-kit-under-100.html">a starter kit under $100</a> and <a href="ski-tuning-kit.html">what to buy first</a>.</p>
+<p>[[SHOP:ski tuning kit wax iron]]</p>
+""")
+
+BUY_GUIDES = [GEAR_GUIDE,
  dict(slug="best-ski-wax-iron", kind="buy", title="Best Ski Wax Iron: What to Buy and What to Skip",
   desc="How to choose a ski or snowboard waxing iron: plate thickness, thermostat, wattage, 120-volt models, and which irons fit a few waxes a season versus race prep.",
   card="The iron is the one tool worth spending on. Here's what separates a good one.",

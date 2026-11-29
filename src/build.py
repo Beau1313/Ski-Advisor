@@ -616,12 +616,23 @@ ICON_WAX = '''<svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"
 <path d="M14 34 L54 20 L78 30 L38 44 Z" fill="#BFDBFE"/><path d="M14 34 L38 44 L38 76 L14 66 Z" fill="url(#twxa)"/><path d="M38 44 L78 30 L78 62 L38 76 Z" fill="#2563EB"/>
 <path d="M18 36 L52 24 L70 31 L38 42 Z" fill="url(#twxb)"/></svg>'''
 
+# The "Tuning Gear" menu: sections of guides/ski-tuning-gear.html.
+GEAR_MENU = [("wax", "Wax"), ("iron", "Waxing irons"), ("scrapers", "Scrapers"), ("brushes", "Brushes"), ("files", "Files"),
+             ("stones", "Diamond stones"), ("gummy", "Gummy stones"), ("guides", "Edge guides"), ("vise", "Vises"), ("kits", "Tuning kits")]
+
 def header(depth, current="", chips=""):
     """Floating white pill navigation (Buildify theme)."""
     r = "../"*depth
     cur = lambda k: ' aria-current="page"' if current == k else ""
-    links = (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>Guides</a>'
-             f'<a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a>')
+    g = f'{r}guides/ski-tuning-gear.html'
+    gear = "".join(f'<a href="{g}#{a}">{t}</a>' for a, t in GEAR_MENU)
+    caret = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    def links_for(menu):
+        dd = (f'<div class="t-dd"><a class="t-dd-top" href="{g}"{cur("gear")}>Tuning Gear{caret}</a><div class="t-dd-menu">{gear}</div></div>' if not menu
+              else f'<a href="{g}"{cur("gear")}>Tuning Gear</a><div class="t-menu-sub">{gear}</div>')
+        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>Guides</a>{dd}'
+                f'<a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a>')
+    links, mlinks = links_for(False), links_for(True)
     cta = f'<a class="btn btn-red" href="{r}resorts/index.html">Find your mountain</a>'
     burger = '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     chiprow = f'<div class="wrap t-chiprow">{chips}</div>' if chips else ""
@@ -631,7 +642,7 @@ def header(depth, current="", chips=""):
     <nav class="t-links" aria-label="Site">{links}</nav>
     <div class="t-right">{cta}<button type="button" class="t-burger" aria-label="Open menu" aria-expanded="false" aria-controls="tMenu">{burger}</button></div>
   </div>
-  <nav class="t-menu" id="tMenu" aria-label="Menu" hidden>{links}<hr>{cta}</nav>
+  <nav class="t-menu" id="tMenu" aria-label="Menu" hidden>{mlinks}<hr>{cta}</nav>
 </header>{chiprow}"""
 
 def footer(depth):
@@ -792,10 +803,6 @@ FAQ = [
  ("Are the waxes fluoro-free?", "Yes. Every wax we suggest is fluoro-free, including race waxes and top coats."),
 ]
 
-# AvantLink (REI and evo affiliate network) site-ownership check, on the home page only. Exactly as AvantLink
-# gave it: their checker looks for this tag in the page. Remove once AvantLink confirms the site.
-AVANTLINK_VERIFY = '<script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=918d765b3f6bcf4bb353c23694cc8047a4e62a87"></script>'
-
 def home(full):
     """Home page in the Buildify theme's landing layout, with the site's real content."""
     cards = "".join(f"""<a class="resort-card t-card" href="resorts/{x['id']}.html">
@@ -826,7 +833,7 @@ def home(full):
       <li><div class="hp-card"><span class="hp-ic">{HP_ICONS["snow"]}</span><span><b>Snow forecast at mid-mountain</b>, plus the National Weather Service 7-day forecast for US resorts</span></div></li>
       <li><div class="hp-card"><span class="hp-ic">{HP_ICONS["wax"]}</span><span><b>Wax color and iron temp</b> for today, tomorrow or the weekend</span></div></li>
       <li><div class="hp-card"><span class="hp-ic">{HP_ICONS["edge"]}</span><span><b>Edge angles and a home tune</b>, step by step</span></div></li>
-      <li><a class="hp-card" href="guides/index.html#buyH"><span class="hp-ic">{HP_ICONS["bag"]}</span><span><b>Tuning gear worth buying</b>: kits, irons and wax</span></a></li>
+      <li><a class="hp-card" href="guides/ski-tuning-gear.html"><span class="hp-ic">{HP_ICONS["bag"]}</span><span><b>Tuning gear worth buying</b>: kits, irons and wax</span></a></li>
     </ul>
     {hero_search()}
     <p class="hero-hook">Is your wax right for today's snow?</p>
@@ -875,7 +882,6 @@ def home(full):
 <div class="t-cta-wrap">{report_box(0)}</div>
 {footer(0)}
 <script src="assets/tool.js"></script>"""
-    if full: body += "\n" + AVANTLINK_VERIFY
     return doc(full, h, body)
 
 TOOL_FRAG = open(os.path.join(SRC, "tool-fragment.html")).read()
@@ -1181,7 +1187,7 @@ def guide_page(g):
            "mainEntityOfPage":DOMAIN+f"/guides/{g['slug']}.html"},
           bc_ld([("Home",""),("Guides","guides/index.html"),(g["title"],f"guides/{g['slug']}.html")])]
     body = f"""{page_info("guide")}
-{header(1, "guides")}
+{header(1, "gear" if g["slug"] == "ski-tuning-gear" else "guides")}
 <main class="wrap">
   {crumbs(1, [("Guides","index.html"),(g["title"],None)])}
   <article class="article">
