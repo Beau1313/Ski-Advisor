@@ -934,6 +934,12 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 .slab-top .seg button{flex:1;white-space:nowrap}
 /* Burgers and Brews menu: four region columns. */
 .t-dd-menu.t-dd-wide{grid-template-columns:repeat(5,auto);min-width:0}
+
+/* Resort pages: link to the resort's own snow report, beside our forecast. */
+.report-card{gap:10px}
+.report-card p{margin:0;line-height:1.55}
+.report-btn{align-self:flex-start;display:inline-flex;gap:8px;text-decoration:none;font-size:15px;padding:11px 18px}
+.report-note{font-size:13.5px;color:var(--muted)}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7effe80b68fa4bdd9944534b8a820936"}'></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theskiadvisor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resorts", "item": "https://theskiadvisor.com/resorts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Ontario", "item": "https://theskiadvisor.com/regions/ca-on.html"}, {"@type": "ListItem", "position": 4, "name": "Snow Valley Ski Resort", "item": "https://theskiadvisor.com/resorts/snow-valley-ca-on.html"}]}, {"@context": "https://schema.org", "@type": "SkiResort", "name": "Snow Valley Ski Resort", "mainEntityOfPage": "https://theskiadvisor.com/resorts/snow-valley-ca-on.html", "geo": {"@type": "GeoCoordinates", "latitude": 44.4084, "longitude": -79.7916, "elevation": 323}, "address": {"@type": "PostalAddress", "addressRegion": "Ontario", "addressCountry": "CA", "addressLocality": "Springwater"}, "sameAs": ["https://www.skisnowvalley.com"]}]</script>
@@ -1013,6 +1019,12 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
         <div class="nws-week" id="nwsWeek" role="group" aria-label="Next 7 days: tap a day to read its forecast"></div>
         <div class="nws-detail" id="nwsDetail" aria-live="polite"></div>
         <p class="nws-credit" id="nwsCredit"></p>
+      </div>
+      <div class="card report-card">
+        <div class="label">Snow report from the resort</div>
+        <p>Is Snow Valley Ski Resort open today? Which lifts and runs are open, and how much new snow did they measure this morning? The resort reports that itself.</p>
+        <a class="btn btn-red report-btn" href="https://www.skisnowvalley.com" target="_blank" rel="noopener">Check skisnowvalley.com<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="report-note">Opens the resort's own website; look for its snow report or lift status page. Our forecast shows what's coming; the resort's report shows what's happening now.</p>
       </div>
       <!-- Conditions behind the pick -->
       <div class="card" id="conditionsCard">

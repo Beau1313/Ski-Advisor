@@ -934,6 +934,12 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 .slab-top .seg button{flex:1;white-space:nowrap}
 /* Burgers and Brews menu: four region columns. */
 .t-dd-menu.t-dd-wide{grid-template-columns:repeat(5,auto);min-width:0}
+
+/* Resort pages: link to the resort's own snow report, beside our forecast. */
+.report-card{gap:10px}
+.report-card p{margin:0;line-height:1.55}
+.report-btn{align-self:flex-start;display:inline-flex;gap:8px;text-decoration:none;font-size:15px;padding:11px 18px}
+.report-note{font-size:13.5px;color:var(--muted)}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7effe80b68fa4bdd9944534b8a820936"}'></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theskiadvisor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resorts", "item": "https://theskiadvisor.com/resorts/index.html"}, {"@type": "ListItem", "position": 3, "name": "New York", "item": "https://theskiadvisor.com/regions/us-ny.html"}, {"@type": "ListItem", "position": 4, "name": "Val Bialas Ski Center", "item": "https://theskiadvisor.com/resorts/val-bialas.html"}]}, {"@context": "https://schema.org", "@type": "SkiResort", "name": "Val Bialas Ski Center", "mainEntityOfPage": "https://theskiadvisor.com/resorts/val-bialas.html", "geo": {"@type": "GeoCoordinates", "latitude": 43.0845, "longitude": -75.25, "elevation": 248}, "address": {"@type": "PostalAddress", "addressRegion": "New York", "addressCountry": "US", "addressLocality": "Utica"}}]</script>
@@ -1014,6 +1020,7 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
         <div class="nws-detail" id="nwsDetail" aria-live="polite"></div>
         <p class="nws-credit" id="nwsCredit"></p>
       </div>
+      
       <!-- Conditions behind the pick -->
       <div class="card" id="conditionsCard">
         <div class="label" id="condLabel">Estimated snow temperature</div>

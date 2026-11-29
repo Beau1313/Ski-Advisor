@@ -908,6 +908,26 @@ def home(full):
 
 TOOL_FRAG = open(os.path.join(SRC, "tool-fragment.html")).read()
 
+def resort_site(x):
+    """The resort's own website from OpenStreetMap, or None when it's missing or isn't a web address."""
+    w = (x.get("website") or "").strip()
+    if not w or " " in w: return None
+    if not re.match(r"^https?://", w): w = "https://" + w
+    return w
+
+def resort_report(x):
+    """Resort pages: a link to the resort's own site for what's happening on the mountain now (open or closed,
+    lifts and runs open, measured new snow), next to our forecast of what's coming."""
+    w = resort_site(x)
+    if not w: return ""
+    host = re.sub(r"^https?://(www\.)?", "", w).split("/")[0]
+    return f"""<div class="card report-card">
+        <div class="label">Snow report from the resort</div>
+        <p>Is {esc(x['name'])} open today? Which lifts and runs are open, and how much new snow did they measure this morning? The resort reports that itself.</p>
+        <a class="btn btn-red report-btn" href="{esc(w)}" target="_blank" rel="noopener">Check {esc(host)}<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="report-note">Opens the resort's own website; look for its snow report or lift status page. Our forecast shows what's coming; the resort's report shows what's happening now.</p>
+      </div>"""
+
 def apres_line(x):
     """On resort pages with a Burgers and Brews pick: one line pointing to it."""
     if x["id"] not in APRES_BY: return ""
@@ -972,7 +992,7 @@ def resort_page(x):
       <button type="button" class="fav-btn" id="shareBtn" hidden><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share this wax</span></button>
     </div>
   </div>
-{TOOL_FRAG}
+{TOOL_FRAG.replace("<!--RESORT_REPORT-->", resort_report(x))}
   {report_box(1, x)}
   <section class="block" aria-labelledby="aboutH">
     <div class="about">
