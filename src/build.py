@@ -559,8 +559,9 @@ GUIDES.insert(1, SNOWBOARD_GUIDE)
 GUIDES.insert(2, XC_GUIDE)
 GUIDES.insert(GUIDES.index(next(g for g in GUIDES if g["slug"] == "how-to-sharpen-ski-edges")) + 1, GRIND_GUIDE)
 GUIDES.insert(GUIDES.index(GRIND_GUIDE) + 1, PTEX_GUIDE)
-from apres import apres_body, apres_by_resort   # Burgers and Brews (après picks)
+from apres import apres_body, apres_by_resort, apres_menu   # Burgers and Brews (après picks)
 APRES_BY = apres_by_resort()
+APRES_MENU = apres_menu()
 GUIDES.append(dict(kind="apres", slug="burgers-and-brews", title="Burgers and Brews: 25 Ski-Town Favorites",
   desc="Twenty-five burger-and-beer spots at or near major ski areas in the US and Canada, from Jackson Hole and Park City to Stowe, Whistler and Tremblant, with links to each one.",
   card="Twenty-five après burger-and-beer spots at major ski areas, with links.",
@@ -641,10 +642,15 @@ def header(depth, current="", chips=""):
     extras = "".join(f'<a href="{g}#{a}">{t}</a>' for a, t in GEAR_EXTRAS)
     gear = f'<div class="t-dd-col"><span class="t-dd-h">The basics</span>{basics}</div><div class="t-dd-col"><span class="t-dd-h">Extras</span>{extras}</div>'
     caret = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    bb = f'{r}guides/burgers-and-brews.html'
+    brews = "".join(f'<div class="t-dd-col"><span class="t-dd-h">{reg or "&nbsp;"}</span>' + "".join(f'<a href="{bb}#spot-{n}">{esc(a)}</a>' for n, a in items) + '</div>'
+                    for reg, items in APRES_MENU)
     def links_for(menu):
         dd = (f'<div class="t-dd"><a class="t-dd-top" href="{g}"{cur("gear")}>Tuning Gear{caret}</a><div class="t-dd-menu">{gear}</div></div>' if not menu
               else f'<a href="{g}"{cur("gear")}>Tuning Gear</a><div class="t-menu-sub">{gear}</div>')
-        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>Guides</a>{dd}'
+        dd2 = (f'<div class="t-dd"><a class="t-dd-top" href="{bb}"{cur("apres")}>Burgers and Brews{caret}</a><div class="t-dd-menu t-dd-wide">{brews}</div></div>' if not menu
+               else f'<a href="{bb}"{cur("apres")}>Burgers and Brews</a><div class="t-menu-sub">{brews}</div>')
+        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>Guides</a>{dd}{dd2}'
                 f'<a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a>')
     links, mlinks = links_for(False), links_for(True)
     cta = f'<a class="btn btn-red" href="{r}resorts/index.html">Find your mountain</a>'
@@ -1212,7 +1218,7 @@ def guide_page(g):
            "mainEntityOfPage":DOMAIN+f"/guides/{g['slug']}.html"},
           bc_ld([("Home",""),("Guides","guides/index.html"),(g["title"],f"guides/{g['slug']}.html")])]
     body = f"""{page_info("guide")}
-{header(1, "gear" if g["slug"] == "ski-tuning-gear" else "guides")}
+{header(1, {"ski-tuning-gear": "gear", "burgers-and-brews": "apres"}.get(g["slug"], "guides"))}
 <main class="wrap">
   {crumbs(1, [("Guides","index.html"),(g["title"],None)])}
   <article class="article">

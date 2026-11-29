@@ -93,3 +93,22 @@ def apres_body(resort_href):
                 'We read every suggestion, and yours might make the list.</p>'
                 '<p><a class="btn btn-red" href="../contact.html?topic=apres">Suggest a spot</a></p></div>')
     return "\n".join(html)
+
+
+def apres_menu():
+    """For the Burgers and Brews menu: [(region, [(number, short ski-area name), ...]), ...]."""
+    out, n = [], 0
+    for region, spots in APRES:
+        items = []
+        for spot in spots:
+            n += 1
+            area = spot[1]
+            short = "Snowbird & Alta" if area.startswith("Snowbird") else area.rsplit(", ", 1)[0]
+            items.append((n, short))
+        label = {"West Coast and Alaska": "West Coast & AK"}.get(region, region)
+        if len(items) > 6:   # long regions split over two columns so the menu stays short
+            half = (len(items) + 1) // 2
+            out += [(label, items[:half]), ("", items[half:])]
+        else:
+            out.append((label, items))
+    return out
