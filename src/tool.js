@@ -476,6 +476,11 @@ function render(){
     ? "Toko, Holmenkol, Vauhti and others make fluoro-free race lines too. Match the temperature on the label."
     : racer ? "Any brand's fluoro-free performance wax works for training. Match the temperature on the label."
     : `Examples: ${band.ex}. Toko, Holmenkol and others make equivalents; match the temperature on the label.`;
+  // Gear links for today's wax: the example product on Amazon, and the wax section of the tuning gear guide.
+  const waxProduct = raceDay ? band.race : band.ex.split(" or ")[0];
+  $("waxShop").innerHTML =
+    `<a class="wax-buy" href="${amazonSearch(waxProduct + " fluoro free ski wax")}" target="_blank" rel="noopener sponsored">Shop ${escH(waxProduct)} on Amazon</a>` +
+    `<a class="wax-guide" href="../guides/ski-tuning-gear.html#wax">See recommended waxes &rarr;</a>`;
 
   // edges
   $("eBase").textContent = edges.base+"°";
