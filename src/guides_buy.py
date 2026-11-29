@@ -72,10 +72,29 @@ GEAR_GUIDE = dict(slug="ski-tuning-gear", kind="buy", title="Ski Tuning Gear: Wa
 <li><b>Look for:</b> a guide with a clamp that holds the file or stone firmly.</li>
 </ul>
 <p>[[SHOP:side edge guide ski]]</p>
-<h2 id="vise">Vises and brake retainers</h2>
-<p>A ski vise holds the ski steady, base up for waxing and on its side for edges. Brake retainers, or a thick rubber band, hold the brakes up out of the way.</p>
+<h2 id="bench">Tuning benches</h2>
+<p>A tuning bench, or waxing table, is a sturdy work surface at a comfortable standing height that your vise clamps to. You can start on any solid workbench or table. A dedicated bench makes waxing steadier, faster and easier on your back, and folding ones pack up for the car or race trips. Swix and other tuning brands make benches in several sizes, and Amazon has plenty more.</p>
 <ul>
-<li><b>Look for:</b> a vise that clamps to your bench and fits the width of your skis; a snowboard needs wider supports.</li>
+<li><b>Solid and steady:</b> it shouldn't rock or flex when you scrape, file or lean on it. Braced, locking legs matter more than looks.</li>
+<li><b>Working height:</b> about hip height, roughly 85 to 100 cm (34 to 40 inches), so you work without hunching. Adjustable legs help if more than one person uses it.</li>
+<li><b>Length and depth:</b> long enough for your vise's clamps to sit well apart under the ski, and deep enough to keep tools beside it. Snowboards need a wider top.</li>
+<li><b>An edge your vise can grip:</b> check that the bench top's thickness fits your vise's clamps before you buy either one.</li>
+<li><b>A top that takes wax:</b> smooth and wipe-clean, so drips and scrapings come off easily.</li>
+<li><b>Folding or fixed:</b> a folding bench with a carry bag suits travel and race days; a fixed bench in the garage is the steadiest.</li>
+</ul>
+<h3>Clamp-on accessories</h3>
+<p>Many benches, including Swix's, take accessories that clamp to the bench edge:</p>
+<ul>
+<li><b>Iron holder:</b> a safe place to set the hot iron between passes, so it never rests on the base or the bench top.</li>
+<li><b>Ski rack:</b> holds skis upright while the wax cools, or while you work on the other ski.</li>
+<li><b>Vise:</b> clamps to the bench edge and holds the ski (below).</li>
+</ul>
+<p>Some benches also have holders for rolls of cleaning paper, or tool trays. Brands design their accessories for their own benches, so check the fit if you mix brands.</p>
+<p class="shop-row"><span>Benches [[SHOP:ski tuning bench waxing table]]</span><span>Iron holders [[SHOP:ski waxing iron holder]]</span><span>Ski racks [[SHOP:ski tuning rack bench]]</span></p>
+<h2 id="vise">Vises and brake retainers</h2>
+<p>A ski vise clamps to your bench and holds the ski steady, base up for waxing and on its side for edges. Brake retainers, or a thick rubber band, hold the brakes up out of the way.</p>
+<ul>
+<li><b>Look for:</b> a vise that fits your bench's edge and the width of your skis; a snowboard needs wider supports.</li>
 </ul>
 <p>[[SHOP:ski tuning vise]]</p>
 <h2 id="kits">Tuning kits</h2>

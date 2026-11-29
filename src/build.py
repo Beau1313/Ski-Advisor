@@ -549,6 +549,7 @@ GUIDES = [
 <li><b>Base edge guide</b> for deburring the base edge. [[SHOP:base bevel guide]]</li>
 <li><b>P-tex candles</b> for small base repairs. [[SHOP:p-tex candle]]</li>
 <li><b>A polishing pad</b> for the final buff. [[SHOP:fibertex ski]]</li>
+<li><b>A tuning bench</b> at hip height, with clamp-on extras like an iron holder and a ski rack. Until then, any sturdy table works. See <a href="ski-tuning-gear.html#bench">what to look for in a tuning bench</a>. [[SHOP:ski tuning bench waxing table]]</li>
 </ul>
 """),
 ]
@@ -618,7 +619,7 @@ ICON_WAX = '''<svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"
 
 # The "Tuning Gear" menu: sections of guides/ski-tuning-gear.html.
 GEAR_MENU = [("wax", "Wax"), ("iron", "Waxing irons"), ("scrapers", "Scrapers"), ("brushes", "Brushes"), ("files", "Files"),
-             ("stones", "Diamond stones"), ("gummy", "Gummy stones"), ("guides", "Edge guides"), ("vise", "Vises"), ("kits", "Tuning kits")]
+             ("stones", "Diamond stones"), ("gummy", "Gummy stones"), ("guides", "Edge guides"), ("bench", "Tuning benches"), ("vise", "Vises"), ("kits", "Tuning kits")]
 
 def header(depth, current="", chips=""):
     """Floating white pill navigation (Buildify theme)."""

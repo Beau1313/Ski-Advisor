@@ -14,6 +14,8 @@ EXTRA = {
 <li><b>Two layers for cold or abrasive snow.</b> Iron, cool, scrape and brush a first coat, then repeat. The second coat goes in deeper.</li>
 <li><b>Brush longer than you think.</b> The base should look clean and slightly glossy, with the structure lines visible again.</li>
 </ul>
+<h2>Where to wax: a bench or a sturdy table</h2>
+<p>Work at about hip height on something that doesn't rock: a workbench, a sturdy table, or a dedicated tuning bench. Your vise clamps to its edge and holds the ski base up. A tuning bench makes it easier, especially with a clamp-on iron holder, so the hot iron always has a safe place to rest, and a ski rack for the second ski. See <a href="ski-tuning-gear.html#bench">tuning benches and what to look for</a>.</p>
 <h2>Waxing indoors</h2>
 <p>Lay cardboard or an old sheet under the bench; wax shavings get everywhere and are slippery on hard floors. Keep the room ventilated, and keep the iron moving: fumes come from overheated wax, so if you see smoke, the iron is too hot. Unplug the iron as soon as you're done.</p>
 <h2>When to take your skis to a shop</h2>
