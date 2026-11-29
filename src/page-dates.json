@@ -44,6 +44,11 @@
 "published": "2026-11-19",
 "modified": "2026-11-27"
 },
+"guides/how-to-use-a-p-tex-candle.html": {
+"hash": "7541c46a2d087a82",
+"published": "2026-11-29",
+"modified": "2026-11-29"
+},
 "guides/how-to-wax-a-snowboard.html": {
 "hash": "edba2d4fbb0ea6f1",
 "published": "2026-11-19",
@@ -60,7 +65,7 @@
 "modified": "2026-11-27"
 },
 "guides/index.html": {
-"hash": "15a9caaee8c529cc",
+"hash": "aa181c494bbcd27e",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
@@ -75,7 +80,7 @@
 "modified": "2026-11-27"
 },
 "guides/ski-tuning-gear.html": {
-"hash": "0b0a45a92bac380a",
+"hash": "941f50425a7d6bf4",
 "published": "2026-11-29",
 "modified": "2026-11-29"
 },
@@ -85,7 +90,7 @@
 "modified": "2026-11-26"
 },
 "guides/ski-tuning-kit.html": {
-"hash": "31f3ed0268365ff5",
+"hash": "f2b476fe1a2dbba2",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },
@@ -105,7 +110,7 @@
 "modified": "2026-11-26"
 },
 "index.html": {
-"hash": "961f9e718176e3ab",
+"hash": "aa5fbcbe97c4f00e",
 "published": "2026-11-19",
 "modified": "2026-11-29"
 },

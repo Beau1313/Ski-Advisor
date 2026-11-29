@@ -547,17 +547,18 @@ GUIDES = [
 <li><b>Temperature-specific waxes</b> once you know your conditions. See the <a href="ski-wax-temperature-chart.html">wax chart</a>. [[SHOP:Swix ski wax]]</li>
 <li><b>Brass and horsehair brushes</b> for cold and warm wax. [[SHOP:horsehair ski brush]]</li>
 <li><b>Base edge guide</b> for deburring the base edge. [[SHOP:base bevel guide]]</li>
-<li><b>P-tex candles</b> for small base repairs. [[SHOP:p-tex candle]]</li>
+<li><b>P-tex candles</b> for small base repairs. See <a href="how-to-use-a-p-tex-candle.html">how to use a P-tex candle</a>. [[SHOP:p-tex candle]]</li>
 <li><b>A polishing pad</b> for the final buff. [[SHOP:fibertex ski]]</li>
 <li><b>A tuning bench</b> at hip height, with clamp-on extras like an iron holder and a ski rack. Until then, any sturdy table works. See <a href="ski-tuning-gear.html#bench">what to look for in a tuning bench</a>. [[SHOP:ski tuning bench waxing table]]</li>
 </ul>
 """),
 ]
-from guides_extra import EXTRA, SNOWBOARD_GUIDE, XC_GUIDE, GRIND_GUIDE   # longer guide sections + the snowboard, cross-country and stone grind guides
+from guides_extra import EXTRA, SNOWBOARD_GUIDE, XC_GUIDE, GRIND_GUIDE, PTEX_GUIDE   # longer guide sections + the snowboard, cross-country, stone grind and P-tex guides
 for _g in GUIDES: _g["body"] += EXTRA.get(_g["slug"], "")
 GUIDES.insert(1, SNOWBOARD_GUIDE)
 GUIDES.insert(2, XC_GUIDE)
 GUIDES.insert(GUIDES.index(next(g for g in GUIDES if g["slug"] == "how-to-sharpen-ski-edges")) + 1, GRIND_GUIDE)
+GUIDES.insert(GUIDES.index(GRIND_GUIDE) + 1, PTEX_GUIDE)
 from guides_buy import BUY_GUIDES   # buying guides (iron, $100 kit, race wax)
 GUIDES.extend(BUY_GUIDES)
 G_BY = {g["slug"]: g for g in GUIDES}
@@ -617,16 +618,20 @@ ICON_WAX = '''<svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"
 <path d="M14 34 L54 20 L78 30 L38 44 Z" fill="#BFDBFE"/><path d="M14 34 L38 44 L38 76 L14 66 Z" fill="url(#twxa)"/><path d="M38 44 L78 30 L78 62 L38 76 Z" fill="#2563EB"/>
 <path d="M18 36 L52 24 L70 31 L38 42 Z" fill="url(#twxb)"/></svg>'''
 
-# The "Tuning Gear" menu: sections of guides/ski-tuning-gear.html.
+# The "Tuning Gear" menu: sections of guides/ski-tuning-gear.html, in two groups.
 GEAR_MENU = [("wax", "Wax"), ("iron", "Waxing irons"), ("scrapers", "Scrapers"), ("brushes", "Brushes"), ("files", "Files"),
              ("stones", "Diamond stones"), ("gummy", "Gummy stones"), ("guides", "Edge guides"), ("bench", "Tuning benches"), ("vise", "Vises"), ("kits", "Tuning kits")]
+GEAR_EXTRAS = [("brakes", "Brake retainers"), ("screwdriver", "Pozidriv #3 screwdriver"), ("fiberlene", "Fiberlene towels"),
+               ("apron", "Shop apron"), ("sidewall", "Sidewall cutter"), ("ptex", "P-tex candles")]
 
 def header(depth, current="", chips=""):
     """Floating white pill navigation (Buildify theme)."""
     r = "../"*depth
     cur = lambda k: ' aria-current="page"' if current == k else ""
     g = f'{r}guides/ski-tuning-gear.html'
-    gear = "".join(f'<a href="{g}#{a}">{t}</a>' for a, t in GEAR_MENU)
+    basics = "".join(f'<a href="{g}#{a}">{t}</a>' for a, t in GEAR_MENU)
+    extras = "".join(f'<a href="{g}#{a}">{t}</a>' for a, t in GEAR_EXTRAS)
+    gear = f'<div class="t-dd-col"><span class="t-dd-h">The basics</span>{basics}</div><div class="t-dd-col"><span class="t-dd-h">Extras</span>{extras}</div>'
     caret = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     def links_for(menu):
         dd = (f'<div class="t-dd"><a class="t-dd-top" href="{g}"{cur("gear")}>Tuning Gear{caret}</a><div class="t-dd-menu">{gear}</div></div>' if not menu

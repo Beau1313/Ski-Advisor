@@ -862,12 +862,15 @@ a.hp-card b{text-decoration:underline;text-decoration-color:var(--brand-red);tex
 /* "Tuning Gear" menu: a dropdown on wide screens, a list of tools in the phone menu. */
 .t-dd{position:relative}
 .t-dd-top{display:inline-flex;align-items:center;gap:4px}
-.t-dd-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:6px;min-width:220px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:14px;box-shadow:0 16px 36px rgba(15,23,42,.14);padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:2px;visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s;z-index:60}
+.t-dd-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:6px;min-width:440px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:14px;box-shadow:0 16px 36px rgba(15,23,42,.14);padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:0 10px;visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s;z-index:60}
+.t-dd-col{display:flex;flex-direction:column}
+.t-dd-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#94A3B8;padding:6px 10px 4px}
 .t-dd-menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
 .t-dd:hover .t-dd-menu,.t-dd:focus-within .t-dd-menu{visibility:visible;opacity:1}
 .t-links .t-dd-menu a{display:block;white-space:nowrap;font-size:14px;color:#334155;padding:8px 10px;border-radius:8px}
 .t-links .t-dd-menu a:hover,.t-links .t-dd-menu a:focus{background:#F3F4F6;color:var(--t-primary)}
 .t-menu-sub{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;padding:0 0 4px 12px;border-left:2px solid #E5E7EB;margin-left:8px}
+.t-menu-sub .t-dd-h{padding:4px 8px 2px}
 .t-menu .t-menu-sub a{font-size:15px;color:#475569;padding:5px 8px}
 h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 /* A row of labeled shop buttons (Benches, Iron holders, Ski racks). */

@@ -100,6 +100,31 @@ GEAR_GUIDE = dict(slug="ski-tuning-gear", kind="buy", title="Ski Tuning Gear: Wa
 <h2 id="kits">Tuning kits</h2>
 <p>A kit bundles the basics: usually an iron, wax, a scraper, a brush and sometimes an edge tool. It's the easy way to start, then add better pieces as you go. See <a href="ski-tuning-kit-under-100.html">a starter kit under $100</a> and <a href="ski-tuning-kit.html">what to buy first</a>.</p>
 <p>[[SHOP:ski tuning kit wax iron]]</p>
+<h2 id="extras">Extras</h2>
+<p>You don't need these to start. They make tuning cleaner and easier once you're doing it regularly.</p>
+<h3 id="brakes">Brake retainers</h3>
+<p>Brake retainers, or brake bands, hold the ski brakes up and out of the way so the ski sits flat in the vise and the brakes don't catch your hands or tools. A thick rubber band works in a pinch; retainers are quicker and don't slip.</p>
+<p>[[SHOP:ski brake retainers]]</p>
+<h3 id="screwdriver">Pozidriv #3 screwdriver</h3>
+<p>Most ski binding screws take a Pozidriv #3 (PZ3) driver, not a Phillips. They look alike, but a Phillips driver doesn't seat fully in a Pozidriv screw, slips out under force, and can strip the head. Use a PZ3 to check that binding screws are snug.</p>
+<p class="callout"><b>Safety:</b> leave release (DIN) settings, binding mounting and adjustment to a certified shop technician, who sets and tests them for your height, weight, age and ability. Bindings that release too easily or not at all can cause serious injuries.</p>
+<p>[[SHOP:pozidriv 3 screwdriver ski binding]]</p>
+<h3 id="fiberlene">Fiberlene cleaning towels</h3>
+<p>Fiberlene is a lint-free paper towel made for tuning; Swix's is the best-known. Use it with base cleaner to wipe dirt and old wax off the base, and to wipe filings off edges after stoning. Unlike shop rags, it doesn't leave lint in the base structure.</p>
+<p>[[SHOP:swix fiberlene cleaning towel]]</p>
+<h3 id="apron">Shop apron</h3>
+<p>Wax shavings, brush dust and metal filings get everywhere. A canvas tuning apron keeps them off your clothes, and its pockets keep a scraper, gummy stone and screwdriver at hand.</p>
+<p>[[SHOP:ski tuning apron]]</p>
+<h3 id="sidewall">Sidewall cutter</h3>
+<p>Each sharpening takes a little steel off the edge, so over time the plastic sidewall above it sits proud of the edge. Then the file or stone rides on the sidewall instead of the steel, and the edge stops getting sharper. A sidewall cutter (or sidewall planer) trims a thin strip of sidewall so the guide sits on the edge again.</p>
+<ul>
+<li><b>When:</b> only when you can see or feel the guide riding on the sidewall. Many skis never need it between shop tunes.</li>
+<li><b>Careful:</b> take thin passes and stay off the edge and the topsheet.</li>
+</ul>
+<p>[[SHOP:ski sidewall cutter]]</p>
+<h3 id="ptex">P-tex candles</h3>
+<p>P-tex candles are sticks of base material that you light and drip into small gouges, then scrape flush. They're the simplest home base repair. Deep gouges, core shots and damage at the edge need a shop. See <a href="how-to-use-a-p-tex-candle.html">how to use a P-tex candle</a>.</p>
+<p>[[SHOP:p-tex candle]]</p>
 """)
 
 BUY_GUIDES = [GEAR_GUIDE,

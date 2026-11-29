@@ -289,3 +289,48 @@ GRIND_GUIDE = dict(
 <h2>After a stone grind</h2>
 <p>A fresh grind opens the base, and the shop's machine wax only goes so deep. Hot wax your skis two or three times over the next few ski days, scraping and brushing each time, so the new base soaks up wax and the fresh structure stays clean. Pick the wax for the snow you'll ski with the <a href="ski-wax-temperature-chart.html">wax temperature chart</a>.</p>
 """)
+
+PTEX_GUIDE = dict(
+  slug="how-to-use-a-p-tex-candle", title="Ski Base Repair: How to Use a P-tex Candle",
+  desc="How to repair small gouges in a ski or snowboard base with a P-tex candle, step by step: cleaning, dripping, scraping flush, and when a gouge needs a shop instead.",
+  card="Fill small base gouges with a P-tex candle, and know when to take it to a shop.",
+  dek="A P-tex candle fills small gouges in your base in about half an hour. Here's how to do it cleanly, and when a repair is a job for a shop.",
+  related=["stone-grind-and-base-structure", "ski-tuning-gear", "how-to-wax-skis"],
+  body="""
+<h2>What P-tex is</h2>
+<p>P-tex is the polyethylene plastic ski and snowboard bases are made of. A P-tex candle is a stick of it that you light like a candle: it melts and drips into a gouge, and once it cools you scrape it flush with the base. Candles come in clear and black. Pick the one closest to your base color; black is the most common.</p>
+<h2>Can you fix it at home?</h2>
+<ul>
+<li><b>Yes:</b> scratches and gouges in the base material, where you can still see base plastic at the bottom.</li>
+<li><b>Take it to a shop:</b> a core shot (you can see wood, foam or fiberglass at the bottom), a gouge along or under the steel edge, a cracked or bent edge, or a gouge longer than a few inches. Shops repair these with base welding or a base patch, which bond much better than a candle.</li>
+</ul>
+<h2>What you need</h2>
+<ul>
+<li><b>P-tex candles</b> in your base color.</li>
+<li><b>A lighter</b>, plus a metal scraper or old metal plate to catch drips while the candle gets going.</li>
+<li><b>A sharp metal scraper</b> to scrape the repair flush. A plexi wax scraper is too soft.</li>
+<li><b>Base cleaner and Fiberlene</b> or a lint-free cloth.</li>
+<li><b>A vise</b> or a steady place to hold the ski base up and level.</li>
+</ul>
+<p>See <a href="ski-tuning-gear.html#ptex">P-tex candles and other tuning extras</a>.</p>
+<h2>Step by step</h2>
+<ol>
+<li><b>Clean the gouge.</b> Wipe out wax and dirt with base cleaner and Fiberlene. Trim any loose flaps of base with a sharp blade so the new P-tex has clean edges to bond to.</li>
+<li><b>Let the cleaner dry completely.</b> Base cleaner is flammable. Wait several minutes, until you can't smell it, before you light anything.</li>
+<li><b>Set the ski base up and level</b> in the vise, with something under it to catch stray drips.</li>
+<li><b>Light the candle over your metal scraper.</b> At first it burns with a tall, smoky yellow flame and drips black carbon. Let it drip on the scraper until the flame settles down and the drips run clear or clean black, not sooty.</li>
+<li><b>Drip it into the gouge.</b> Hold the burning tip close to the base, about a finger's width above it, and keep it moving slowly. Close is better: drips fall clean and stay hot enough to bond. Fill the gouge slightly above the surface of the base.</li>
+<li><b>Put the candle out</b> by pressing the tip against the metal scraper, or dip it in a cup of water.</li>
+<li><b>Let it cool completely,</b> 15 to 30 minutes. Warm P-tex tears out when you scrape it.</li>
+<li><b>Scrape it flush.</b> With a sharp metal scraper held at a slight angle, take thin passes from tip to tail until the repair is level with the base. Don't dig into the base around it.</li>
+<li><b>Wax the ski.</b> Repaired spots hold wax less well than the original base, so a hot wax right after helps. See <a href="how-to-wax-skis.html">how to wax skis</a>.</li>
+</ol>
+<h2>Tips for a repair that lasts</h2>
+<ul>
+<li><b>Overfill, then scrape.</b> A repair scraped down from a small mound is flat and solid; one that stops short leaves a dip.</li>
+<li><b>Two thin fills beat one thick one</b> for deeper gouges. Let the first cool before adding the second.</li>
+<li><b>Want a stronger bond?</b> A base repair iron or repair gun melts P-tex sticks or ribbon without a flame. The repair bonds better and has no soot, which matters for bigger or high-wear spots.</li>
+</ul>
+<h2>Safety</h2>
+<p>You're working with an open flame and hot, dripping plastic. Work in a ventilated space away from anything flammable, keep base cleaner and its rags well away from the flame, don't drip on your hands, and keep a cup of water nearby.</p>
+""")
