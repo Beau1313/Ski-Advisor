@@ -324,7 +324,7 @@ PTEX_GUIDE = dict(
 <li><b>Drip it into the gouge.</b> Hold the burning tip close to the base, about a finger's width above it, and keep it moving slowly. Close is better: drips fall clean and stay hot enough to bond. Fill the gouge slightly above the surface of the base.</li>
 <li><b>Put the candle out</b> by pressing the tip against the metal scraper, or dip it in a cup of water.</li>
 <li><b>Let it cool completely,</b> 15 to 30 minutes. Warm P-tex tears out when you scrape it.</li>
-<li><b>Scrape it flush, from the middle out.</b> Start with the scraper in the middle of the patch and work outward with short, light back-and-forth strokes, taking thin passes until the repair is level with the base. Don't start at one end of the patch: the scraper can catch the end and peel the whole repair out like a scab, and you'll have to start over. Keep the scraper off the base around the patch.</li>
+<li><b>Scrape it flush, from the middle out.</b> Set a sharp metal scraper in the middle of the patch and push outward, away from you. Then set it back in the middle and pull outward, toward you. Repeat with thin, light passes until the repair is level with the base. Don't start at one end of the patch: the scraper can catch that end and peel the whole repair out. Keep the scraper off the base around the patch.</li>
 <li><b>Wax the ski.</b> Repaired spots hold wax less well than the original base, so a hot wax right after helps. See <a href="how-to-wax-skis.html">how to wax skis</a>.</li>
 </ol>
 <h2>Tips for a repair that lasts</h2>
