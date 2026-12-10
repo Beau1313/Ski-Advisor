@@ -190,9 +190,9 @@ SNOWBOARD_GUIDE = dict(
 """)
 
 XC_GUIDE = dict(
-  kind="xc", slug="cross-country-ski-wax", title="Cross-Country Ski Wax: Grip and Glide Wax Temperature Chart",
-  desc="Cross-country ski wax explained: a grip (kick) wax temperature chart in °F and °C, when to use klister, glide wax for classic and skate skis, waxless and skin skis, and how to fix slipping or icing.",
-  card="Grip wax and klister by snow temperature, glide wax, and fixing slipping or icing.",
+  kind="xc", slug="cross-country-ski-wax", title="Cross-Country Ski Wax Chart: Grip Wax by Temperature and Snow Conditions",
+  desc="Cross-country ski wax explained: a grip (kick) wax chart by snow temperature and snow conditions (new, old, icy or wet snow) in °F and °C, when to use klister, glide wax for classic and skate skis, waxless and skin skis, and how to fix slipping or icing.",
+  card="Grip wax and klister by snow temperature and conditions, glide wax, and fixing slipping or icing.",
   dek="Cross-country skis use two kinds of wax: glide wax to slide, and on classic skis, grip wax under the foot to push off. Here's which to use for the snow you'll ski.",
   related=["ski-wax-temperature-chart", "how-to-wax-skis", "how-often-to-wax-skis"],
   body="""
@@ -202,23 +202,30 @@ XC_GUIDE = dict(
 <li><b>Grip wax</b> (also called kick wax) goes only on classic skis, in the zone under your foot. When you press down to kick, the wax bites into the snow so the ski doesn't slip back. When you glide, the ski's camber lifts that zone off the snow.</li>
 </ul>
 <p><b>Waxless skis</b> (fishscale or skin skis) don't need grip wax: the pattern or the skin does the gripping. Glide wax their tips and tails, and keep skins clean with the maker's skin cleaner or spray.</p>
-<h2>Grip wax temperature chart</h2>
-<p>Grip wax is matched to snow temperature, like glide wax, and also to how old the snow is. Colder snow needs harder wax. Warmer, older or icy snow needs softer wax, and past a point, klister.</p>
-<div class="table-wrap fit"><table><thead><tr><th>Snow</th><th>Grip wax</th></tr></thead><tbody>
-<tr><td><b>Very cold, dry snow</b><br><small>below 5°F (−15°C)</small></td><td>Polar or green hard wax</td></tr>
-<tr><td><b>Cold snow</b><br><small>5 to 19°F (−15 to −7°C)</small></td><td>Green or blue hard wax</td></tr>
-<tr><td><b>Cool snow</b><br><small>19 to 28°F (−7 to −2°C)</small></td><td>Blue or "blue extra" hard wax</td></tr>
-<tr><td><b>Near freezing</b><br><small>28 to 32°F (−2 to 0°C)</small></td><td>Violet hard wax</td></tr>
-<tr><td><b>New snow above freezing</b><br><small>above 32°F (0°C)</small></td><td>Red or yellow wet-snow hard wax</td></tr>
-<tr><td><b>Old, icy, crusty or wet granular snow</b><br><small>about 23°F (−5°C) and warmer</small></td><td>Klister</td></tr>
+<h2>Grip wax chart by temperature and snow conditions</h2>
+<p>Grip wax is matched to two things: the snow temperature, and the kind of snow. Fresh snow has sharp crystals that grip easily, so it takes a harder, colder wax. Old snow that has been packed, warmed or refrozen has rounded grains, so it needs a softer, warmer wax at the same temperature. Past a point, icy or wet snow needs klister.</p>
+<p>The colors in the chart are hard (stick) grip waxes.</p>
+<div class="table-wrap fit"><table><thead><tr><th>Snow temp</th><th>New snow</th><th>Old or packed snow</th></tr></thead><tbody>
+<tr><td><b>Very cold</b><br><small>below 5°F (−15°C)</small></td><td>Polar or green</td><td>Green</td></tr>
+<tr><td><b>Cold</b><br><small>5 to 19°F (−15 to −7°C)</small></td><td>Green or blue</td><td>Blue</td></tr>
+<tr><td><b>Cool</b><br><small>19 to 28°F (−7 to −2°C)</small></td><td>Blue</td><td>Blue extra or violet</td></tr>
+<tr><td><b>Near freezing</b><br><small>28 to 32°F (−2 to 0°C)</small></td><td>Violet</td><td>Red, or klister if icy</td></tr>
+<tr><td><b>Above freezing</b><br><small>above 32°F (0°C)</small></td><td>Red or yellow</td><td>Klister</td></tr>
 </tbody></table></div>
+<h3>Snow conditions at a glance</h3>
+<ul>
+<li><b>Fresh, falling or new powder:</b> the "new snow" column. If it's snowing near freezing, start colder: wet new snow ices up soft wax.</li>
+<li><b>Packed, groomed track a few days old:</b> the "old or packed snow" column.</li>
+<li><b>Icy, crusty or refrozen track:</b> klister, often from about 23°F (−5°C) and warmer. Use a cold "ice" klister on hard, frozen tracks and a universal klister as it softens.</li>
+<li><b>Wet, granular or corn snow:</b> klister, a universal or warm one.</li>
+<li><b>New snow on top of an old icy base:</b> klister underneath, covered with a thin layer of hard wax corked smooth (see klister below).</li>
+</ul>
 <p>These are typical bands, not a rule for every brand. Brands use different colors and ranges, so the temperature printed on the wax wins. Two examples:</p>
 <ul>
 <li><b>Toko Nordic GripWax</b> comes in three colors: Blue for about −30 to −7°C (−22 to 19°F), Red for about −10 to −2°C (14 to 28°F), and Yellow for about −2 to 0°C (28 to 32°F). [[SHOP:Toko Nordic grip wax]]</li>
 <li><b>Swix K22 Universal klister</b> is rated about −3 to +10°C (27 to 50°F), for wet, granular and refrozen snow. [[SHOP:Swix K22 universal klister]]</li>
 </ul>
-<h2>New snow or old snow</h2>
-<p>Fresh snow has sharp crystals that grip wax easily, so it takes a harder, colder wax. Old snow that has been packed, warmed or refrozen has rounded grains and needs a softer, warmer wax for the same temperature. Many grip waxes list two ranges, one for new snow and one for old. Icy tracks and corn snow usually need klister.</p>
+<p>Many grip waxes print two ranges on the package, one for new snow and one for old. Use the one that matches the track you'll ski.</p>
 <h2>Finding the grip zone</h2>
 <p>The grip zone (kick zone) is the part of the base that stays off the snow when your weight is on both skis. To find it, stand on both skis on a hard, flat floor and have someone slide a sheet of paper under each foot. The paper slides freely through the zone; where it stops, the zone ends. Mark both ends on the sidewall. On most classic skis it runs from about your heel to roughly 30 to 60 cm (1 to 2 feet) ahead of it. Your shop can also mark it for you.</p>
 <h2>How to apply grip wax</h2>
