@@ -650,7 +650,7 @@ def header(depth, current="", chips=""):
               else f'<a href="{g}"{cur("gear")}>Tuning Gear</a><div class="t-menu-sub">{gear}</div>')
         dd2 = (f'<div class="t-dd"><a class="t-dd-top" href="{bb}"{cur("apres")}>Burgers and Brews{caret}</a><div class="t-dd-menu t-dd-wide">{brews}</div></div>' if not menu
                else f'<a href="{bb}"{cur("apres")}>Burgers and Brews</a><div class="t-menu-sub">{brews}</div>')
-        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>Guides</a>{dd}{dd2}'
+        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>How To</a>{dd}{dd2}'
                 f'<a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a>')
     links, mlinks = links_for(False), links_for(True)
     cta = f'<a class="btn btn-red" href="{r}resorts/index.html">Find your mountain</a>'
