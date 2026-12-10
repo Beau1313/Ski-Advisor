@@ -679,7 +679,7 @@ def footer(depth):
     <div class="t-foot-grid">
       <div class="t-foot-brand"><img src="{r}assets/logo-navy.webp" alt="The Ski Advisor" width="104" height="56"><p>Wax and edge recommendations for {len(ALL)} ski areas in the US, Canada and Mexico, from the forecast at each one's mid-mountain elevation.</p></div>
       <div><h3>Popular resorts</h3><ul>{res}</ul></div>
-      <div><h3>Guides</h3><ul>{gds}</ul></div>
+      <div><h3>How To</h3><ul>{gds}</ul></div>
       <div><h3>The Ski Advisor</h3><ul>{site}</ul></div>
     </div>
     <div class="t-credits"><p>{MET_CREDIT}</p><p>{OSM_CREDIT}</p><p>As an Amazon Associate, The Ski Advisor earns from qualifying purchases. Commissions don't change what we recommend. The temperature on your wax label wins, and a snow thermometer beats any forecast.</p></div>
@@ -1240,11 +1240,11 @@ def guide_page(g):
     ld = [{"@context":"https://schema.org","@type":"Article","headline":g["title"],"description":g["desc"],
            "datePublished":"__DATE_PUBLISHED__","dateModified":"__DATE_MODIFIED__","author":{"@type":"Organization","name":"The Ski Advisor"},
            "mainEntityOfPage":DOMAIN+f"/guides/{g['slug']}.html"},
-          bc_ld([("Home",""),("Guides","guides/index.html"),(g["title"],f"guides/{g['slug']}.html")])]
+          bc_ld([("Home",""),("How To","guides/index.html"),(g["title"],f"guides/{g['slug']}.html")])]
     body = f"""{page_info("guide")}
 {header(1, {"ski-tuning-gear": "gear", "burgers-and-brews": "apres"}.get(g["slug"], "guides"))}
 <main class="wrap">
-  {crumbs(1, [("Guides","index.html"),(g["title"],None)])}
+  {crumbs(1, [("How To","index.html"),(g["title"],None)])}
   <article class="article">
     <span class="byline"><img class="byline-logo" src="../assets/logo-navy.webp" alt="The Ski Advisor" width="52" height="28">{ {"buy": "Buying guide", "xc": "Cross-country guide", "apres": "Après guide"}.get(g.get("kind"), "Tuning guide") } · {mins} min read</span>
     <h1>{g['title']}</h1>
@@ -1274,9 +1274,9 @@ def guides_index():
     body = f"""{page_info("guides")}
 {header(1, "guides")}
 <main class="wrap">
-  {crumbs(1, [("Guides",None)])}
+  {crumbs(1, [("How To",None)])}
   <div class="hero">
-    <h1>Ski tuning guides</h1>
+    <h1>Ski tuning how-to guides</h1>
     <p class="lede">How to wax, sharpen and set up your skis at home, from your first wax job to race day.</p>
   </div>
   <div class="guide-grid">{cards}</div>
@@ -1294,8 +1294,8 @@ def guides_index():
   </section>
 </main>
 {footer(1)}"""
-    return doc(True, head("Ski Tuning Guides | The Ski Advisor", "Step-by-step guides to waxing and sharpening skis at home: wax temperature chart, edge angles, race wax, spring snow and more.", "guides/index.html", 1,
-                          bc_ld([("Home",""),("Guides","guides/index.html")])), body)
+    return doc(True, head("Ski Tuning How-To Guides | The Ski Advisor", "Step-by-step guides to waxing and sharpening skis at home: wax temperature chart, edge angles, race wax, spring snow and more.", "guides/index.html", 1,
+                          bc_ld([("Home",""),("How To","guides/index.html")])), body)
 
 # =====================================================================
 # Write
