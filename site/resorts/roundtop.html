@@ -946,6 +946,10 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 .wax-buy{display:inline-flex;align-items:center;border-radius:999px;padding:8px 16px;border:1px solid var(--t-primary);color:var(--t-primary);background:#FFFFFF;font-weight:600;font-size:14.5px;text-decoration:none}
 .wax-buy:hover{background:var(--t-primary);color:#FFFFFF}
 .wax-guide{font-weight:600;font-size:14.5px;color:var(--t-primary)}
+
+/* Resort wax box: one-line cross-country grip wax pick, linking to the cross-country guide. */
+.xc-line{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.5;color:var(--ink)}
+.xc-line a{font-weight:600;color:var(--t-primary);white-space:nowrap}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7effe80b68fa4bdd9944534b8a820936"}'></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theskiadvisor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resorts", "item": "https://theskiadvisor.com/resorts/index.html"}, {"@type": "ListItem", "position": 3, "name": "Pennsylvania", "item": "https://theskiadvisor.com/regions/us-pa.html"}, {"@type": "ListItem", "position": 4, "name": "Roundtop Mountain Resort", "item": "https://theskiadvisor.com/resorts/roundtop.html"}]}, {"@context": "https://schema.org", "@type": "SkiResort", "name": "Roundtop Mountain Resort", "mainEntityOfPage": "https://theskiadvisor.com/resorts/roundtop.html", "geo": {"@type": "GeoCoordinates", "latitude": 40.1097, "longitude": -76.9241, "elevation": 411}, "address": {"@type": "PostalAddress", "addressRegion": "Pennsylvania", "addressCountry": "US", "addressLocality": "Warrington"}, "sameAs": ["roundtopmountainresort.com"]}]</script>
@@ -1019,6 +1023,7 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
           <ol class="race" id="raceList" hidden></ol>
           <p class="examples" id="waxEx"></p>
           <p class="wax-shop" id="waxShop"></p>
+          <p class="xc-line" id="xcLine"></p>
         </div>
       </div>
       <!-- National Weather Service 7-day forecast (US resorts only; filled by tool.js from /api/nws/:id) -->
@@ -1186,6 +1191,6 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
     <p class="t-copy">© 2026 The Ski Advisor</p>
   </div>
 </footer>
-<script src="../assets/tool.js?v=21e1717e7f"></script>
+<script src="../assets/tool.js?v=7884e98722"></script>
 </body>
 </html>

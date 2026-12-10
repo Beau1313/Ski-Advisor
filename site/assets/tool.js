@@ -152,6 +152,14 @@ function conditions(){
   return c;
 }
 
+// Grip (kick) wax for classic cross-country skis. Bands and wording match the chart in the cross-country guide.
+function gripWax(c){
+  const T = c.snowTemp, fresh = c.surface==="new";
+  if(c.surface==="wet") return c.snow48 >= 8 ? "<b>red or yellow</b> hard wax for new wet snow, <b>klister</b> on an old track" : "<b>klister</b> for wet snow";
+  if(c.surface==="refrozen" && T >= -5) return "<b>klister</b> for a refrozen, icy track (a cold ice klister if it's hard)";
+  const row = T < -15 ? ["polar or green", "green"] : T < -7 ? ["green or blue", "blue"] : T < -2 ? ["blue", "blue extra or violet"] : ["violet", "red"];
+  return fresh ? `<b>${row[0]}</b> hard wax for new snow` : `<b>${row[1]}</b> hard wax for old or packed snow${T >= -2 ? " (klister if the track is icy)" : ""}`;
+}
 function pickWax(c){
   const T = c.surface==="wet" ? Math.max(c.air, 0.5) : c.snowTemp;
   let seg = SEG.findIndex(([lo,hi]) => T>=lo && T<hi);
@@ -481,6 +489,8 @@ function render(){
   $("waxShop").innerHTML =
     `<a class="wax-buy" href="${amazonSearch(waxProduct + " fluoro free ski wax")}" target="_blank" rel="noopener sponsored">Shop ${escH(waxProduct)} on Amazon</a>` +
     `<a class="wax-guide" href="../guides/ski-tuning-gear.html#wax">See recommended waxes &rarr;</a>`;
+  // Cross-country grip wax for the same snow, from the chart in the cross-country guide (guides_extra.py XC_GUIDE).
+  $("xcLine").innerHTML = `<b>Skiing cross-country?</b> Grip wax: ${gripWax(c)}. <a href="../guides/cross-country-ski-wax.html">Cross-country wax chart &rarr;</a>`;
 
   // edges
   $("eBase").textContent = edges.base+"°";

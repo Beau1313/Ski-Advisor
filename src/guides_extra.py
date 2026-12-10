@@ -196,6 +196,20 @@ XC_GUIDE = dict(
   dek="Cross-country skis use two kinds of wax: glide wax to slide, and on classic skis, grip wax under the foot to push off. Here's which to use for the snow you'll ski.",
   related=["ski-wax-temperature-chart", "how-to-wax-skis", "how-often-to-wax-skis"],
   body="""
+<h2>Classic or skate?</h2>
+<p>Cross-country (Nordic) skiing comes in two styles, and they're waxed differently:</p>
+<ul>
+<li><b>Classic:</b> you stride forward in set tracks, kicking and gliding, a bit like walking or running on skis. Classic skis need grip under your foot to push off: grip wax, or a waxless pattern or skin.</li>
+<li><b>Skate:</b> you push off your edges in a skating motion on wide, groomed trails. Skate skis use glide wax only, never grip wax.</li>
+</ul>
+<h3>Which classic skis do you have?</h3>
+<p>Turn the ski over and look at the base under the binding:</p>
+<ul>
+<li><b>Smooth all the way along:</b> waxable skis. They need grip wax or klister in the grip zone, from the chart below.</li>
+<li><b>A pattern of small scales:</b> fishscale (waxless) skis. No grip wax needed.</li>
+<li><b>A strip of fuzzy skin:</b> skin skis, with mohair or synthetic skin. No grip wax needed.</li>
+</ul>
+<p>Most rental and beginner classic skis are fishscale or skin skis. For those, and for skate skis, you only need glide wax, covered at the end of this guide.</p>
 <h2>Two kinds of wax</h2>
 <ul>
 <li><b>Glide wax</b> makes skis slide. It's the same kind of wax as alpine ski wax, picked by snow temperature, and it's ironed in, scraped and brushed the same way. Skate skis use glide wax on the whole base. Classic skis use it on the tips and tails.</li>
