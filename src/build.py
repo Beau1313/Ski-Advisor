@@ -865,6 +865,8 @@ def home(full):
   <div class="t-hero-in">
     <img class="hero-logo" src="assets/logo-white.webp" alt="The Ski Advisor" width="280" height="150">
     <p class="t-tag">{ICON_SNOW}<span class="t-serif">Free wax &amp; tune advice for <span class="t-blue">{len(ALL)} ski areas</span></span></p>
+    <p class="hero-gift" id="heroGift"><a href="guides/ski-tuning-kit-under-100.html"><span aria-hidden="true">&#127876;</span> Gift idea: a ski tuning kit under $100 &rarr;</a></p>
+    <script>if(new Date()>=new Date(2026,11,26))document.getElementById("heroGift").remove()</script>
     <h1 id="heroH">Snow forecast and ski wax for your mountain</h1>
     <p class="t-lead">Weather you can depend on, plus wax and ski tuning info for <b>your mountain</b>, <b>your snow</b> and <b>your skis</b>.</p>
     <ul class="hero-points">
