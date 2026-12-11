@@ -927,3 +927,9 @@ h2[id],h3[id]{scroll-margin-top:calc(var(--navh) + 24px)}
 /* Resort wax box: one-line cross-country grip wax pick, linking to the cross-country guide. */
 .xc-line{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.5;color:var(--ink)}
 .xc-line a{font-weight:600;color:var(--t-primary);white-space:nowrap}
+
+/* Resorts dropdown: one column, each link with a short explanation underneath. */
+.t-dd-menu.t-dd-desc{grid-template-columns:1fr;min-width:250px}
+.t-menu-sub.t-dd-desc{grid-template-columns:1fr}
+.t-dd-desc a b{display:block;font-weight:600;color:#1E293B}
+.t-dd-desc a small{display:block;font-size:12.5px;color:#64748B;margin-top:1px}

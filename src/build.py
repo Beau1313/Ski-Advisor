@@ -649,12 +649,24 @@ def header(depth, current="", chips=""):
     bb = f'{r}guides/burgers-and-brews.html'
     brews = "".join(f'<div class="t-dd-col"><span class="t-dd-h">{reg or "&nbsp;"}</span>' + "".join(f'<a href="{bb}#spot-{n}">{esc(a)}</a>' for n, a in items) + '</div>'
                     for reg, items in APRES_MENU)
+    gd = f'{r}guides/'
+    howto_cols = [("Tuning", [("how-to-tune-skis-at-home", "Tune skis at home"), ("how-to-sharpen-ski-edges", "Sharpen edges"), ("ski-edge-angles", "Edge angles"), ("ski-tuning-problems", "Fix tuning problems"), ("how-to-use-a-p-tex-candle", "Base repair (P&#8209;tex)"), ("stone-grind-and-base-structure", "Stone grind")]),
+                  ("Waxing", [("how-to-wax-skis", "Wax skis"), ("ski-wax-temperature-chart", "Wax temperature chart"), ("how-often-to-wax-skis", "How often to wax"), ("how-to-wax-a-snowboard", "Snowboards"), ("cross-country-ski-wax", "Cross-country wax"), ("index", "All how-to guides")])]
+    howto = "".join(f'<div class="t-dd-col"><span class="t-dd-h">{h}</span>' + "".join(f'<a href="{gd}{sl}.html">{t}</a>' for sl, t in items) + '</div>' for h, items in howto_cols)
+    resort_items = [(f"{r}resorts/index.html", "All 745 resorts", "Today's wax and snow forecast"),
+                    (f"{r}passes/epic.html", "Epic Pass mountains", "Wax for every Epic resort"),
+                    (f"{r}passes/ikon.html", "Ikon Pass mountains", "Wax for every Ikon resort")]
+    resorts = '<div class="t-dd-col">' + "".join(f'<a href="{u}"><b>{t}</b><small>{d}</small></a>' for u, t, d in resort_items) + '</div>'
     def links_for(menu):
         dd = (f'<div class="t-dd"><a class="t-dd-top" href="{g}"{cur("gear")}>Tuning Gear{caret}</a><div class="t-dd-menu">{gear}</div></div>' if not menu
               else f'<a href="{g}"{cur("gear")}>Tuning Gear</a><div class="t-menu-sub">{gear}</div>')
         dd2 = (f'<div class="t-dd"><a class="t-dd-top" href="{bb}"{cur("apres")}>Burgers and Brews{caret}</a><div class="t-dd-menu t-dd-wide">{brews}</div></div>' if not menu
                else f'<a href="{bb}"{cur("apres")}>Burgers and Brews</a><div class="t-menu-sub">{brews}</div>')
-        return (f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><a href="{r}guides/index.html"{cur("guides")}>How To</a>{dd}{dd2}'
+        dd0 = (f'<div class="t-dd"><a class="t-dd-top" href="{r}resorts/index.html"{cur("resorts")}>Resorts{caret}</a><div class="t-dd-menu t-dd-desc">{resorts}</div></div>' if not menu
+               else f'<a href="{r}resorts/index.html"{cur("resorts")}>Resorts</a><div class="t-menu-sub t-dd-desc">{resorts}</div>')
+        dd1 = (f'<div class="t-dd"><a class="t-dd-top" href="{r}guides/index.html"{cur("guides")}>How To{caret}</a><div class="t-dd-menu">{howto}</div></div>' if not menu
+               else f'<a href="{r}guides/index.html"{cur("guides")}>How To</a><div class="t-menu-sub">{howto}</div>')
+        return (f'{dd0}{dd1}{dd}{dd2}'
                 f'<a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a>')
     links, mlinks = links_for(False), links_for(True)
     cta = f'<a class="btn btn-red" href="{r}resorts/index.html">Find your mountain</a>'
