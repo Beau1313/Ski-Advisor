@@ -59,11 +59,15 @@ EXTRA = {
 
 "how-to-sharpen-ski-edges": """
 <h2>Files, diamond stones and ceramic stones</h2>
-<p>A file removes steel quickly. Use it only to set a new angle or repair real damage, because every file pass shortens the life of the edge. Diamond stones are what you'll use most: 100 or 200 grit to remove small burrs and nicks, then 400 and 600 to polish. A ceramic or hard stone handles case-hardened spots that a file skates over. Wet diamond stones with water or alcohol so they cut cleanly and don't clog.</p>
-<h2>Rust and rock damage</h2>
-<p>Light surface rust comes off with a few passes of a fine stone. To prevent it, dry the edges after skiing and store skis somewhere dry; a summer storage coat of wax helps too. A rock hit leaves a hardened, raised spot. Knock it down with a coarse stone before you sharpen, or the guide will rock over it and round the edge.</p>
-<h2>How to tell an edge is sharp</h2>
+<p>A file removes steel quickly. Use it only to set a new angle or repair real damage, because every file pass shortens the life of the edge. To file a side edge, clamp the file in your side guide and push it in one direction with light, even pressure, tip to tail, checking the marker ink as you go. Diamond stones are what you'll use most: 100 or 200 grit to remove small burrs and nicks, then 400 and 600 to polish. A ceramic or hard stone handles case-hardened spots that a file skates over. Wet diamond stones with water or alcohol so they cut cleanly and don't clog.</p>
+<h2>How to remove rust and burrs from ski edges</h2>
+<p>Light surface rust comes off with a few passes of a fine stone or a gummy stone. Burrs, the tiny wires of steel that catch your fingernail, come off the same way: a few light passes along the side edge, then one along the base edge. To prevent it, dry the edges after skiing and store skis somewhere dry; a summer storage coat of wax helps too. A rock hit leaves a hardened, raised spot. Knock it down with a coarse stone before you sharpen, or the guide will rock over it and round the edge.</p>
+<h2>How to tell if your ski edges are sharp or dull</h2>
 <p>Drag a fingernail gently across the edge at a few points along its length. A sharp edge shaves a tiny bit of nail; a dull one slides off. Look along the edge under a light: a sharp edge doesn't reflect light from its corner, while dull spots show as a bright line.</p>
+<h2>How to use a diamond stone on ski edges</h2>
+<p>Wet the stone with water or alcohol, set it in your side edge guide, and hold the guide firmly against the base. Push it tip to tail in long, overlapping strokes with light pressure, letting the stone do the cutting. Start with the coarsest stone you need, then move to finer ones, giving each edge the same number of passes. Rinse and dry the stones afterward so they don't clog.</p>
+<h2>How to use a gummy stone on skis</h2>
+<p>A gummy stone is a soft, rubbery abrasive block. Use it for three jobs: taking off the fine burr after sharpening, removing light rust, and detuning tips and tails. Hold it at a slight angle across the corner of the edge and make light passes along its length. It won't sharpen an edge, and it's gentle enough that you're unlikely to overdo it.</p>
 <h2>A home routine that works</h2>
 <ol>
 <li>Before most ski days: a few polishing passes with a 400 or 600 grit stone in the side guide, then a gummy stone to deburr.</li>
@@ -357,4 +361,100 @@ PTEX_GUIDE = dict(
 </ul>
 <h2>Safety</h2>
 <p>You're working with an open flame and hot, dripping plastic. Work in a ventilated space away from anything flammable, keep base cleaner and its rags well away from the flame, don't drip on your hands, and keep a cup of water nearby.</p>
+""")
+
+TUNE_GUIDE = dict(
+  slug="how-to-tune-skis-at-home", title="How to Tune Skis at Home: Step-by-Step Guide to Waxing and Sharpening Edges",
+  desc="How to tune skis at home, start to finish: the tools you need, cleaning, deburring, sharpening the side edge, detuning, waxing, scraping and brushing, how often to tune, and what to leave to a shop.",
+  card="A complete home tune, start to finish: edges, burrs, detuning and wax.",
+  dek="A full home tune is three jobs: a clean base, sharp burr-free edges and fresh wax. Here's the whole thing in order, with links to the detailed guide for each step.",
+  related=["how-to-sharpen-ski-edges", "how-to-wax-skis", "ski-tuning-problems"],
+  body="""
+<h2>What a home tune covers</h2>
+<p>A home tune keeps your skis gripping and gliding between shop visits. You look after the <b>side edges</b> and the <b>wax</b> all season. A shop handles the once-a-season jobs that need a machine: a <a href="stone-grind-and-base-structure.html">stone grind</a> to flatten the base, reset the base bevel and cut fresh base structure.</p>
+<h2>What tools do you need to tune your skis?</h2>
+<ul>
+<li><b>Something to hold the ski:</b> a vise, or straps on a sturdy table, plus brake retainers or a thick rubber band to hold the brakes up.</li>
+<li><b>For the edges:</b> a side edge guide at your angle, diamond stones in about 200, 400 and 600 grit, a gummy stone and a permanent marker. A base guide with a fine stone is for deburring only.</li>
+<li><b>For the wax:</b> a waxing iron, wax for the snow temperature, a plexi scraper and a nylon brush.</li>
+<li><b>Nice to have:</b> base cleaner, fiberlene towels and a brass brush.</li>
+</ul>
+<p>See <a href="ski-tuning-kit.html">what to buy first</a> and the <a href="ski-tuning-gear.html">tuning gear guide</a> for what to look for in each tool.</p>
+<h2>How to tune skis at home, step by step</h2>
+<ol>
+<li><b>Set up.</b> Clamp the ski base-up in the vise and hold the brakes up out of the way.</li>
+<li><b>Inspect the base and edges.</b> Sight down the base under a light for gouges and scratches. Run a fingernail along both edges: burrs catch your nail, and rock hits feel like rough, raised spots. Small gouges can be filled with a <a href="how-to-use-a-p-tex-candle.html">P-tex candle</a>. A core shot or a damaged edge goes to a shop.</li>
+<li><b>Clean the base.</b> Brush out loose dirt. If the base is dirty, hot-scrape it: iron on a soft wax and scrape it off while warm. Or use base cleaner and let it dry completely before you go on.</li>
+<li><b>Knock down burrs and rock hits.</b> A few passes with a coarse diamond stone or a gummy stone flattens the raised spots so your guide sits flat.</li>
+<li><b>Deburr the base edge.</b> One or two light passes with a fine stone in a base guide. Don't file or sharpen the base edge: that changes the base bevel the shop set.</li>
+<li><b>Sharpen the side edge.</b> Run a marker along the side edge, set a wet diamond stone in your side guide and work tip to tail in long, overlapping strokes. Go coarse to fine, 200 then 400 then 600 grit, and give both edges of both skis the same number of passes. The ink shows where the stone is cutting. See <a href="how-to-sharpen-ski-edges.html">how to sharpen ski edges</a>.</li>
+<li><b>Deburr with a gummy stone.</b> One light pass along the base edge and the side edge takes off the fine wire burr that sharpening leaves.</li>
+<li><b>Detune the tips and tails if your skis hook.</b> A few light passes with the gummy stone, from the very tip back to where the ski first touches the snow, and the same at the tail. Racers skip this.</li>
+<li><b>Wipe off the filings.</b> Wipe the base and edges with a fiberlene towel so metal dust doesn't end up ironed into the wax.</li>
+<li><b>Wax.</b> Set the iron to the temperature on the wax label, drip the wax, and iron it in with slow, steady passes. Let it cool at least 30 minutes, or overnight. See <a href="how-to-wax-skis.html">how to wax skis</a> and the <a href="ski-wax-temperature-chart.html">wax temperature chart</a>.</li>
+<li><b>Scrape and brush.</b> Scrape tip to tail with the plexi scraper until only fine dust comes off, clear the edges with the scraper's notch, then brush until the base shines.</li>
+</ol>
+<h2>How long a home tune takes</h2>
+<p>Plan on about an hour and a half for a pair, plus cooling time: half an hour or so for the edges, and about an hour for the wax, scraping and brushing. A quick edge polish and wax between full tunes takes much less.</p>
+<h2>How often should you tune your skis?</h2>
+<ul>
+<li><b>Wax:</b> every three to five ski days, and more often on cold or man-made snow. See <a href="how-often-to-wax-skis.html">how often to wax your skis</a>.</li>
+<li><b>Edge polish:</b> a few passes with a fine stone every few ski days, and before firm or icy days.</li>
+<li><b>Full edge sharpen:</b> after rock hits, or when your skis start sliding out on firm snow.</li>
+<li><b>Shop stone grind:</b> about once a season, usually in the fall.</li>
+</ul>
+<h2>What to leave to a shop</h2>
+<ul>
+<li><b>Stone grinds and the base bevel:</b> a machine job.</li>
+<li><b>Core shots, deep gouges along the edge, and cracked or bent edges.</b></li>
+<li><b>Bindings:</b> DIN settings, mounting and binding adjustments belong with a certified shop technician.</li>
+</ul>
+<h2>Tuning a snowboard</h2>
+<p>The steps are the same, with a few differences in angles and detuning. See <a href="how-to-wax-a-snowboard.html">snowboard waxing and edge tuning</a>.</p>
+<p>Skis not feeling right after a tune? See <a href="ski-tuning-problems.html">ski tuning problems and fixes</a>.</p>
+""")
+
+PROBLEMS_GUIDE = dict(
+  slug="ski-tuning-problems", title="Ski Tuning Problems: Why Skis Slide Out, Catch an Edge or Feel Slow",
+  desc="Diagnose your skis from how they feel: how to tell if ski edges are dull, why skis slide out on ice, why edges catch, how to remove burrs, and why skis feel slow, sticky or vague, with the fix for each.",
+  card="Sliding out on ice, catching edges, slow or sticky skis: the cause and the fix.",
+  dek="How your skis feel on snow tells you what they need. Here's what usually causes each problem, and how to fix it at home or when it's a job for a shop.",
+  related=["how-to-tune-skis-at-home", "how-to-sharpen-ski-edges", "ski-edge-angles"],
+  body="""
+<h2>How to tell if your ski edges are dull</h2>
+<ul>
+<li><b>The fingernail test:</b> drag a fingernail gently across the edge at a few spots along its length. A sharp edge shaves a tiny bit of nail. A dull one slides right off.</li>
+<li><b>The light test:</b> look along the edge under a bright light. A sharp edge's corner doesn't reflect. Dull spots show up as a thin, bright line.</li>
+<li><b>On the snow:</b> the skis chatter or skid through turns on firm snow, and you can't hold a clean edge on hardpack or ice.</li>
+</ul>
+<h2>Why are my skis sliding out on ice?</h2>
+<ul>
+<li><b>Dull side edges.</b> By far the most common cause. Sharpen the side edge at your usual angle; see <a href="how-to-sharpen-ski-edges.html">how to sharpen ski edges</a>.</li>
+<li><b>Rock hits.</b> A hardened, raised spot from a rock leaves a gap in the edge's grip. Knock it down with a coarse stone, then sharpen.</li>
+<li><b>Too much base bevel.</b> If the base edge has been filed or ground too far, the ski has to tip a long way before it grips. A shop can reset it with a stone grind; don't try to fix this at home.</li>
+<li><b>Sometimes it's just ice.</b> Even sharp edges slide on hard, blue ice. Keep your edges polished before firm days, and see <a href="icy-and-man-made-snow.html">tuning for ice and man-made snow</a>.</li>
+</ul>
+<h2>Why are my ski edges catching?</h2>
+<ul>
+<li><b>Burrs.</b> Tiny raised wires of steel along the edge grab the snow. A gummy stone takes them off (below).</li>
+<li><b>Tips and tails too sharp.</b> New skis and freshly sharpened skis can hook at the tip or tail. Detune them: a few light gummy-stone passes from the tip back to the first contact point, and the same at the tail.</li>
+<li><b>A "railed" base.</b> When the base wears hollow and the edges sit higher than the middle, the ski feels grabby and hooks into turns. Lay a straight metal edge across the base under a light: if light shows under the middle, it needs a shop stone grind.</li>
+<li><b>Too little base bevel</b> for how you ski. A very flat, race-style base edge grips instantly and can feel catchy for relaxed skiing. Ask the shop for 1° base at your next grind.</li>
+</ul>
+<h2>How to find and remove burrs</h2>
+<p>Run a fingernail lightly along both edges; burrs catch it. Take them off with a gummy stone or a fine diamond stone: a few light passes along the side edge, then one light pass along the base edge with the stone flat or in a base guide. Don't file burrs away. A file removes far more steel than you need to.</p>
+<h2>Why do my skis feel slow or sticky?</h2>
+<ul>
+<li><b>A dry base.</b> White, chalky patches, usually near the edges, mean the base needs wax. See <a href="how-often-to-wax-skis.html">how often to wax your skis</a>.</li>
+<li><b>The wrong wax for the snow.</b> Warm, soft wax drags on cold snow, and cold, hard wax feels sticky in wet snow. Check the <a href="ski-wax-temperature-chart.html">wax temperature chart</a> or the wax for your mountain today.</li>
+<li><b>Wax not scraped or brushed enough.</b> Leftover wax makes skis slow and grabby. Scrape until only dust comes off, then brush until the base shines.</li>
+<li><b>Dirty spring snow.</b> Dirt in the base slows it down. Clean it with a hot-scrape, and see <a href="waxing-for-spring-snow.html">waxing for spring snow</a>.</li>
+<li><b>Worn or clogged base structure.</b> After a lot of skiing, a shop stone grind brings back fresh structure.</li>
+</ul>
+<h2>Why do my skis feel vague or squirrelly?</h2>
+<p>If the ski wanders on hard snow and won't settle into a turn, the base may be <b>convex</b>: higher in the middle than at the edges, so the ski rides on its center. A straight edge laid across the base rocks from side to side. That needs a shop stone grind. Too much base bevel and dull edges feel similar, so check the edges first.</p>
+<h2>Why does one ski grip better than the other?</h2>
+<p>Usually one ski was sharpened more than the other, or one edge took a rock hit. Check all four edges with your fingernail, and when you sharpen, give every edge the same number of passes.</p>
+<h2>When it isn't the tune</h2>
+<p>If the skis are freshly tuned and still don't feel right, the cause may be boots that are too soft or too loose, skis that don't suit the snow, or technique. A shop or an instructor can help sort out which.</p>
 """)

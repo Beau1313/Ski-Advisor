@@ -45,9 +45,14 @@
 "modified": "2026-12-10"
 },
 "guides/how-to-sharpen-ski-edges.html": {
-"hash": "12759cf0e21dad39",
+"hash": "94e8469454d3adc3",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
+},
+"guides/how-to-tune-skis-at-home.html": {
+"hash": "72cc99063222d934",
+"published": "2026-12-11",
+"modified": "2026-12-11"
 },
 "guides/how-to-use-a-p-tex-candle.html": {
 "hash": "674e0db4574d2e42",
@@ -55,9 +60,9 @@
 "modified": "2026-12-10"
 },
 "guides/how-to-wax-a-snowboard.html": {
-"hash": "b9afafb494576ab0",
+"hash": "51c7ae6789330681",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/how-to-wax-skis.html": {
 "hash": "601cb2399ac07af7",
@@ -65,24 +70,24 @@
 "modified": "2026-12-10"
 },
 "guides/icy-and-man-made-snow.html": {
-"hash": "25c6d896ad5e69d9",
+"hash": "5ffebd5d3f83ce0d",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/index.html": {
-"hash": "38b84c5f155dfb01",
+"hash": "ec5cea11f708b2fb",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/race-wax-vs-training-wax.html": {
-"hash": "5a64c763369f55b0",
+"hash": "218249d35dc4e79f",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/ski-edge-angles.html": {
-"hash": "8d870d71f6037ef2",
+"hash": "c185ce8064bc1924",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/ski-tuning-gear.html": {
 "hash": "9bac628b2842b863",
@@ -95,9 +100,14 @@
 "modified": "2026-12-10"
 },
 "guides/ski-tuning-kit.html": {
-"hash": "1e14a019f7d1210c",
+"hash": "ab65dac3477523b8",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
+},
+"guides/ski-tuning-problems.html": {
+"hash": "423c821ab3db46f4",
+"published": "2026-12-11",
+"modified": "2026-12-11"
 },
 "guides/ski-wax-temperature-chart.html": {
 "hash": "342cef8af8d85711",
@@ -105,9 +115,9 @@
 "modified": "2026-12-10"
 },
 "guides/stone-grind-and-base-structure.html": {
-"hash": "b1ca98d14ca61a27",
+"hash": "d788cbc06e77e489",
 "published": "2026-11-27",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "guides/waxing-for-spring-snow.html": {
 "hash": "32a7761abc82bff2",
@@ -115,9 +125,9 @@
 "modified": "2026-12-10"
 },
 "index.html": {
-"hash": "58cf09def76911b4",
+"hash": "2062ced97ab34271",
 "published": "2026-11-19",
-"modified": "2026-12-10"
+"modified": "2026-12-11"
 },
 "passes/epic.html": {
 "hash": "9625f6dd423200a2",

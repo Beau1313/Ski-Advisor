@@ -373,6 +373,8 @@ GUIDES = [
 <p>Tell the shop the angles you want when you drop the skis off in the fall, for example "1° base, 2° side". Then buy a side edge guide at that same side angle, so your sharpening at home matches their work.</p>
 <h2>88° or 90°?</h2>
 <p><b>A 90° edge is square: no side bevel at all.</b> The side of the edge stands straight up from the base. Very few skis are set up this way, because a square edge grips less on firm snow. <b>An 88° edge has a 2° side bevel</b>: the side is filed 2° past square, which makes the corner sharper so it bites better on hard snow. 88° is the most common setting for all-mountain skiing.</p>
+<h2>1° or 2° side edge?</h2>
+<p>A <b>1° side edge (89°)</b> is forgiving: it releases easily and suits relaxed skiing, powder and park. A <b>2° side edge (88°)</b> bites harder on firm snow and is the most common all-mountain choice. If you ski mostly groomers and hardpack, 2° is the usual pick. If your skis feel grabby and you ski softer snow, 1° is easier to live with.</p>
 <h2>88° or 92°: the same edge, labeled two ways</h2>
 <p>Tool makers don't agree on how to write the angle, so the same 2° side bevel can be sold as an <b>88°</b> guide or a <b>92°</b> guide.</p>
 <ul>
@@ -392,15 +394,15 @@ GUIDES = [
 <p>Shops usually describe the side bevel by its angle: a 2° side bevel is called an 88° edge. The actual angle at the corner of the edge also includes the base bevel:</p>
 <p><b>included angle = 90° − side bevel + base bevel</b></p>
 <p>So a ski with 1° base and 2° side has an 89° included angle, even though everyone calls it an 88° edge.</p>
-<h2>Which angles to choose</h2>
+<h2>What ski edge angle should you use?</h2>
 [[STYLETABLE]]
 <h2>Changing the side bevel</h2>
 <p>Going from 2° to 3° means filing away more steel, and you can't put it back. Choose an angle and stick with it, and only change it when your skiing changes.</p>
-<h2>Detuning</h2>
-<p>Many skiers dull the edge slightly at the tip and tail, past the contact points, so the ski doesn't hook. Racers don't detune. Park skiers detune more.</p>
+<h2>How to detune ski tips and tails</h2>
+<p>Many skiers dull the edge slightly at the tip and tail, past the contact points, so the ski doesn't hook. Find the contact point: lay the ski flat on the floor and see where the tip and tail lift off. Then take a gummy stone and make a few light passes along the edge from the very tip back to that point, and the same at the tail. Go easy: you can always detune more, but you can't put sharpness back without resharpening. Racers don't detune. Park skiers detune more.</p>
 """),
  dict(slug="how-to-sharpen-ski-edges", title="How to Sharpen Ski Edges at Home",
-  desc="How to sharpen ski edges at home with a side edge guide and diamond stones: tools, steps, how often, and mistakes that ruin the bevel.",
+  desc="How to sharpen ski edges at home with a side edge guide, diamond stones and a gummy stone: tools, steps, how often to sharpen, removing rust and burrs, and mistakes that ruin the bevel.",
   card="Guides, diamond stones and a steady hand. Sharp edges without wrecking the bevel.",
   dek="Sharp edges grip ice and hard groomers. Here's how to sharpen them with a guide and diamond stones without wrecking the bevel.",
   related=["ski-edge-angles","icy-and-man-made-snow","ski-tuning-kit"],
@@ -422,7 +424,7 @@ GUIDES = [
 <li><b>Deburr.</b> One light pass with a gummy stone along the base and side edge.</li>
 <li><b>Detune if you need to.</b> Dull the tip and tail past the contact points if your skis hook. Racers skip this.</li>
 </ol>
-<h2>How often</h2>
+<h2>How often should you sharpen ski edges?</h2>
 <p>A quick polish with a fine stone every few ski days keeps edges consistent. Do a full sharpen after rock hits, or when your skis start sliding out on firm snow. On icy, eastern or man-made snow, sharpen more often.</p>
 <h2>Mistakes to avoid</h2>
 <ul>
@@ -553,12 +555,14 @@ GUIDES = [
 </ul>
 """),
 ]
-from guides_extra import EXTRA, SNOWBOARD_GUIDE, XC_GUIDE, GRIND_GUIDE, PTEX_GUIDE   # longer guide sections + the snowboard, cross-country, stone grind and P-tex guides
+from guides_extra import EXTRA, SNOWBOARD_GUIDE, XC_GUIDE, GRIND_GUIDE, PTEX_GUIDE, TUNE_GUIDE, PROBLEMS_GUIDE   # longer guide sections + the snowboard, cross-country, stone grind, P-tex, full home tune and tuning problems guides
 for _g in GUIDES: _g["body"] += EXTRA.get(_g["slug"], "")
 GUIDES.insert(1, SNOWBOARD_GUIDE)
 GUIDES.insert(2, XC_GUIDE)
 GUIDES.insert(GUIDES.index(next(g for g in GUIDES if g["slug"] == "how-to-sharpen-ski-edges")) + 1, GRIND_GUIDE)
 GUIDES.insert(GUIDES.index(GRIND_GUIDE) + 1, PTEX_GUIDE)
+GUIDES.insert(0, TUNE_GUIDE)   # the complete home tune leads the list (and the footer)
+GUIDES.insert(GUIDES.index(PTEX_GUIDE) + 1, PROBLEMS_GUIDE)
 from apres import apres_body, apres_by_resort, apres_menu   # Burgers and Brews (après picks)
 APRES_BY = apres_by_resort()
 APRES_MENU = apres_menu()
